@@ -1,8 +1,34 @@
 # Brim handoff
 
 Brim is a Rust rewrite of the NotchPixel reference app (a hover island at the top
-of the screen). Repo: private `LuvAbyss/brim` at `F:\Shalom\brim`. Nothing has
-been committed since the initial commit; commit or push only when the user asks.
+of the screen). Repo: private `LuvAbyss/brim`; the owner works in
+`F:\Shalom\brim`. Commit or push only when the owner asks.
+
+## Start here (new contributors)
+
+- **What it is:** a Windows 11 app in Rust (edition 2024, egui/eframe). One
+  island window at the top of the screen; optional taskbar, Start, Alt+Tab and
+  tray icons that replace Windows' own. Windows only.
+- **Build:** `cargo build --release` gives `target\release\brim.exe`;
+  `cargo test --release` runs the tests (56 pass, 13 ignored: those need live
+  hardware or apps). The `--offline` flags below are the owner's setup; leave
+  them off if your crate cache is empty.
+- **Where things are:** `src/main.rs` (app state, threads), `src/island.rs`
+  (the island and its card), `src/tabs/` (the card's tabs), `src/bar.rs` and
+  `src/notify_area.rs` (taskbar, tray), `src/start.rs`, `src/alttab.rs`,
+  `src/settings_win.rs` (Settings), `src/store.rs` (saved settings),
+  `src/sys.rs` (Windows calls), `src/lang/*.txt` (translations: one
+  `English<TAB>translation` line per text; a new English text needs a line in
+  all 20 files).
+- **Settings and data** live in `%APPDATA%\Brim\state.json`. To try a build
+  without touching yours, start it with `APPDATA` set to a scratch folder. Set
+  `BRIM_KEEP_TASKBAR=1` to try Brim's taskbar without hiding Windows' own.
+- **Paths below like `F:\Shalom\dump` and `target-dev` are the owner's PC.**
+  The reference material there is not in the repo and isn't shared; the ground
+  rules still apply to everyone: never copy code, images, fonts or wording from
+  the reference app or from OpenPixel.
+- **Where to pick up:** "Still missing" and "Next steps" at the end; each
+  feature below says what was checked and what was NOT checked.
 
 ## Ground rules (from the user)
 
@@ -35,7 +61,7 @@ been committed since the initial commit; commit or push only when the user asks.
 ```
 CARGO_TARGET_DIR=F:/Shalom/brim/target-dev cargo build --release --offline   # test copy
 cargo build --release --offline                                              # user's copy (target\release)
-CARGO_TARGET_DIR=F:/Shalom/brim/target-dev cargo test --release --offline    # 53 pass, 12 ignored (live)
+CARGO_TARGET_DIR=F:/Shalom/brim/target-dev cargo test --release --offline    # 56 pass, 13 ignored (live)
 ```
 
 - Test copies run with `APPDATA` pointed at the scratch folder
