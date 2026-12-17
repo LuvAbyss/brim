@@ -556,3 +556,6 @@ The README is up to date with all of this.
 1. Done 2026-12-06: the user tested the build and said it looked fine.
 2. Confirm OBS against a running OBS.
 3. Continue the list above, smallest items first.
+4. 2026-12-17: `target\release` rebuilt with everything above (not started).
+   Left for the user by hand: Alt+Tab, the Windows key, clicking tray icons,
+   OBS (installed here; needs its WebSocket server on), a second screen.
