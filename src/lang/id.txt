@@ -1,0 +1,769 @@
+Music	Musik
+Web	Web
+Notifications	Notifikasi
+Files	File
+Clipboard	Papan klip
+Widgets	Widget
+Controls	Kontrol
+Launcher	Peluncur
+Phone	Ponsel
+Call	Panggilan
+A touchpad, media keys and a slide clicker.	Touchpad, tombol media, dan pengganti slide.
+Add a site	Tambah situs
+Add a site: any page, signed in, one click away.	Tambah situs: halaman apa pun, tetap masuk, sekali klik.
+Add files to the shelf	Tambahkan file ke rak
+Add files	Tambah file
+Add	Tambah
+All	Semua
+Allow	Izinkan
+Both need the same Wi-Fi.	Keduanya harus di Wi-Fi yang sama.
+Can't send right now	Belum bisa mengirim
+Check camera	Periksa kamera
+Check your mic and speaker before you join.	Periksa mikrofon dan speaker sebelum bergabung.
+Choose an app, file or folder	Pilih aplikasi, file, atau folder
+Choose in Windows sound settings	Pilih di pengaturan suara Windows
+Clear all but pinned	Hapus semua kecuali yang disematkan
+Clear	Hapus
+Click to mute	Klik untuk membisukan
+Click to open. Right-click to remove.	Klik untuk membuka. Klik kanan untuk menghapus.
+Click to unmute	Klik untuk menyalakan suara
+Copied	Disalin
+Copy text, links, files or pictures and they line up here.	Salin teks, tautan, file, atau gambar, dan semuanya berjajar di sini.
+Copy the colour under the pointer	Salin warna di bawah penunjuk
+Cycle the Windows power mode	Ganti mode daya Windows
+Deny	Tolak
+Done	Selesai
+Drop files here	Letakkan file di sini
+File	File
+Focus	Fokus
+Go live or end the stream in OBS	Mulai atau akhiri siaran di OBS
+Hide or show the island	Sembunyikan atau tampilkan pulau
+Hide the island	Sembunyikan pulau
+Image	Gambar
+Images	Gambar
+Link	Tautan
+Links	Tautan
+Looking for lyrics…	Mencari lirik…
+Lyrics, fullscreen	Lirik, layar penuh
+Mic muted	Mikrofon dibisukan
+Mic on	Mikrofon menyala
+Mute or unmute the microphone	Bisukan atau nyalakan mikrofon
+Mute	Bisukan
+Muted	Dibisukan
+New reminder	Pengingat baru
+New snippet	Cuplikan baru
+Night light	Cahaya malam
+No lyrics found for this song.	Lirik lagu ini tidak ditemukan.
+No microphone	Tidak ada mikrofon
+No phones yet. Ones that open the page ask here.	Belum ada ponsel. Ponsel yang membuka halaman akan meminta masuk di sini.
+No speaker	Tidak ada speaker
+Not found	Tidak ditemukan
+Nothing copied yet	Belum ada yang disalin
+Nothing of this kind	Tidak ada jenis ini
+Nothing playing	Tidak ada yang diputar
+Nothing to install: your phone's browser opens it.	Tidak perlu memasang apa pun: browser ponsel Anda yang membukanya.
+Nothing yet	Belum ada apa-apa
+Notifications and things Brim saves show up here.	Notifikasi dan hal yang disimpan Brim muncul di sini.
+Now	Sekarang
+Off until you turn it on. You allow each phone here.	Mati sampai Anda menyalakannya. Anda mengizinkan tiap ponsel di sini.
+Off	Mati
+On battery	Pakai baterai
+On	Nyala
+Open Brim	Buka Brim
+Open or close the card	Buka atau tutup kartu
+PHONE REMOTE	REMOTE PONSEL
+Parked here until you need them	Diparkir di sini sampai Anda perlu
+Pick another filter to see the rest.	Pilih filter lain untuk melihat sisanya.
+Pinned	Disematkan
+Play or pause	Putar atau jeda
+Play something in any app and it shows up here.	Putar sesuatu di aplikasi apa pun dan akan muncul di sini.
+Plug one in to talk	Colokkan satu untuk berbicara
+Plugged in	Tersambung ke listrik
+Point your phone's camera at the code to download it.	Arahkan kamera ponsel ke kode untuk mengunduhnya.
+Power	Daya
+Put a file on the shelf first, then send it.	Taruh file di rak dulu, lalu kirim.
+Quit Brim	Keluar dari Brim
+Ready for calls	Siap untuk panggilan
+Recent	Terbaru
+Record	Rekam
+Remove	Hapus
+SEND TO PHONE	KIRIM KE PONSEL
+Scan with your phone's camera	Pindai dengan kamera ponsel
+Screenshot of every screen, to Pictures and the shelf	Tangkapan semua layar, ke Gambar dan rak
+Screenshot	Tangkapan layar
+Send to phone	Kirim ke ponsel
+Settings…	Pengaturan…
+Shelf	Rak
+Show as a list	Tampilkan sebagai daftar
+Show as cards	Tampilkan sebagai kartu
+Snip	Potong
+Snippets	Cuplikan
+Sound on	Suara menyala
+Start or stop recording in OBS	Mulai atau hentikan rekaman di OBS
+Start or stop recording the screen	Mulai atau hentikan rekam layar
+Start, pause or resume the focus timer	Mulai, jeda, atau lanjutkan pengatur waktu fokus
+Starting the camera…	Menyalakan kamera…
+Stop sharing	Berhenti berbagi
+Stop	Berhenti
+Switch to the next sound output	Beralih ke keluaran suara berikutnya
+Test	Uji
+Text	Teks
+Turn off	Matikan
+Turn on	Nyalakan
+Type an address, like music.youtube.com	Ketik alamat, misalnya music.youtube.com
+Type the text to keep, then Enter	Ketik teks yang disimpan, lalu Enter
+Your phone, as a remote for this PC	Ponsel Anda, sebagai remote PC ini
+General	Umum
+Appearance	Tampilan
+Island	Pulau
+Panels	Panel
+Keys	Tombol
+About	Tentang
+Search settings	Cari pengaturan
+SETTINGS	PENGATURAN
+Results	Hasil
+Language	Bahasa
+Same as Windows	Sama seperti Windows
+Startup	Saat mulai
+Start with Windows	Mulai bersama Windows
+Opening	Saat dibuka
+Open on	Buka di
+Last tab	Tab terakhir
+Hover delay	Jeda arahkan kursor
+Slim strip under full windows	Garis tipis di bawah jendela penuh
+Hidden until hover	Tersembunyi sampai diarahkan
+Reverse scrolling	Gulir terbalik
+Hide for full-screen apps	Sembunyikan untuk aplikasi layar penuh
+Draw with the processor	Gambar dengan prosesor
+Per-app rules	Aturan per aplikasi
+New rule	Aturan baru
+Show	Tampilkan
+Slim	Tipis
+Hide	Sembunyikan
+Add rule	Tambah aturan
+Gamer overlay	Overlay gamer
+Over every full-screen app	Di atas semua aplikasi layar penuh
+Show it everywhere	Tampilkan di mana saja
+FPS counter	Penghitung FPS
+Allow…	Izinkan…
+Download	Unduh
+Upload	Unggah
+Clock	Jam
+Usage bars	Bilah pemakaian
+Strip background	Latar garis
+Black	Hitam
+Glass	Kaca
+None	Tidak ada
+When nothing's on	Saat tak ada apa-apa
+Nothing	Tidak ada apa-apa
+Cat	Kucing
+Dog	Anjing
+Bunny	Kelinci
+Data	Data
+Clipboard history	Riwayat papan klip
+Data folder	Folder data
+Open	Buka
+Surface	Permukaan
+Glass blur	Buram kaca
+Accent	Aksen
+Font	Font
+System	Sistem
+Music from	Musik dari
+Every app	Semua aplikasi
+Only these	Hanya ini
+All but these	Semua kecuali ini
+Apps	Aplikasi
+Visualizer	Visualisasi
+Pixels	Piksel
+Bars	Batang
+Progress bar	Bilah kemajuan
+Music background	Latar musik
+Cover	Sampul
+Plain	Polos
+Lyrics in the pill	Lirik di pil
+Song title in the pill	Judul lagu di pil
+Motion	Gerakan
+Fluid	Lancar
+Balanced	Seimbang
+Battery saver	Hemat baterai
+Animation speed	Kecepatan animasi
+Relaxed	Santai
+Normal	Normal
+Quick	Cepat
+Corners	Sudut
+Size	Ukuran
+Open size	Ukuran terbuka
+Accessibility	Aksesibilitas
+Reduce motion	Kurangi gerakan
+Higher contrast text	Teks kontras lebih tinggi
+Keep notices longer	Tampilkan pemberitahuan lebih lama
+Place	Letak
+Position	Posisi
+Top	Atas
+Left	Kiri
+Right	Kanan
+Along the top	Di sepanjang atas
+Centre	Tengah
+Height on the side	Tinggi di samping
+Notch	Poni
+Distance from the edge	Jarak dari tepi
+Screen	Layar
+Main	Utama
+Pop-ups	Munculan
+Notification pop-up	Munculan pemberitahuan
+Pop-up time	Lama munculan
+Volume	Volume
+Hide the Windows volume pop-up	Sembunyikan munculan volume Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock, dan Scroll Lock
+Brightness, battery and sound output	Kecerahan, baterai, dan keluaran suara
+Bluetooth devices	Perangkat Bluetooth
+Live activities	Aktivitas langsung
+Calls	Panggilan
+Downloads	Unduhan
+Camera and microphone dots	Titik kamera dan mikrofon
+Ignore these apps	Abaikan aplikasi ini
+Tabs	Tab
+Web extensions	Ekstensi web
+Add an extension	Tambah ekstensi
+Load an unpacked folder	Muat folder belum dikemas
+Choose folder…	Pilih folder…
+Choose an unpacked extension	Pilih ekstensi belum dikemas
+Keep	Simpan
+Forget after	Lupakan setelah
+Layout	Tata letak
+Cards	Kartu
+List	Daftar
+Clock times	Jam pasti
+Mirror Windows notifications	Salin pemberitahuan Windows
+Notices from scripts	Pemberitahuan dari skrip
+Port	Port
+AI agents	Agen AI
+Show AI agents	Tampilkan agen AI
+Tell me when one finishes	Beri tahu saat selesai
+Disconnect	Putuskan
+Connect	Hubungkan
+Looking for OBS…	Mencari OBS…
+Connect to OBS	Hubungkan ke OBS
+Use OBS's own settings	Gunakan pengaturan OBS sendiri
+Password	Kata sandi
+Stream chat	Obrolan siaran
+Twitch channel	Kanal Twitch
+Show new messages on the island	Tampilkan pesan baru di pulau
+Recording and screenshots	Rekaman dan tangkapan layar
+Export folders	Folder ekspor
+Night light warning	Peringatan lampu malam
+Media info on drop	Info media saat dilepas
+Record the microphone	Rekam mikrofon
+Record PC sound	Rekam suara PC
+Recordings	Rekaman
+Screenshots	Tangkapan layar
+Day clock	Jam hari
+Day clock on the desktop	Jam hari di desktop
+Style	Gaya
+Classic	Klasik
+Big date	Tanggal besar
+Stacked words	Kata bertumpuk
+Outline	Garis luar
+Mono time	Waktu mono
+Colour	Warna
+Live wallpaper	Wallpaper hidup
+Play a live wallpaper	Putar wallpaper hidup
+No video chosen	Belum ada video
+Video	Video
+Choose a video…	Pilih video…
+Choose a video	Pilih video
+Hue	Rona
+Saturation	Saturasi
+Brightness	Kecerahan
+Contrast	Kontras
+As made	Seperti aslinya
+Reset	Atur ulang
+Widgets tab	Tab widget
+Four tiles	Empat ubin
+Remove one first: the tab holds four	Lepas satu dulu: tab memuat empat
+On the Widgets tab	Di tab Widget
+Desk	Desktop
+On the desktop	Di desktop
+Lock desktop widgets	Kunci widget desktop
+Take all widgets off the desktop	Lepas semua widget dari desktop
+Take all off	Lepas semua
+Countdown	Hitung mundur
+Summer trip	Liburan musim panas
+Countdown date	Tanggal hitung mundur
+Sites to watch	Situs yang dipantau
+Meeting clock	Jam rapat
+Calendar address	Alamat kalender
+Ping	Ping
+Prices	Harga
+Currencies	Mata uang
+Photos folder	Folder foto
+Pictures	Gambar
+Time	Waktu
+Time format	Format waktu
+World clock	Jam dunia
+Second city	Kota kedua
+Third city	Kota ketiga
+CPU and GPU temperature	Suhu CPU dan GPU
+Network speed	Kecepatan jaringan
+Reminders	Pengingat
+Remind me	Ingatkan saya
+Reminder sound	Suara pengingat
+Until answered	Sampai dijawab
+Once	Sekali
+Weather	Cuaca
+Weather look	Tampilan cuaca
+Minimal	Minimal
+Colourful	Berwarna
+No place yet	Belum ada tempat
+Use my location	Gunakan lokasi saya
+Fahrenheit	Fahrenheit
+Focus timer	Pengatur waktu fokus
+Focus length	Lama fokus
+Break length	Lama istirahat
+Brim's Alt+Tab	Alt+Tab Brim
+Ring	Cincin
+Fan	Kipas
+Flip 3D	Balik 3D
+Shortcuts	Pintasan
+Not set	Belum diatur
+Reset shortcuts	Atur ulang pintasan
+Quit	Keluar
+Search for a city	Cari kota
+Searching…	Mencari…
+Wave	Gelombang
+Comet	Komet
+Song shape	Bentuk lagu
+Simple	Sederhana
+Hearts	Hati
+Pure black	Hitam pekat
+Pure white	Putih bersih
+Rosé	Rosé
+Lavender	Lavender
+Peach	Persik
+Graphite	Grafit
+Acrylic	Akrilik
+Sakura	Sakura
+Candy glass	Kaca permen
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Pulau, munculannya, dan jendela ini. Langsung berubah. Sebagian teks masih berbahasa Inggris selagi terjemahan ditambahkan.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim mulai saat Anda masuk, diam di tepi layar.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Tab terakhir membuka lagi kartu tempat Anda berhenti. Musik selalu membuka kartu musik, atau widget saat tidak ada yang diputar.
+How long the pointer rests on the island before it opens.	Berapa lama penunjuk diam di pulau sebelum terbuka.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Saat jendela yang dimaksimalkan menutupi layar, pulau menyusut jadi garis tipis agar tidak menutupi tab atau bilah alat.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Tidak ada apa pun di layar sampai penunjuk diam di tempat pulau; lalu kartu terbuka seperti biasa. Munculan, panggilan, rekaman, dan unduhan tetap tampil.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Membalik arah roda di atas pulau: daftar, tab, dan volume (gulir di pulau yang tertutup). Untuk saat aplikasi mouse Anda sudah membaliknya.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Game, video, dan tayangan slide layar penuh mendapat seluruh layar; pulau kembali saat selesai.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Untuk kotak hitam di sekitar pulau atau kedipan, yang biasanya berasal dari driver kartu grafis. Memakai sedikit lebih banyak prosesor. Berlaku saat Brim dimulai lagi: keluar dari baki lalu buka kembali.
+The program's name as Windows shows it in Task Manager, without .exe.	Nama program seperti yang ditampilkan Windows di Pengelola Tugas, tanpa .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Yang dilakukan pulau saat sebuah aplikasi di depan: tampil seperti biasa, diam sebagai garis tipis, atau sembunyi.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Dalam game layar penuh, garis tipis berisi FPS, CPU, GPU, RAM, unduhan, dan jam alih-alih bersembunyi. Atur game ke layar penuh tanpa bingkai atau berjendela: tak ada yang bisa menggambar di atas layar penuh eksklusif.
+Browsers and videos too, not only games.	Browser dan video juga, bukan hanya game.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Tampilkan garis setiap saat, di desktop juga. Arahkan ke situ dan kartu terbuka seperti biasa.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Menghitung frame game butuh izin sekali: Izinkan menambahkan Anda ke grup Performance Log Users Windows, setelah Windows meminta persetujuan admin.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Jika sudah diizinkan, keluar dari Windows lalu masuk lagi, lalu tutup dan buka Brim kembali. Sampai saat itu FPS menampilkan tanda hubung.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Menghitung. Game yang digambar dengan Direct3D menampilkan frame per detik; lainnya tanda hubung.
+Frames per second of the game in front. Turn FPS on below.	Frame per detik dari game di depan. Nyalakan FPS di bawah.
+A thin bar under CPU, GPU and RAM.	Bilah tipis di bawah CPU, GPU, dan RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Hitam terbaca di atas game apa pun. Kaca mempertahankan permukaan pulau. Tidak ada hanya menyisakan teks.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Tanpa musik, timer, atau rekaman, pulau bisa diam sebagai garis tipis atau ditemani hewan peliharaan yang berjalan, duduk, berkedip, dan tidur siang.
+Remove every clip that isn't pinned.	Hapus setiap klip yang tidak disematkan.
+Settings, clipboard pictures and the island's log live here.	Pengaturan, gambar papan klip, dan log pulau ada di sini.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Warna pulau dan jendela ini. Kaca, Akrilik, dan Kaca permen memburamkan apa yang ada di belakang pulau; mereka tak masuk tangkapan layar dan rekaman sehingga tak memburamkan dirinya sendiri.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Seberapa lembut permukaan tembus pandang memburamkan bagian belakang pulau. Lebih rendah lebih jelas.
+The dot under the open tab, the visualizer, progress and highlights.	Titik di bawah tab yang terbuka, visualisasi, kemajuan, dan sorotan.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Pemutar mana yang diikuti kartu musik, agar video di browser atau game tidak mengambil alih.
+Names separated by commas, as Windows reports them.	Nama dipisahkan koma, seperti yang dilaporkan Windows.
+What moves on the resting pill while music plays.	Apa yang bergerak di pil yang diam saat musik diputar.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Cara kartu musik menampilkan kemajuan lagu. Gelombang beriak saat diputar dan rata saat dijeda; Piksel berkilau hingga ujung yang terang; Komet membawa ekor memudar dan kepala berdenyut; Bentuk lagu menggambar lagu sebagai deretan batang; Sederhana adalah garis polos; Hati terisi satu per satu.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Coretan lembut warna sampul di belakang kartu musik, atau permukaan polos.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Saat lagu diputar, baris yang sedang dinyanyikan tampil di pil. Lirik dari LRCLIB; hanya judul lagu dan artis yang keluar dari PC ini.
+Show the song's name between the cover and the visualizer.	Tampilkan judul lagu di antara sampul dan visualisasi.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Lancar terbuka dengan sedikit pantulan pada frame rate penuh layar. Seimbang memantul lebih sedikit dan menggambar 60 frame per detik. Hemat baterai tidak memantul, menggambar 30 dan memperlambat efek latar.
+How quickly the island grows open and shrinks back.	Seberapa cepat pulau membuka dan menyusut kembali.
+From square to fully round. The pill and the open card both follow it.	Dari kotak hingga bulat penuh. Pil dan kartu terbuka mengikutinya.
+The pill, the card, this window and all their text scale together.	Pil, kartu, jendela ini, dan semua teksnya berskala bersama.
+How big the card is when the island opens. The resting pill keeps its size.	Seberapa besar kartu saat pulau terbuka. Pil yang diam tetap ukurannya.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Tidak memantul saat pulau membuka atau menutup, dan tak ada yang berdenyut, melayang, atau berkilau. Juga aktif saat Efek animasi Windows mati.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Teks sekunder digambar lebih terang di pulau dan di sini. Juga aktif saat tema kontras Windows dipakai.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Munculan, pemberitahuan, dan info lain bertahan dua kali lebih lama di pulau, agar sempat dibaca.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Tengah atas, atau tegak di sisi kiri atau kanan layar, tempat ia membuka ke samping menjadi kartu yang sama.
+Where on the top edge the island sits.	Di mana pulau berada di tepi atas.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Dari atas layar hingga bawah. Bagian tengah tidak mengganggu Start, tombol tutup, dan penempelan jendela di sudut.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Di atas, menempel rata di tepi layar seperti poni, persegi di atas dengan bahu melengkung, alih-alih pil yang melayang.
+Space between the screen's edge and the island.	Jarak antara tepi layar dan pulau.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Layar tempat pulau berada. Setiap layar menaruh satu pulau di tiap layar; aplikasi layar penuh hanya menyimpan pulau di layarnya. Layar yang dicabut menyerahkannya ke layar utama.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Pemberitahuan baru dan hal yang disimpan Brim tampil sejenak di pulau yang tertutup. Diamkan penunjuk di situ untuk membukanya.
+How long a pop-up stays.	Berapa lama munculan bertahan.
+Show the volume on the island when it changes.	Tampilkan volume di pulau saat berubah.
+Brim takes the volume keys itself, so only the island shows the change.	Brim mengambil tombol volume sendiri, jadi hanya pulau yang menampilkan perubahan.
+Show when they turn on or off.	Tampilkan saat menyala atau mati.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Tampilkan kecerahan saat berubah, saat PC dicolok atau dicabut atau baterainya lemah, dan speaker atau headphone mana yang kini memutar suara.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Tersambung dan terputus, dengan daya, untuk perangkat yang melaporkannya ke Windows.
+While another app uses the microphone, the island shows it with a call timer.	Saat aplikasi lain memakai mikrofon, pulau menampilkannya dengan pengatur waktu panggilan.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Saat browser mengunduh ke folder Unduhan Anda, pulau menampilkan file dan ukurannya sejauh ini, lalu memberi tahu saat selesai.
+A green dot while another app uses the camera, an orange one for the microphone.	Titik hijau saat aplikasi lain memakai kamera, titik oranye untuk mikrofon.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Aplikasi yang membiarkan mikrofon atau kamera terbuka di latar, berdasarkan nama dan dipisahkan koma, agar hanya pemakaian nyata yang menyalakan titik.
+What's playing in any app, with controls.	Yang sedang diputar di aplikasi mana pun, dengan kontrol.
+Your sites in a small browser under the island, signed in.	Situs Anda di browser kecil di bawah pulau, sudah masuk.
+What the island has announced, newest first.	Yang telah diumumkan pulau, terbaru dulu.
+A shelf for files, and Send to phone.	Rak untuk file, dan Kirim ke ponsel.
+What you copied, ready to copy again.	Yang Anda salin, siap disalin lagi.
+Today, a focus timer, weather and system stats.	Hari ini, timer fokus, cuaca, dan statistik sistem.
+Brightness, volume, radios and power mode.	Kecerahan, volume, radio, dan mode daya.
+Screenshot, snip, record, and six favourites.	Tangkapan layar, potong, rekam, dan enam favorit.
+Your phone as a touchpad and remote.	Ponsel Anda sebagai touchpad dan remote.
+Mic mute, devices and a camera mirror.	Bisukan mikrofon, perangkat, dan cermin kamera.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Tempel tautan Chrome Web Store atau Edge Add-ons-nya, lalu tekan Tambah di halaman yang terbuka. Pemblokir iklan dan Dark Reader paling cocok: jendela situs tak punya bilah alat.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Itu bukan tautan Chrome Web Store atau Edge Add-ons ke halaman ekstensi.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Folder berisi manifest.json, untuk ekstensi yang tidak ada di toko atau yang sedang Anda buat. Dimuat saat jendela situs dibuka berikutnya.
+How many clips to keep. Pinned clips don't count and never expire.	Berapa banyak klip yang disimpan. Klip tersemat tidak dihitung dan tak pernah kedaluwarsa.
+Clips older than this are dropped.	Klip yang lebih lama dari ini dihapus.
+Cards in a row, or a compact list.	Kartu berjajar, atau daftar ringkas.
+Copy Windows notifications into the island and its Notifications tab.	Salin pemberitahuan Windows ke pulau dan tab Pemberitahuan.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Pemberitahuan menampilkan jam masuknya, seperti 14:05, bukan berapa lama yang lalu.
+Takes effect when Brim next starts.	Berlaku saat Brim dimulai lagi.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Agen coding di pulau: pil menampilkan agen yang bekerja, dan pemberitahuan muncul saat agen membutuhkan Anda. Claude Code tersambung di bawah; harness Anda sendiri bisa mengirim input hook ke /agent di port pemberitahuan, menyebut namanya di header X-Agent.
+A notice when an agent ends its turn, not only when it needs you.	Pemberitahuan saat agen mengakhiri gilirannya, bukan hanya saat membutuhkan Anda.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Tersambung: hook Brim ada di pengaturan Claude Code. Putuskan hanya mengeluarkan hook itu.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Menambahkan hook ke pengaturan Claude Code yang memberi tahu Brim apa yang sedang dikerjakan. Salinan file disimpan terlebih dulu.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC atau LIVE dengan waktu dan adegan di pil, serta pintasan (di Tombol) untuk memulai dan menghentikan. Di OBS, centang Tools → WebSocket Server Settings → Enable WebSocket server.
+On: the port and password are read from OBS on this PC. Off: type them below.	Aktif: port dan kata sandi dibaca dari OBS di PC ini. Mati: ketik di bawah.
+OBS's WebSocket port, 4455 unless changed.	Port WebSocket OBS, 4455 kecuali diubah.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Kosongkan jika autentikasi mati di OBS. Disimpan di PC ini dalam pengaturan Brim.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Nama kanal atau tautan twitch.tv-nya. Hanya baca, tanpa masuk: tak ada yang bisa diposting.
+Each new message shows for a few seconds while the island is closed.	Setiap pesan baru tampil beberapa detik saat pulau tertutup.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Tempat editor Anda menulis hasil render, dipisahkan titik koma. File yang bertambah besar di sana tampil di pulau seperti unduhan, dan munculan memberi tahu saat selesai.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Saat Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita, atau Blender di depan dengan Lampu malam menyala, pulau memberi tahu, dengan tombol untuk mematikannya.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Lepaskan satu foto atau video ke rak dan pulau menyebut ukuran, durasi, dan besar filenya.
+Your voice goes into screen recordings.	Suara Anda masuk ke rekaman layar.
+What the PC plays goes into screen recordings too.	Suara yang diputar PC juga masuk ke rekaman layar.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	Hari, tanggal, dan jam dalam huruf besar di wallpaper, di bawah setiap jendela. Seret untuk memindahkan; gulir di atasnya untuk mengubah ukuran.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Klasik merenggangkan nama hari dalam huruf kapital besar. Tanggal besar membuat angka tanggal besar dengan sisanya di samping. Kata bertumpuk memberi hari, tanggal, dan jam satu baris masing-masing. Garis luar menggambar nama hari sebagai huruf berongga. Waktu mono menampilkan jam dengan angka besar yang rata. Klik kanan jam di desktop untuk kembali ke sini.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Pilih di mana saja pada roda: tengahnya putih. Bilah di bawahnya dari hitam hingga paling terang.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Video milik Anda diputar di belakang ikon desktop, di layar utama. Berhenti sejenak saat jendela menutupi desktop atau game di depan, dan mengembalikan memorinya setelah semenit tak terlihat siapa pun.
+Off.	Mati.
+Choose a video to start.	Pilih video untuk memulai.
+Turns every colour around the colour wheel: 180 makes blue orange.	Memutar setiap warna di roda warna: 180 membuat biru menjadi oranye.
+Less colour to the left, more to the right. 100 is the video as made.	Lebih sedikit warna ke kiri, lebih banyak ke kanan. 100 adalah video seperti aslinya.
+Darker below 0, lighter above it.	Lebih gelap di bawah 0, lebih terang di atasnya.
+100 is the video as made.	100 adalah video seperti aslinya.
+All four back to the video's own colours.	Keempatnya kembali ke warna asli video.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Ubin tersemat dan jam hari tetap di tempat; menyeretnya tak berpengaruh. Klik kanan ubin tersemat untuk melepasnya dari desktop.
+The tiles leave the desktop; they stay on the Widgets tab.	Ubin meninggalkan desktop; tetap ada di tab Widget.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Yang dihitung mundur oleh widget Hitung mundur: perjalanan, ujian, peluncuran.
+The day it counts to, written year-month-day, like 2026-12-25.	Hari tujuan hitungan, ditulis tahun-bulan-hari, seperti 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Hingga tiga, dipisahkan koma. Widget Cek situs menanyai masing-masing tiap menit apakah aktif; hanya alamat yang dikirim, seperti kunjungan biasa.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	Dalam panggilan yang bertepatan dengan acara di kalender itu, pil menampilkan sisa waktu rapat.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Untuk widget Berikutnya: alamat .ics pribadi yang diberikan kalender Anda (Google: Setelan → kalender Anda → Alamat rahasia dalam format iCal). Tetap di PC ini dan dibaca tiap 15 menit.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Yang diukur widget Ping: nama atau alamat, dengan :port untuk server game. Kosong memakai Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Hingga tiga simbol untuk widget Harga: saham (AAPL), koin (BTC), pasangan mata uang (EURUSD), atau indeks (^GSPC). Tambahkan harga agar diberi tahu saat dilewati: BTC>70000 atau AAPL<180. Dibaca dari Yahoo Finance tiap dua menit saat widget tampil, atau terus saat ada peringatan.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Tempat widget Foto mencari gambar, termasuk subfolder. Kosong memakai folder Gambar Anda; tak ada yang keluar dari PC ini.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Sistem mengikuti pengaturan wilayah Windows. Setiap jam yang ditampilkan Brim mengikuti ini: pulau, widget, jam hari, dan pengingat.
+A city the Clock widget shows under your own time.	Kota yang ditampilkan widget Jam di bawah waktu Anda.
+With two or three cities the Clock widget lists them beside your time.	Dengan dua atau tiga kota, widget Jam mencantumkannya di samping waktu Anda.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Ditampilkan di Statistik sistem saat PC melaporkannya: CPU dari zona termal Windows, GPU dari driver NVIDIA.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabyte per detik, seperti tampilan unduhan, atau megabit, seperti tes kecepatan dan paket internet.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Saat berbunyi, pulau menampilkannya dengan Tunda dan Selesai. Sampai dijawab, berbunyi tiap 15 detik hingga satu menit.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Minimal duduk di ubin seperti yang lain; Berwarna mewarnai ubin dengan warna langit.
+Show temperatures in °F instead of °C.	Tampilkan suhu dalam °F, bukan °C.
+Minutes of work per round.	Menit kerja per putaran.
+Minutes of rest after each round.	Menit istirahat setelah setiap putaran.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab menampilkan jendela Anda dengan gaya di bawah, yang dipilih di depan. Tab atau panah untuk lanjut, lepas Alt untuk berpindah, Esc untuk tetap, atau klik jendela. Jika mati, pengalih bawaan Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Cincin memutar jendela mengelilingi lingkaran. Kipas membentangkannya seperti kartu di tangan. Balik 3D menumpuknya miring dan membaliknya satu per satu.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Tekan tombol baru, dengan Ctrl atau Alt. Esc membatalkan, Backspace menghapusnya.
+Not set. Click to give it a shortcut.	Belum diatur. Klik untuk memberinya pintasan.
+Another app already uses this shortcut. Click it to pick another.	Aplikasi lain sudah memakai pintasan ini. Klik untuk memilih yang lain.
+Click the keys to change them.	Klik tombolnya untuk mengubah.
+Put every shortcut back to how Brim came.	Kembalikan setiap pintasan seperti saat Brim baru dipasang.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Pulau yang muncul di tepi layar Windows: musik, web, pemberitahuan, file, papan klip, widget, kontrol cepat, peluncur, dan cek panggilan. Ditulis dengan Rust.
+Close the island until you start Brim again.	Tutup pulau sampai Anda menjalankan Brim lagi.
+Preview. Changes apply to the island right away.	Pratinjau. Perubahan langsung diterapkan ke pulau.
+Today	Hari ini
+The date, the week number and this week.	Tanggal, nomor minggu, dan minggu ini.
+A Pomodoro timer you start on the island.	Timer Pomodoro yang Anda mulai di pulau.
+Now, and today's high and low.	Sekarang, serta suhu tertinggi dan terendah hari ini.
+System stats	Statistik sistem
+CPU, GPU and memory as they move.	CPU, GPU, dan memori saat berubah.
+The time in big digits, with the day.	Jam dalam angka besar, dengan harinya.
+Analog clock	Jam analog
+A plain clock face with two hands.	Muka jam polos dengan dua jarum.
+To do	Daftar tugas
+A short list you tick off.	Daftar pendek yang Anda centang.
+Note	Catatan
+A sticky note. Click it to write.	Catatan tempel. Klik untuk menulis.
+Days left until a date you set.	Sisa hari sampai tanggal yang Anda atur.
+Progress	Kemajuan
+How much of today, the week, the month and the year has gone.	Seberapa banyak hari ini, minggu, bulan, dan tahun yang telah lewat.
+Battery	Baterai
+This PC's charge and whether it's plugged in.	Daya PC ini dan apakah sedang dicolok.
+Sun and moon	Matahari dan bulan
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Matahari terbit, terbenam, lama siang, dan bulan malam ini, untuk tempat cuaca Anda.
+Music cover	Sampul musik
+The song playing as its cover, with play and skip.	Lagu yang diputar sebagai sampulnya, dengan putar dan lewati.
+Photos	Foto
+Your pictures, a new one every half minute.	Gambar Anda, yang baru setiap setengah menit.
+Plain weather	Cuaca polos
+The temperature, the sky and today's high and low, in words.	Suhu, langit, dan tertinggi serta terendah hari ini, dalam kata-kata.
+The weekday in spaced capitals, with the date and time.	Nama hari dalam huruf kapital renggang, dengan tanggal dan jam.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Hingga tiga saham, koin, atau pasangan mata uang, dan geraknya hari ini.
+Batteries	Semua baterai
+This PC, headphones, mouse and more: whatever reports its charge.	PC ini, headphone, mouse, dan lainnya: apa pun yang melaporkan dayanya.
+Play time	Waktu main
+How long you've played full-screen games today, counted on your PC only.	Berapa lama Anda main game layar penuh hari ini, dihitung di PC Anda saja.
+Up next	Berikutnya
+What's left on today's calendar, from a calendar address you add.	Sisa agenda kalender hari ini, dari alamat kalender yang Anda tambahkan.
+Screen time	Waktu layar
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Berapa lama Anda memakai PC ini hari ini, dan aplikasi yang paling sering dipakai. Dihitung di sini, disimpan di sini.
+Currency rates	Kurs mata uang
+Up to three exchange rates you pick, updated daily.	Hingga tiga kurs pilihan Anda, diperbarui setiap hari.
+Spinning record	Piringan berputar
+The song playing as a record that turns while it plays.	Lagu yang diputar sebagai piringan hitam yang berputar selama diputar.
+Calculator	Kalkulator
+Type a sum; Enter keeps the answer to go on from.	Ketik hitungan; Enter menyimpan jawabannya untuk dilanjutkan.
+How quickly the internet answers, and the last two minutes.	Seberapa cepat internet menjawab, dan dua menit terakhir.
+Website check	Cek situs
+Whether a site you set is up, and how fast it answers.	Apakah situs yang Anda atur aktif, dan seberapa cepat menjawab.
+Air quality	Kualitas udara
+The European air quality index and fine dust, for your weather place.	Indeks kualitas udara Eropa dan debu halus, untuk tempat cuaca Anda.
+Offline	Luring
+Nothing here reports a charge	Tak ada yang melaporkan daya di sini
+No games yet	Belum ada game
+Counting from now	Menghitung mulai sekarang
+All day	Sepanjang hari
+same time	waktu sama
+New moon	Bulan baru
+Waxing crescent	Sabit awal
+First quarter	Paruh awal
+Waxing gibbous	Cembung awal
+Full moon	Purnama
+Waning gibbous	Cembung akhir
+Last quarter	Paruh akhir
+Waning crescent	Sabit akhir
+Set sites in Settings → Widgets	Atur situs di Pengaturan → Widget
+Checking…	Memeriksa…
+Down	Mati
+Pick a weather place first	Pilih tempat cuaca dulu
+Reading…	Membaca…
+Something to do, then Enter	Sesuatu yang dikerjakan, lalu Enter
+Nothing yet. Press + to add.	Belum ada. Tekan + untuk menambah.
+A note. Click to write.	Catatan. Klik untuk menulis.
+Set what and when in Settings → Widgets.	Atur apa dan kapan di Pengaturan → Widget.
+day to go	hari lagi
+days to go	hari lagi
+days since	hari berlalu
+Set a weather place for sunrise and sunset.	Atur tempat cuaca untuk matahari terbit dan terbenam.
+The sun doesn't set or rise today	Hari ini matahari tidak terbenam atau terbit
+Pick a weather place in Settings → Widgets	Pilih tempat cuaca di Pengaturan → Widget
+Getting the weather…	Mengambil cuaca…
+Add a calendar address in Settings → Widgets	Tambahkan alamat kalender di Pengaturan → Widget
+Reading your calendar…	Membaca kalender Anda…
+Nothing else today	Tidak ada lagi hari ini
+Add symbols in Settings → Widgets	Tambahkan simbol di Pengaturan → Widget
+Fetching…	Mengambil…
+Rates	Kurs
+Pick currencies in Settings → Widgets	Pilih mata uang di Pengaturan → Widget
+No pictures found yet	Belum ada gambar ditemukan
+Day	Hari
+Week	Minggu
+Month	Bulan
+Year	Tahun
+This PC	PC ini
+No battery: this PC runs on mains power.	Tanpa baterai: PC ini memakai listrik langsung.
+Charging	Mengisi daya
+MONDAY	SENIN
+TUESDAY	SELASA
+WEDNESDAY	RABU
+THURSDAY	KAMIS
+FRIDAY	JUMAT
+SATURDAY	SABTU
+SUNDAY	MINGGU
+Monday	Senin
+Tuesday	Selasa
+Wednesday	Rabu
+Thursday	Kamis
+Friday	Jumat
+Saturday	Sabtu
+Sunday	Minggu
+January	Januari
+February	Februari
+March	Maret
+April	April
+May	Mei
+June	Juni
+July	Juli
+August	Agustus
+September	September
+October	Oktober
+November	November
+December	Desember
+MON	SEN
+TUE	SEL
+WED	RAB
+THU	KAM
+FRI	JUM
+SAT	SAB
+SUN	MIN
+JANUARY	JANUARI
+FEBRUARY	FEBRUARI
+MARCH	MARET
+APRIL	APRIL
+MAY	MEI
+JUNE	JUNI
+JULY	JULI
+AUGUST	AGUSTUS
+SEPTEMBER	SEPTEMBER
+OCTOBER	OKTOBER
+NOVEMBER	NOVEMBER
+DECEMBER	DESEMBER
+JAN	JAN
+FEB	FEB
+MAR	MAR
+APR	APR
+JUN	JUN
+JUL	JUL
+AUG	AGU
+SEP	SEP
+OCT	OKT
+NOV	NOV
+DEC	DES
+Clear sky	Cerah
+Partly cloudy	Sebagian berawan
+Cloudy	Berawan
+Fog	Kabut
+Drizzle	Gerimis
+Rain	Hujan
+Snow	Salju
+Showers	Hujan lokal
+Thunderstorm	Badai petir
+Nothing set. Type what and when, then Enter.	Belum ada. Ketik apa dan kapan, lalu Enter.
+In 10 min	Dalam 10 menit
+In an hour	Dalam satu jam
+Tomorrow 9:00	Besok 9:00
+Double-click to reset	Klik dua kali untuk mengatur ulang
+Break	Istirahat
+Pick a place	Pilih tempat
+Needs you	Butuh Anda
+On a call	Sedang menelepon
+Snooze	Tunda
+Remind me again in 10 minutes	Ingatkan lagi dalam 10 menit
+Battery low	Baterai lemah
+Couldn't read the screen	Tidak bisa membaca layar
+Screenshot saved	Tangkapan layar disimpan
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	NYALA
+OFF	MATI
+Focus session done	Sesi fokus selesai
+Break's over	Istirahat selesai
+Ready for another round	Siap untuk babak berikutnya
+Reminder	Pengingat
+Recording saved	Rekaman disimpan
+Sent to your phone	Terkirim ke ponsel Anda
+{} chars	{} karakter
+{} and {} more	{} dan {} lainnya
+Picture {}×{}	Gambar {}×{}
+{} asks to join	{} minta bergabung
+and {} more	dan {} lainnya
+Downloaded {}×	Diunduh {}×
+Stop  {}	Berhenti  {}
+peak {} ms	puncak {} ms
+Down · {}	Mati · {}
+Answers {}	Menjawab {}
+{}h {}m of daylight	{} j {} m siang hari
+Today {}° to {}°	Hari ini {}° sampai {}°
+{}h {}m left	Sisa {} j {} m
+{} min left	Sisa {} mnt
+{}: drop outside to pin	{}: lepas di luar untuk menyematkan
+{} h {} min	{} j {} mnt
+{} min	{} mnt
+Next: {}, in {}	Berikutnya: {}, dalam {}
+in {} h {} min	dalam {} j {} mnt
+in {} min	dalam {} mnt
+{} min, then back to it	{} mnt, lalu kembali
+{} + {} min	{} + {} mnt
+Week {}	Minggu {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Kamera tidak tersedia: {}. Periksa Pengaturan Windows > Privasi & keamanan > Kamera.
+Can't reach Twitch: {}	Tidak bisa menjangkau Twitch: {}
+Port {} is busy: {}	Port {} sedang dipakai: {}
+Windows wouldn't start counting (error {}).	Windows tidak mau mulai menghitung (galat {}).
+{} copied	{} disalin
+Power mode: {}	Mode daya: {}
+{} needs you	{} membutuhkan Anda
+{} is done	{} selesai
+Night light is on: colours in {} look warmer than they are	Lampu malam menyala: warna di {} tampak lebih hangat dari aslinya
+{} connected · {}%	{} terhubung · {}%
+{} disconnected	{} terputus
+Downloaded {}	Diunduh {}
+Finished {}	Selesai {}
+{} minute break	Istirahat {} menit
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows menolak akses notifikasi untuk aplikasi ini ({}). Windows hanya membagikan notifikasi dengan aplikasi terpaket (MSIX).
+OBS didn't answer: {}	OBS tidak menjawab: {}
+OBS closed the connection: {}	OBS menutup koneksi: {}
+No rate for {}	Tidak ada kurs untuk {}
+The feed answered {}	Feed menjawab {}
+No price for {}	Tidak ada harga untuk {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Nama dipisah koma. Sedang diputar: {}.
+{}. Restart Brim once it's free.	{}. Mulai ulang Brim setelah port kosong.
+Connected{}.	Terhubung{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{} dari 4 dipilih. Klik angka untuk menghapus, + untuk menambah; tampil sesuai urutan ditambahkan. Desk menyematkan ubin ke desktop, di bawah jendela; seret ke sana untuk memindah.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Prakiraan dari Open-Meteo; hanya tempat yang keluar dari PC ini.
+Version {}	Versi {}
+Can't play this video: {}	Tidak bisa memutar video ini: {}
+Location unavailable: {}	Lokasi tidak tersedia: {}
+Performance	Performa
+Every screen	Semua layar
+Screen {} · {} × {}	Layar {} · {} × {}
+Taskbar	Bilah tugas
+System tray	Baki sistem
+Choose which icons show	Pilih ikon yang tampil
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Windows memilih ikon di samping jam: nyalakan atau matikan di Ikon baki sistem lainnya pada pengaturan bilah tugasnya.
+Open Windows settings	Buka pengaturan Windows
+Windows' taskbar	Bilah tugas Windows
+Hide the taskbar	Sembunyikan bilah tugas
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Menyingkirkan bilah tugas Windows dari semua layar, agar jendela dapat tinggi penuh. Tombol Windows tetap membuka Start, dan roda gigi di pulau yang terbuka membuka pengaturan ini. Bilah tugas kembali seperti semula saat Anda mematikan ini atau keluar dari Brim.
+Auto-hide it while the island is on a side	Sembunyikan otomatis saat pulau di samping
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Saat pulau di kiri atau kanan, bilah tugas menyingkir sampai Anda mendorong penunjuk ke tepi bawah.
+Brim's taskbar	Bilah tugas Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Takik di sepanjang tepi bawah layar utama sebagai ganti bilah tugas Windows, dengan tampilan pulau: Start, aplikasi tersemat dan terbuka, serta jam. Klik kanan aplikasi untuk menyematkannya. Bilah tugas Windows kembali seperti semula saat Anda mematikan ini atau keluar dari Brim.
+Bar style	Gaya bilah
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Takik menggantung dari tepi bawah, seperti pulau menggantung dari atas. Pil melayang tepat di atas tepi, membulat seperti pulau saat diam.
+Pill	Pil
+Start	Start
+Play	Putar
+Pause	Jeda
+Quick settings	Pengaturan cepat
+Brim's Start	Start Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Tombol Start dan tombol Windows membuka Start milik Brim, dengan tampilan pulau: aplikasi tersemat, semua aplikasi, pencarian, dan daya. Klik kanan aplikasi untuk menyematkannya. Saat mati, Start Windows terbuka seperti biasa.
+Search apps	Cari aplikasi
+All apps	Semua aplikasi
+Right-click an app to pin it.	Klik kanan aplikasi untuk menyematkannya.
+No apps found	Aplikasi tidak ditemukan
+Loading…	Memuat…
+Lock	Kunci
+Sleep	Tidur
+Restart	Mulai ulang
+Shut down	Matikan
+Dock effect	Efek dock
+Icons grow as the pointer passes over them and push their neighbours aside.	Ikon membesar saat penunjuk melewatinya dan mendorong ikon di sebelahnya.
+Dock size	Ukuran dock
+How big the icon right under the pointer gets.	Seberapa besar ikon tepat di bawah penunjuk.
+Windows key + number	Tombol Windows + angka
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 sampai Win+9, dan Win+0, membawa aplikasi di posisi itu pada bilah tugas Brim ke depan, seperti pada bilah tugas Windows. Matikan jika program lain memakai tombol itu; tombol lalu diteruskan ke Windows atau program tersebut.
+Hide over maximized windows	Sembunyikan di atas jendela maksimal
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Jendela maksimal dan layar penuh mendapat seluruh layar, dan bilah tugas Brim menyingkir selama jendela itu di depan. Dorong penunjuk ke tepi bawah untuk memunculkannya. Saat mati, jendela berhenti di atas bilah tugas.
+Pin to taskbar	Sematkan ke bilah tugas
+Unpin from taskbar	Lepas sematan dari bilah tugas
+Close window	Tutup jendela
+Close all windows	Tutup semua jendela
+Window previews	Pratinjau jendela
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Letakkan penunjuk di aplikasi untuk melihat setiap jendelanya secara langsung, beserta judulnya. Klik salah satunya untuk membawanya ke depan, atau X untuk menutupnya. Mengklik aplikasi dengan beberapa jendela menampilkannya untuk dipilih. Saat mati, label menyebut nama aplikasi dan klik menuju jendela berikutnya.
+On every screen	Di setiap layar
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Bilah tugas di sepanjang tepi bawah setiap layar, dengan Start, aplikasi Anda, lagu, timer, pengaturan cepat, dan jam.
+Each screen's own apps	Aplikasi milik tiap layar
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Setiap bilah tugas hanya menampilkan aplikasi yang terbuka di layarnya, aplikasi tersemat ada di semuanya, dan aplikasi yang dibuka dari satu bilah terbuka di layarnya. Saat mati, setiap bilah menampilkan semua aplikasi.
+Bottom	Bawah
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Di sepanjang tepi bawah layar, atau di sisi kiri atau kanannya. Di sisi pulau, pulau pindah ke atas agar keduanya tidak bertemu.
+Show every tray icon	Tampilkan semua ikon baki
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Semua ikon baki ada di bilah tugas Brim, tidak ada yang disimpan di balik panah.
+Show hidden icons	Tampilkan ikon tersembunyi

@@ -4,11 +4,14 @@
 mod call;
 mod clips;
 mod controls;
+mod deck;
 mod files;
 mod launcher;
 mod music;
 mod notes;
-mod widgets;
+pub(crate) mod tiles;
+pub(crate) mod web;
+pub(crate) mod widgets;
 
 use eframe::egui::{Align2, Pos2, Rect, Ui};
 
@@ -21,12 +24,32 @@ pub fn at(card: Rect, x: f32, y: f32) -> Pos2 {
 }
 
 /// An icon with a title and a line under it, centred around `y`.
-pub fn empty_state(ui: &Ui, card: Rect, y: f32, icon: Icon, title: &str, body: &str, pal: &Palette) {
+pub fn empty_state(
+    ui: &Ui,
+    card: Rect,
+    y: f32,
+    icon: Icon,
+    title: &str,
+    body: &str,
+    pal: &Palette,
+) {
     let p = ui.painter();
     let cx = card.center().x;
     icons::at(p, icon, Pos2::new(cx, card.top() + y), 18.0, pal.text);
-    p.text(Pos2::new(cx, card.top() + y + 26.0), Align2::CENTER_CENTER, title, theme::semibold(13.0), pal.text);
-    p.text(Pos2::new(cx, card.top() + y + 43.0), Align2::CENTER_CENTER, body, theme::sans(11.5), pal.dim);
+    p.text(
+        Pos2::new(cx, card.top() + y + 26.0),
+        Align2::CENTER_CENTER,
+        title,
+        theme::semibold(13.0),
+        pal.text,
+    );
+    p.text(
+        Pos2::new(cx, card.top() + y + 43.0),
+        Align2::CENTER_CENTER,
+        body,
+        theme::sans(11.5),
+        pal.dim,
+    );
 }
 
 /// "now", "8m", "3h", "2d".

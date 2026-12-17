@@ -1,0 +1,769 @@
+Music	Müzik
+Web	Web
+Notifications	Bildirimler
+Files	Dosyalar
+Clipboard	Pano
+Widgets	Bileşenler
+Controls	Denetimler
+Launcher	Başlatıcı
+Phone	Telefon
+Call	Arama
+A touchpad, media keys and a slide clicker.	Dokunmatik yüzey, medya tuşları ve slayt kumandası.
+Add a site	Site ekle
+Add a site: any page, signed in, one click away.	Site ekle: herhangi bir sayfa, oturum açık, bir tık uzakta.
+Add files to the shelf	Dosyaları rafa ekle
+Add files	Dosya ekle
+Add	Ekle
+All	Tümü
+Allow	İzin ver
+Both need the same Wi-Fi.	İkisi de aynı Wi-Fi'da olmalı.
+Can't send right now	Şu anda gönderilemiyor
+Check camera	Kamerayı kontrol et
+Check your mic and speaker before you join.	Katılmadan önce mikrofonu ve hoparlörü kontrol edin.
+Choose an app, file or folder	Uygulama, dosya veya klasör seçin
+Choose in Windows sound settings	Windows ses ayarlarından seçin
+Clear all but pinned	Sabitlenenler dışında hepsini temizle
+Clear	Temizle
+Click to mute	Sesi kapatmak için tıklayın
+Click to open. Right-click to remove.	Açmak için tıklayın. Kaldırmak için sağ tıklayın.
+Click to unmute	Sesi açmak için tıklayın
+Copied	Kopyalandı
+Copy text, links, files or pictures and they line up here.	Metin, bağlantı, dosya veya resim kopyalayın; burada sıralanırlar.
+Copy the colour under the pointer	İşaretçinin altındaki rengi kopyala
+Cycle the Windows power mode	Windows güç modunu değiştir
+Deny	Reddet
+Done	Bitti
+Drop files here	Dosyaları buraya bırakın
+File	Dosya
+Focus	Odak
+Go live or end the stream in OBS	OBS'de yayını başlat veya bitir
+Hide or show the island	Adayı gizle veya göster
+Hide the island	Adayı gizle
+Image	Resim
+Images	Resimler
+Link	Bağlantı
+Links	Bağlantılar
+Looking for lyrics…	Şarkı sözleri aranıyor…
+Lyrics, fullscreen	Şarkı sözleri, tam ekran
+Mic muted	Mikrofon kapalı
+Mic on	Mikrofon açık
+Mute or unmute the microphone	Mikrofonu kapat veya aç
+Mute	Sesi kapat
+Muted	Sessiz
+New reminder	Yeni anımsatıcı
+New snippet	Yeni metin parçası
+Night light	Gece ışığı
+No lyrics found for this song.	Bu şarkının sözleri bulunamadı.
+No microphone	Mikrofon yok
+No phones yet. Ones that open the page ask here.	Henüz telefon yok. Sayfayı açan telefonlar burada izin ister.
+No speaker	Hoparlör yok
+Not found	Bulunamadı
+Nothing copied yet	Henüz bir şey kopyalanmadı
+Nothing of this kind	Bu türde bir şey yok
+Nothing playing	Çalan bir şey yok
+Nothing to install: your phone's browser opens it.	Kurulacak bir şey yok: telefonun tarayıcısı açar.
+Nothing yet	Henüz bir şey yok
+Notifications and things Brim saves show up here.	Bildirimler ve Brim'in kaydettikleri burada görünür.
+Now	Şimdi
+Off until you turn it on. You allow each phone here.	Siz açana kadar kapalı. Her telefona buradan izin verirsiniz.
+Off	Kapalı
+On battery	Pilde
+On	Açık
+Open Brim	Brim'i aç
+Open or close the card	Kartı aç veya kapat
+PHONE REMOTE	TELEFONDAN KUMANDA
+Parked here until you need them	Gerekene kadar burada bekliyorlar
+Pick another filter to see the rest.	Geri kalanını görmek için başka bir filtre seçin.
+Pinned	Sabitlendi
+Play or pause	Oynat veya duraklat
+Play something in any app and it shows up here.	Herhangi bir uygulamada bir şey çalın, burada görünür.
+Plug one in to talk	Konuşmak için bir tane takın
+Plugged in	Prize takılı
+Point your phone's camera at the code to download it.	İndirmek için telefonun kamerasını koda tutun.
+Power	Güç
+Put a file on the shelf first, then send it.	Önce rafa bir dosya koyun, sonra gönderin.
+Quit Brim	Brim'den çık
+Ready for calls	Aramalara hazır
+Recent	Son kullanılanlar
+Record	Kaydet
+Remove	Kaldır
+SEND TO PHONE	TELEFONA GÖNDER
+Scan with your phone's camera	Telefonun kamerasıyla tarayın
+Screenshot of every screen, to Pictures and the shelf	Tüm ekranların görüntüsü, Resimler'e ve rafa
+Screenshot	Ekran görüntüsü
+Send to phone	Telefona gönder
+Settings…	Ayarlar…
+Shelf	Raf
+Show as a list	Liste olarak göster
+Show as cards	Kart olarak göster
+Snip	Kırp
+Snippets	Metin parçaları
+Sound on	Ses açık
+Start or stop recording in OBS	OBS'de kaydı başlat veya durdur
+Start or stop recording the screen	Ekran kaydını başlat veya durdur
+Start, pause or resume the focus timer	Odak sayacını başlat, duraklat veya sürdür
+Starting the camera…	Kamera başlatılıyor…
+Stop sharing	Paylaşımı durdur
+Stop	Durdur
+Switch to the next sound output	Sonraki ses çıkışına geç
+Test	Dene
+Text	Metin
+Turn off	Kapat
+Turn on	Aç
+Type an address, like music.youtube.com	Bir adres yazın, örneğin music.youtube.com
+Type the text to keep, then Enter	Saklanacak metni yazıp Enter'a basın
+Your phone, as a remote for this PC	Telefonunuz, bu bilgisayarın kumandası olarak
+General	Genel
+Appearance	Görünüm
+Island	Ada
+Panels	Paneller
+Keys	Tuşlar
+About	Hakkında
+Search settings	Ayarlarda ara
+SETTINGS	AYARLAR
+Results	Sonuçlar
+Language	Dil
+Same as Windows	Windows ile aynı
+Startup	Başlangıç
+Start with Windows	Windows ile başlat
+Opening	Açılış
+Open on	Açılacak yer
+Last tab	Son sekme
+Hover delay	Üzerine gelme gecikmesi
+Slim strip under full windows	Tam pencerelerin altında ince şerit
+Hidden until hover	Üzerine gelene kadar gizli
+Reverse scrolling	Ters kaydırma
+Hide for full-screen apps	Tam ekran uygulamalarda gizle
+Draw with the processor	İşlemciyle çiz
+Per-app rules	Uygulama başına kurallar
+New rule	Yeni kural
+Show	Göster
+Slim	İnce
+Hide	Gizle
+Add rule	Kural ekle
+Gamer overlay	Oyuncu katmanı
+Over every full-screen app	Her tam ekran uygulamanın üstünde
+Show it everywhere	Her yerde göster
+FPS counter	FPS sayacı
+Allow…	İzin ver…
+Download	İndirme
+Upload	Yükleme
+Clock	Saat
+Usage bars	Kullanım çubukları
+Strip background	Şerit arka planı
+Black	Siyah
+Glass	Cam
+None	Yok
+When nothing's on	Hiçbir şey yokken
+Nothing	Hiçbir şey
+Cat	Kedi
+Dog	Köpek
+Bunny	Tavşan
+Data	Veriler
+Clipboard history	Pano geçmişi
+Data folder	Veri klasörü
+Open	Aç
+Surface	Yüzey
+Glass blur	Cam bulanıklığı
+Accent	Vurgu
+Font	Yazı tipi
+System	Sistem
+Music from	Müzik kaynağı
+Every app	Her uygulama
+Only these	Yalnızca bunlar
+All but these	Bunlar hariç hepsi
+Apps	Uygulamalar
+Visualizer	Görselleştirici
+Pixels	Pikseller
+Bars	Çubuklar
+Progress bar	İlerleme çubuğu
+Music background	Müzik arka planı
+Cover	Kapak
+Plain	Düz
+Lyrics in the pill	Hapta şarkı sözü
+Song title in the pill	Hapta şarkı adı
+Motion	Hareket
+Fluid	Akıcı
+Balanced	Dengeli
+Battery saver	Pil tasarrufu
+Animation speed	Animasyon hızı
+Relaxed	Rahat
+Normal	Normal
+Quick	Hızlı
+Corners	Köşeler
+Size	Boyut
+Open size	Açık boyut
+Accessibility	Erişilebilirlik
+Reduce motion	Hareketi azalt
+Higher contrast text	Daha yüksek kontrastlı metin
+Keep notices longer	Bildirimleri daha uzun tut
+Place	Yer
+Position	Konum
+Top	Üst
+Left	Sol
+Right	Sağ
+Along the top	Üst kenar boyunca
+Centre	Orta
+Height on the side	Yandaki yükseklik
+Notch	Çentik
+Distance from the edge	Kenardan uzaklık
+Screen	Ekran
+Main	Ana
+Pop-ups	Açılır pencereler
+Notification pop-up	Bildirim açılır penceresi
+Pop-up time	Açılır pencere süresi
+Volume	Ses düzeyi
+Hide the Windows volume pop-up	Windows ses açılır penceresini gizle
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock ve Scroll Lock
+Brightness, battery and sound output	Parlaklık, pil ve ses çıkışı
+Bluetooth devices	Bluetooth cihazları
+Live activities	Canlı etkinlikler
+Calls	Aramalar
+Downloads	İndirilenler
+Camera and microphone dots	Kamera ve mikrofon noktaları
+Ignore these apps	Bu uygulamaları yok say
+Tabs	Sekmeler
+Web extensions	Web uzantıları
+Add an extension	Uzantı ekle
+Load an unpacked folder	Paketlenmemiş klasör yükle
+Choose folder…	Klasör seç…
+Choose an unpacked extension	Paketlenmemiş uzantı seç
+Keep	Sakla
+Forget after	Şu süre sonra unut
+Layout	Düzen
+Cards	Kartlar
+List	Liste
+Clock times	Saat olarak
+Mirror Windows notifications	Windows bildirimlerini yansıt
+Notices from scripts	Betiklerden bildirimler
+Port	Bağlantı noktası
+AI agents	Yapay zekâ ajanları
+Show AI agents	Yapay zekâ ajanlarını göster
+Tell me when one finishes	Biri bitince haber ver
+Disconnect	Bağlantıyı kes
+Connect	Bağlan
+Looking for OBS…	OBS aranıyor…
+Connect to OBS	OBS'ye bağlan
+Use OBS's own settings	OBS'nin kendi ayarlarını kullan
+Password	Parola
+Stream chat	Yayın sohbeti
+Twitch channel	Twitch kanalı
+Show new messages on the island	Yeni mesajları adada göster
+Recording and screenshots	Kayıt ve ekran görüntüleri
+Export folders	Dışa aktarma klasörleri
+Night light warning	Gece ışığı uyarısı
+Media info on drop	Bırakınca medya bilgisi
+Record the microphone	Mikrofonu kaydet
+Record PC sound	Bilgisayar sesini kaydet
+Recordings	Kayıtlar
+Screenshots	Ekran görüntüleri
+Day clock	Gün saati
+Day clock on the desktop	Masaüstünde gün saati
+Style	Stil
+Classic	Klasik
+Big date	Büyük tarih
+Stacked words	Yığılmış kelimeler
+Outline	Dış hat
+Mono time	Mono saat
+Colour	Renk
+Live wallpaper	Canlı duvar kâğıdı
+Play a live wallpaper	Canlı duvar kâğıdı oynat
+No video chosen	Video seçilmedi
+Video	Video
+Choose a video…	Video seç…
+Choose a video	Video seç
+Hue	Ton
+Saturation	Doygunluk
+Brightness	Parlaklık
+Contrast	Kontrast
+As made	Orijinal
+Reset	Sıfırla
+Widgets tab	Pencere öğeleri sekmesi
+Four tiles	Dört kutucuk
+Remove one first: the tab holds four	Önce birini kaldırın: sekme dört tane alır
+On the Widgets tab	Pencere öğeleri sekmesinde
+Desk	Masa
+On the desktop	Masaüstünde
+Lock desktop widgets	Masaüstü öğelerini kilitle
+Take all widgets off the desktop	Tüm öğeleri masaüstünden kaldır
+Take all off	Hepsini kaldır
+Countdown	Geri sayım
+Summer trip	Yaz tatili
+Countdown date	Geri sayım tarihi
+Sites to watch	İzlenecek siteler
+Meeting clock	Toplantı saati
+Calendar address	Takvim adresi
+Ping	Ping
+Prices	Fiyatlar
+Currencies	Para birimleri
+Photos folder	Fotoğraf klasörü
+Pictures	Resimler
+Time	Saat
+Time format	Saat biçimi
+World clock	Dünya saati
+Second city	İkinci şehir
+Third city	Üçüncü şehir
+CPU and GPU temperature	CPU ve GPU sıcaklığı
+Network speed	Ağ hızı
+Reminders	Hatırlatıcılar
+Remind me	Bana hatırlat
+Reminder sound	Hatırlatıcı sesi
+Until answered	Yanıtlanana kadar
+Once	Bir kez
+Weather	Hava durumu
+Weather look	Hava durumu görünümü
+Minimal	Sade
+Colourful	Renkli
+No place yet	Henüz yer yok
+Use my location	Konumumu kullan
+Fahrenheit	Fahrenhayt
+Focus timer	Odak zamanlayıcısı
+Focus length	Odak süresi
+Break length	Mola süresi
+Brim's Alt+Tab	Brim'in Alt+Tab'ı
+Ring	Halka
+Fan	Yelpaze
+Flip 3D	3B çevirme
+Shortcuts	Kısayollar
+Not set	Ayarlanmadı
+Reset shortcuts	Kısayolları sıfırla
+Quit	Çık
+Search for a city	Şehir ara
+Searching…	Aranıyor…
+Wave	Dalga
+Comet	Kuyruklu yıldız
+Song shape	Şarkı şekli
+Simple	Basit
+Hearts	Kalpler
+Pure black	Saf siyah
+Pure white	Saf beyaz
+Rosé	Rosé
+Lavender	Lavanta
+Peach	Şeftali
+Graphite	Grafit
+Acrylic	Akrilik
+Sakura	Sakura
+Candy glass	Şeker cam
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Ada, açılır pencereleri ve bu pencere. Hemen değişir. Çeviriler eklenirken bazı metinler hâlâ İngilizce.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim oturum açtığınızda başlar ve ekranın kenarında sessizce durur.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Son sekme, bıraktığınız kartı yeniden açar. Müzik her zaman müzik kartını, hiçbir şey çalmıyorsa pencere öğelerini açar.
+How long the pointer rests on the island before it opens.	İşaretçinin ada üzerinde açılmadan önce ne kadar durması gerektiği.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Ekranı kaplayan büyütülmüş bir pencere varken ada ince bir çizgiye küçülür, böylece sekmeleri veya araç çubuklarını asla gizlemez.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	İşaretçi adanın olacağı yerde durana kadar ekranda hiçbir şey yok; sonra kart her zamanki gibi açılır. Açılır pencereler, aramalar, kayıt ve indirmeler yine görünür.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Ada üzerinde tekerleği ters çevirir: listeleri, sekmeleri ve ses düzeyini (kapalı adada kaydırarak). Farenizin kendi uygulaması zaten ters çeviriyorsa.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Tam ekran çalışan oyunlar, videolar ve slayt gösterileri tüm ekranı alır; bittiklerinde ada geri gelir.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Ada çevresinde siyah kutu veya titreme için; bunlar genelde ekran kartı sürücüsünden gelir. Biraz daha fazla işlemci kullanır. Brim'in bir sonraki açılışında geçerli olur: tepsiden çıkıp yeniden açın.
+The program's name as Windows shows it in Task Manager, without .exe.	Programın Görev Yöneticisi'nde göründüğü adı, .exe olmadan.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Bir uygulama öndeyken adanın ne yaptığı: her zamanki gibi görünür, ince çizgi olarak bekler veya gizlenir.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Tam ekran oyunlarda gizlenmek yerine FPS, CPU, GPU, RAM, indirme ve saati gösteren ince bir şerit. Oyunu kenarlıksız veya pencereli tam ekrana alın: özel tam ekranın üstüne hiçbir şey çizilemez.
+Browsers and videos too, not only games.	Yalnızca oyunlar değil, tarayıcılar ve videolar da.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Şeridi her zaman açık tut, masaüstünde de. Üzerine gelince kart her zamanki gibi açılır.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Bir oyunun karelerini saymak tek seferlik izin ister: İzin ver, Windows bir yöneticinin onayını istedikten sonra sizi Windows'un Performance Log Users grubuna ekler.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	İzin verdiyseniz Windows oturumunu kapatıp yeniden açın, sonra Brim'i kapatıp yeniden açın. O zamana kadar FPS bir çizgi gösterir.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Sayılıyor. Direct3D ile çizilen oyunlar saniyedeki karelerini, diğerleri bir çizgi gösterir.
+Frames per second of the game in front. Turn FPS on below.	Öndeki oyunun saniyedeki kare sayısı. FPS'yi aşağıdan açın.
+A thin bar under CPU, GPU and RAM.	CPU, GPU ve RAM altında ince bir çubuk.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Siyah her oyunun üstünde okunur. Cam adanın kendi yüzeyini korur. Yok yalnızca metni bırakır.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Müzik, zamanlayıcı veya kayıt yokken ada ince bir çizgi olarak bekleyebilir ya da gezinen, oturan, göz kırpan ve şekerleme yapan bir evcil hayvan tutabilir.
+Remove every clip that isn't pinned.	Sabitlenmemiş her öğeyi kaldır.
+Settings, clipboard pictures and the island's log live here.	Ayarlar, pano resimleri ve adanın günlüğü burada durur.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Adanın ve bu pencerenin rengi. Cam, Akrilik ve Şeker cam adanın arkasını bulanıklaştırır; ekran görüntülerine ve kayıtlara girmezler, böylece kendilerini asla bulanıklaştırmazlar.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Yarı saydam yüzeylerin adanın arkasını ne kadar yumuşak bulanıklaştırdığı. Düşük olan daha nettir.
+The dot under the open tab, the visualizer, progress and highlights.	Açık sekmenin altındaki nokta, görselleştirici, ilerleme ve vurgular.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Müzik kartının hangi oynatıcıları izlediği; böylece tarayıcıdaki bir video veya oyun onu ele geçirmez.
+Names separated by commas, as Windows reports them.	Windows'un bildirdiği adlar, virgülle ayrılmış.
+What moves on the resting pill while music plays.	Müzik çalarken dinlenen hapta hareket eden şey.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Müzik kartının şarkı ilerlemesini gösterme biçimi. Dalga çalarken dalgalanır, duraklatınca düzleşir; Pikseller parlak bir uca kadar parıldar; Kuyruklu yıldız sönen bir kuyruk ve atan bir baş sürükler; Şarkı şekli şarkıyı bir sıra çubuk olarak çizer; Basit düz bir çizgidir; Kalpler birer birer dolar.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Müzik kartının arkasında kapak renklerinde yumuşak çizgiler veya düz yüzey.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Şarkı çalarken söylenen satır hapta görünür. Sözler LRCLIB'den gelir; bu bilgisayardan yalnızca şarkı adı ve sanatçı çıkar.
+Show the song's name between the cover and the visualizer.	Şarkı adını kapak ile görselleştirici arasında göster.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Akıcı, ekranın tam kare hızında hafif bir sekmeyle açılır. Dengeli daha az seker ve saniyede 60 kare çizer. Pil tasarrufu sekmez, 30 çizer ve ortam efektlerini yavaşlatır.
+How quickly the island grows open and shrinks back.	Adanın ne kadar hızlı açılıp geri küçüldüğü.
+From square to fully round. The pill and the open card both follow it.	Köşeliden tam yuvarlağa. Hap ve açık kart ikisi de bunu izler.
+The pill, the card, this window and all their text scale together.	Hap, kart, bu pencere ve tüm metinleri birlikte ölçeklenir.
+How big the card is when the island opens. The resting pill keeps its size.	Ada açıldığında kartın ne kadar büyük olduğu. Dinlenen hap boyutunu korur.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Ada açılıp kapanırken sekme yok; hiçbir şey atmaz, kaymaz veya parıldamaz. Windows'un Animasyon efektleri kapalıyken de açık.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	İkincil metin adada ve burada daha parlak çizilir. Windows karşıtlık teması açıkken de açık.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Açılır pencereler, bildirimler ve diğer uyarılar adada iki kat uzun kalır, okumaya zaman kalsın diye.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Üstte ortada ya da ekranın sol veya sağ kenarına dik olarak; oradan yana doğru aynı karta açılır.
+Where on the top edge the island sits.	Adanın üst kenarda nerede durduğu.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Ekranın tepesinden altına. Orta kısım Başlat'tan, kapat düğmelerinden ve köşelerdeki pencere yaslamadan uzak kalır.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Üstte, havada duran bir hap yerine çentik gibi ekran kenarına yaslanır; üstü düz, omuzları kıvrımlı.
+Space between the screen's edge and the island.	Ekran kenarı ile ada arasındaki boşluk.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Adanın durduğu ekran. Her ekran seçeneği her ekrana bir ada koyar; tam ekran bir uygulama yalnızca kendi ekranındakini kaldırır. Çıkarılan ekran adayı ana ekrana verir.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Yeni bildirimler ve Brim'in kaydettikleri kapalı adada bir an görünür. Açmak için üzerinde durun.
+How long a pop-up stays.	Bir açılır pencerenin ne kadar kaldığı.
+Show the volume on the island when it changes.	Ses düzeyi değişince adada göster.
+Brim takes the volume keys itself, so only the island shows the change.	Brim ses tuşlarını kendisi alır, böylece değişikliği yalnızca ada gösterir.
+Show when they turn on or off.	Açılıp kapandıklarında göster.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Parlaklık değişince, bilgisayar prize takılıp çıkarılınca veya pili azalınca ve sesi şu an hangi hoparlör ya da kulaklığın çaldığını göster.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Bağlanma ve bağlantı kesilmesi, şarj düzeyiyle, bunu Windows'a bildiren cihazlar için.
+While another app uses the microphone, the island shows it with a call timer.	Başka bir uygulama mikrofonu kullanırken ada bunu bir arama sayacıyla gösterir.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Bir tarayıcı İndirilenler klasörünüze indirirken ada dosyayı ve şimdiye kadarki boyutunu gösterir, bitince haber verir.
+A green dot while another app uses the camera, an orange one for the microphone.	Başka bir uygulama kamerayı kullanırken yeşil nokta, mikrofon için turuncu nokta.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Mikrofonu veya kamerayı arka planda açık tutan uygulamalar, ada göre ve virgülle ayrılmış; böylece noktayı yalnızca gerçek kullanım yakar.
+What's playing in any app, with controls.	Herhangi bir uygulamada çalan, kontrollerle.
+Your sites in a small browser under the island, signed in.	Sitelerin adanın altındaki küçük bir tarayıcıda, oturum açık.
+What the island has announced, newest first.	Adanın duyurduğu şeyler, en yenisi önce.
+A shelf for files, and Send to phone.	Dosyalar için bir raf ve Telefona gönder.
+What you copied, ready to copy again.	Kopyaladıkların, yeniden kopyalanmaya hazır.
+Today, a focus timer, weather and system stats.	Bugün, odak zamanlayıcısı, hava durumu ve sistem bilgileri.
+Brightness, volume, radios and power mode.	Parlaklık, ses, kablosuz bağlantılar ve güç modu.
+Screenshot, snip, record, and six favourites.	Ekran görüntüsü, kırpma, kayıt ve altı favori.
+Your phone as a touchpad and remote.	Telefonun dokunmatik yüzey ve kumanda olarak.
+Mic mute, devices and a camera mirror.	Mikrofon sessize alma, cihazlar ve kamera aynası.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Chrome Web Mağazası veya Edge Eklentileri bağlantısını yapıştırın, sonra açılan sayfada Ekle'ye basın. Reklam engelleyiciler ve Dark Reader en uygunudur: site pencerelerinde araç çubuğu yoktur.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Bu, bir uzantının sayfasına giden Chrome Web Mağazası veya Edge Eklentileri bağlantısı değil.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	manifest.json içeren bir klasör; mağazada olmayan veya geliştirdiğiniz bir uzantı için. Site penceresi bir sonraki açılışında yüklenir.
+How many clips to keep. Pinned clips don't count and never expire.	Kaç öğe tutulacağı. Sabitlenenler sayılmaz ve hiç süresi dolmaz.
+Clips older than this are dropped.	Bundan eski öğeler atılır.
+Cards in a row, or a compact list.	Bir sıra kart veya sıkı bir liste.
+Copy Windows notifications into the island and its Notifications tab.	Windows bildirimlerini adaya ve Bildirimler sekmesine kopyala.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Bildirimler ne kadar önce geldiği yerine geliş saatini gösterir, örneğin 14:05.
+Takes effect when Brim next starts.	Brim'in bir sonraki açılışında geçerli olur.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Adada kodlama ajanları: hap çalışan birini gösterir ve biri size ihtiyaç duyduğunda bir uyarı çıkar. Claude Code aşağıdan bağlanır; kendi aracınız hook girdisini bildirim bağlantı noktasındaki /agent adresine gönderip X-Agent başlığında kendini adlandırabilir.
+A notice when an agent ends its turn, not only when it needs you.	Bir ajan sırasını bitirdiğinde de uyarı, yalnızca size ihtiyaç duyduğunda değil.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Bağlı: Brim'in hook'ları Claude Code ayarlarında. Bağlantıyı kes yalnızca onları çıkarır.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Claude Code ayarlarına Brim'e ne yaptığını söyleyen hook'lar ekler. Önce dosyanın bir kopyası saklanır.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	Hapta süre ve sahneyle REC veya LIVE, ayrıca başlatıp durdurmak için kısayollar (Tuşlar altında). OBS'de Araçlar → WebSocket Sunucu Ayarları → WebSocket sunucusunu etkinleştir'i işaretleyin.
+On: the port and password are read from OBS on this PC. Off: type them below.	Açık: bağlantı noktası ve parola bu bilgisayardaki OBS'den okunur. Kapalı: aşağıya yazın.
+OBS's WebSocket port, 4455 unless changed.	OBS'nin WebSocket bağlantı noktası, değiştirilmediyse 4455.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	OBS'de kimlik doğrulama kapalıysa boş bırakın. Bu bilgisayarda Brim'in ayarlarında tutulur.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Kanal adı veya twitch.tv bağlantısı. Salt okunur, oturum açma yok: hiçbir şey gönderilemez.
+Each new message shows for a few seconds while the island is closed.	Ada kapalıyken her yeni mesaj birkaç saniye görünür.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Düzenleyicinizin çıktıları yazdığı yer, noktalı virgülle ayrılmış. Orada büyüyen bir dosya adada indirme gibi görünür ve bitince bir açılır pencere haber verir.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita veya Blender öndeyken Gece ışığı açıksa ada bunu söyler ve kapatan bir düğme gösterir.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Rafa bir fotoğraf veya video bırakın, ada boyutunu, süresini ve dosya boyutunu söylesin.
+Your voice goes into screen recordings.	Sesiniz ekran kayıtlarına girer.
+What the PC plays goes into screen recordings too.	Bilgisayarın çaldığı da ekran kayıtlarına girer.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	Gün, tarih ve saat duvar kâğıdınızda büyük harflerle, tüm pencerelerin altında. Taşımak için sürükleyin; boyutunu değiştirmek için üzerinde kaydırın.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Klasik haftanın gününü büyük harflerle aralıklı yazar. Büyük tarih günün sayısını büyük, gerisini yanına koyar. Yığılmış kelimeler gün, tarih ve saate birer satır verir. Dış hat günü içi boş harflerle çizer. Mono saat saati büyük ve düzgün rakamlarla gösterir. Buraya dönmek için masaüstündeki saate sağ tıklayın.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Tekerlekte herhangi bir yeri seçin: ortası beyazdır. Altındaki çubuk siyahtan tam parlaklığa gider.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Kendi videonuz ana ekranda masaüstü simgelerinin arkasında oynar. Bir pencere masaüstünü kapattığında veya bir oyun öndeyken duraklar ve kimsenin göremediği bir dakikadan sonra belleğini geri verir.
+Off.	Kapalı.
+Choose a video to start.	Başlamak için bir video seçin.
+Turns every colour around the colour wheel: 180 makes blue orange.	Her rengi renk çarkında döndürür: 180 maviyi turuncu yapar.
+Less colour to the left, more to the right. 100 is the video as made.	Sola daha az renk, sağa daha fazla. 100 videonun orijinal hâlidir.
+Darker below 0, lighter above it.	0'ın altında daha koyu, üstünde daha açık.
+100 is the video as made.	100 videonun orijinal hâlidir.
+All four back to the video's own colours.	Dördü de videonun kendi renklerine döner.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Sabitlenen kutucuklar ve gün saati yerinde kalır; sürüklemek bir şey yapmaz. Masaüstünden kaldırmak için sabitlenen kutucuğa sağ tıklayın.
+The tiles leave the desktop; they stay on the Widgets tab.	Kutucuklar masaüstünden ayrılır; Pencere öğeleri sekmesinde kalırlar.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Geri sayım öğesinin neye saydığı: bir gezi, bir sınav, bir lansman.
+The day it counts to, written year-month-day, like 2026-12-25.	Saydığı gün, yıl-ay-gün olarak, örneğin 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	En fazla üç, virgülle ayrılmış. Site kontrolü öğesi her dakika her birinin açık olup olmadığını sorar; yalnızca adres gönderilir, her ziyarette olduğu gibi.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	O takvimdeki bir etkinlikle çakışan bir aramada hap, toplantının ne kadar kaldığını gösterir.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Sıradaki öğesi için: takviminizin verdiği gizli .ics adresi (Google: Ayarlar → takviminiz → iCal biçiminde gizli adres). Bu bilgisayarda kalır ve her 15 dakikada bir okunur.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Ping öğesinin ölçtüğü: bir ad veya adres, oyun sunucusu için :bağlantı noktası ile. Boşsa Cloudflare (one.one.one.one) kullanılır.
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Fiyatlar öğesi için en fazla üç sembol: hisseler (AAPL), coinler (BTC), döviz çiftleri (EURUSD) veya endeksler (^GSPC). Aşıldığında haber almak için bir fiyat ekleyin: BTC>70000 veya AAPL<180. Öğe görünürken iki dakikada bir, uyarı varsa her zaman Yahoo Finance'ten okunur.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Fotoğraflar öğesinin resim bulduğu yer, alt klasörler dahil. Boşsa Resimler klasörünüz kullanılır; bu bilgisayardan hiçbir şey çıkmaz.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Sistem, Windows bölge ayarlarını izler. Brim'in gösterdiği her saat bunu izler: ada, pencere öğeleri, gün saati ve hatırlatıcılar.
+A city the Clock widget shows under your own time.	Saat öğesinin kendi saatinizin altında gösterdiği şehir.
+With two or three cities the Clock widget lists them beside your time.	İki veya üç şehirle Saat öğesi onları saatinizin yanında listeler.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Bilgisayar bildirdiğinde Sistem bilgilerinde gösterilir: CPU Windows'un termal bölgelerinden, GPU NVIDIA sürücüsünden.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	İndirmelerin gösterdiği gibi saniyede megabayt veya hız testleri ve internet paketlerindeki gibi megabit.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Zamanı gelince ada onu Ertele ve Tamam ile gösterir. Yanıtlanana kadar en fazla bir dakika boyunca 15 saniyede bir çalar.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Sade diğerleri gibi kutucukta durur; Renkli kutucuğu gökyüzünün renklerine boyar.
+Show temperatures in °F instead of °C.	Sıcaklıkları °C yerine °F olarak göster.
+Minutes of work per round.	Tur başına çalışma dakikası.
+Minutes of rest after each round.	Her turdan sonra dinlenme dakikası.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab pencerelerinizi aşağıdaki stilde, seçileni önde gösterir. Tab veya oklar ilerler, Alt'ı bırakınca geçer, Esc olduğunuz yerde kalır ya da bir pencereye tıklayın. Kapalıyken Windows'un kendi değiştiricisi.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Halka pencerelerinizi bir daire etrafında döndürür. Yelpaze onları eldeki kartlar gibi açar. 3B çevirme onları eğik yığar ve tek tek çevirir.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Yeni tuşlara Ctrl veya Alt ile basın. Esc iptal eder, Backspace temizler.
+Not set. Click to give it a shortcut.	Ayarlanmadı. Kısayol atamak için tıklayın.
+Another app already uses this shortcut. Click it to pick another.	Bu kısayolu başka bir uygulama zaten kullanıyor. Başkasını seçmek için tıklayın.
+Click the keys to change them.	Değiştirmek için tuşlara tıklayın.
+Put every shortcut back to how Brim came.	Her kısayolu Brim'in geldiği hâline döndür.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Windows ekranının kenarı için üzerine gelince açılan bir ada: müzik, web, bildirimler, dosyalar, pano, pencere öğeleri, hızlı denetimler, bir başlatıcı ve arama kontrolleri. Rust ile yazıldı.
+Close the island until you start Brim again.	Brim'i yeniden başlatana kadar adayı kapat.
+Preview. Changes apply to the island right away.	Önizleme. Değişiklikler adaya hemen uygulanır.
+Today	Bugün
+The date, the week number and this week.	Tarih, hafta numarası ve bu hafta.
+A Pomodoro timer you start on the island.	Adada başlattığınız bir Pomodoro zamanlayıcısı.
+Now, and today's high and low.	Şimdi, ve bugünün en yüksek ve en düşüğü.
+System stats	Sistem durumu
+CPU, GPU and memory as they move.	CPU, GPU ve bellek anlık olarak.
+The time in big digits, with the day.	Büyük rakamlarla saat, günle birlikte.
+Analog clock	Analog saat
+A plain clock face with two hands.	İki ibreli sade bir kadran.
+To do	Yapılacaklar
+A short list you tick off.	İşaretleyerek ilerlediğiniz kısa bir liste.
+Note	Not
+A sticky note. Click it to write.	Yapışkan not. Yazmak için tıklayın.
+Days left until a date you set.	Seçtiğiniz tarihe kalan gün sayısı.
+Progress	İlerleme
+How much of today, the week, the month and the year has gone.	Bugünün, haftanın, ayın ve yılın ne kadarının geçtiği.
+Battery	Pil
+This PC's charge and whether it's plugged in.	Bu bilgisayarın şarjı ve prize takılı olup olmadığı.
+Sun and moon	Güneş ve ay
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Hava durumu yeriniz için gün doğumu, gün batımı, gün ışığı ve bu gecenin ayı.
+Music cover	Müzik kapağı
+The song playing as its cover, with play and skip.	Çalan şarkı kapağıyla, oynat ve atla ile.
+Photos	Fotoğraflar
+Your pictures, a new one every half minute.	Resimleriniz, her yarım dakikada yenisi.
+Plain weather	Sözlü hava durumu
+The temperature, the sky and today's high and low, in words.	Sıcaklık, gökyüzü ve bugünün en yüksek ve en düşüğü, kelimelerle.
+The weekday in spaced capitals, with the date and time.	Aralıklı büyük harflerle haftanın günü, tarih ve saatle.
+Up to three stocks, coins or currency pairs, and how they've moved today.	En fazla üç hisse, coin veya döviz çifti ve bugünkü hareketleri.
+Batteries	Piller
+This PC, headphones, mouse and more: whatever reports its charge.	Bu bilgisayar, kulaklık, fare ve dahası: şarjını bildiren her şey.
+Play time	Oyun süresi
+How long you've played full-screen games today, counted on your PC only.	Bugün tam ekran oyun oynadığınız süre, yalnızca bilgisayarınızda sayılır.
+Up next	Sıradaki
+What's left on today's calendar, from a calendar address you add.	Eklediğiniz takvim adresinden bugün takvimde kalanlar.
+Screen time	Ekran süresi
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Bugün bu bilgisayarı ne kadar kullandığınız ve en çok kullandığınız uygulamalar. Burada sayılır, burada tutulur.
+Currency rates	Döviz kurları
+Up to three exchange rates you pick, updated daily.	Seçtiğiniz en fazla üç döviz kuru, her gün güncellenir.
+Spinning record	Dönen plak
+The song playing as a record that turns while it plays.	Çalan şarkı, çalarken dönen bir plak olarak.
+Calculator	Hesap makinesi
+Type a sum; Enter keeps the answer to go on from.	Bir işlem yazın; Enter devam etmek için sonucu tutar.
+How quickly the internet answers, and the last two minutes.	İnternetin ne kadar hızlı yanıt verdiği ve son iki dakika.
+Website check	Site kontrolü
+Whether a site you set is up, and how fast it answers.	Seçtiğiniz bir sitenin açık olup olmadığı ve ne kadar hızlı yanıt verdiği.
+Air quality	Hava kalitesi
+The European air quality index and fine dust, for your weather place.	Hava durumu yeriniz için Avrupa hava kalitesi endeksi ve ince toz.
+Offline	Çevrimdışı
+Nothing here reports a charge	Burada şarj bildiren bir şey yok
+No games yet	Henüz oyun yok
+Counting from now	Şimdiden itibaren sayılıyor
+All day	Tüm gün
+same time	aynı saat
+New moon	Yeni ay
+Waxing crescent	Hilal (büyüyen)
+First quarter	İlk dördün
+Waxing gibbous	Şişkin ay (büyüyen)
+Full moon	Dolunay
+Waning gibbous	Şişkin ay (küçülen)
+Last quarter	Son dördün
+Waning crescent	Hilal (küçülen)
+Set sites in Settings → Widgets	Siteleri Ayarlar → Widget'lar'da belirleyin
+Checking…	Kontrol ediliyor…
+Down	Çalışmıyor
+Pick a weather place first	Önce bir hava durumu yeri seçin
+Reading…	Okunuyor…
+Something to do, then Enter	Yapılacak bir şey, sonra Enter
+Nothing yet. Press + to add.	Henüz bir şey yok. Eklemek için + tuşuna basın.
+A note. Click to write.	Bir not. Yazmak için tıklayın.
+Set what and when in Settings → Widgets.	Ne ve ne zaman olduğunu Ayarlar → Widget'lar'da belirleyin.
+day to go	gün kaldı
+days to go	gün kaldı
+days since	gün geçti
+Set a weather place for sunrise and sunset.	Gün doğumu ve batımı için bir hava durumu yeri belirleyin.
+The sun doesn't set or rise today	Güneş bugün batmıyor ya da doğmuyor
+Pick a weather place in Settings → Widgets	Ayarlar → Widget'lar'da bir hava durumu yeri seçin
+Getting the weather…	Hava durumu alınıyor…
+Add a calendar address in Settings → Widgets	Ayarlar → Widget'lar'da bir takvim adresi ekleyin
+Reading your calendar…	Takviminiz okunuyor…
+Nothing else today	Bugün başka bir şey yok
+Add symbols in Settings → Widgets	Ayarlar → Widget'lar'da sembol ekleyin
+Fetching…	Alınıyor…
+Rates	Kurlar
+Pick currencies in Settings → Widgets	Ayarlar → Widget'lar'da para birimlerini seçin
+No pictures found yet	Henüz resim bulunamadı
+Day	Gün
+Week	Hafta
+Month	Ay
+Year	Yıl
+This PC	Bu bilgisayar
+No battery: this PC runs on mains power.	Pil yok: bu bilgisayar şebeke elektriğiyle çalışıyor.
+Charging	Şarj oluyor
+MONDAY	PAZARTESİ
+TUESDAY	SALI
+WEDNESDAY	ÇARŞAMBA
+THURSDAY	PERŞEMBE
+FRIDAY	CUMA
+SATURDAY	CUMARTESİ
+SUNDAY	PAZAR
+Monday	Pazartesi
+Tuesday	Salı
+Wednesday	Çarşamba
+Thursday	Perşembe
+Friday	Cuma
+Saturday	Cumartesi
+Sunday	Pazar
+January	Ocak
+February	Şubat
+March	Mart
+April	Nisan
+May	Mayıs
+June	Haziran
+July	Temmuz
+August	Ağustos
+September	Eylül
+October	Ekim
+November	Kasım
+December	Aralık
+MON	PZT
+TUE	SAL
+WED	ÇAR
+THU	PER
+FRI	CUM
+SAT	CMT
+SUN	PAZ
+JANUARY	OCAK
+FEBRUARY	ŞUBAT
+MARCH	MART
+APRIL	NİSAN
+MAY	MAYIS
+JUNE	HAZİRAN
+JULY	TEMMUZ
+AUGUST	AĞUSTOS
+SEPTEMBER	EYLÜL
+OCTOBER	EKİM
+NOVEMBER	KASIM
+DECEMBER	ARALIK
+JAN	OCA
+FEB	ŞUB
+MAR	MAR
+APR	NİS
+JUN	HAZ
+JUL	TEM
+AUG	AĞU
+SEP	EYL
+OCT	EKİ
+NOV	KAS
+DEC	ARA
+Clear sky	Açık
+Partly cloudy	Parçalı bulutlu
+Cloudy	Bulutlu
+Fog	Sis
+Drizzle	Çisenti
+Rain	Yağmur
+Snow	Kar
+Showers	Sağanak
+Thunderstorm	Gök gürültülü fırtına
+Nothing set. Type what and when, then Enter.	Bir şey ayarlanmadı. Ne ve ne zaman yazın, sonra Enter.
+In 10 min	10 dk sonra
+In an hour	Bir saat sonra
+Tomorrow 9:00	Yarın 9:00
+Double-click to reset	Sıfırlamak için çift tıklayın
+Break	Mola
+Pick a place	Bir yer seçin
+Needs you	Sizi bekliyor
+On a call	Aramada
+Snooze	Ertele
+Remind me again in 10 minutes	10 dakika sonra yeniden hatırlat
+Battery low	Pil zayıf
+Couldn't read the screen	Ekran okunamadı
+Screenshot saved	Ekran görüntüsü kaydedildi
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	AÇIK
+OFF	KAPALI
+Focus session done	Odak oturumu bitti
+Break's over	Mola bitti
+Ready for another round	Yeni tura hazır
+Reminder	Hatırlatıcı
+Recording saved	Kayıt kaydedildi
+Sent to your phone	Telefonunuza gönderildi
+{} chars	{} karakter
+{} and {} more	{} ve {} tane daha
+Picture {}×{}	Resim {}×{}
+{} asks to join	{} katılmak istiyor
+and {} more	ve {} tane daha
+Downloaded {}×	{}× indirildi
+Stop  {}	Durdur  {}
+peak {} ms	zirve {} ms
+Down · {}	Çalışmıyor · {}
+Answers {}	Yanıt {}
+{}h {}m of daylight	{} sa {} dk gün ışığı
+Today {}° to {}°	Bugün {}° ile {}°
+{}h {}m left	{} sa {} dk kaldı
+{} min left	{} dk kaldı
+{}: drop outside to pin	{}: sabitlemek için dışarı bırakın
+{} h {} min	{} sa {} dk
+{} min	{} dk
+Next: {}, in {}	Sıradaki: {}, {} sonra
+in {} h {} min	{} sa {} dk sonra
+in {} min	{} dk sonra
+{} min, then back to it	{} dk, sonra devam
+{} + {} min	{} + {} dk
+Week {}	{}. hafta
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Kamera kullanılamıyor: {}. Windows Ayarları > Gizlilik ve güvenlik > Kamera bölümüne bakın.
+Can't reach Twitch: {}	Twitch'e ulaşılamıyor: {}
+Port {} is busy: {}	{} bağlantı noktası meşgul: {}
+Windows wouldn't start counting (error {}).	Windows saymaya başlamadı (hata {}).
+{} copied	{} kopyalandı
+Power mode: {}	Güç modu: {}
+{} needs you	{} sizi bekliyor
+{} is done	{} bitti
+Night light is on: colours in {} look warmer than they are	Gece ışığı açık: {} içindeki renkler olduğundan sıcak görünür
+{} connected · {}%	{} bağlandı · %{}
+{} disconnected	{} bağlantısı kesildi
+Downloaded {}	{} indirildi
+Finished {}	{} tamamlandı
+{} minute break	{} dakika mola
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows bu uygulamanın bildirim erişimini reddetti ({}). Windows bildirimleri yalnızca paketlenmiş (MSIX) uygulamalarla paylaşır.
+OBS didn't answer: {}	OBS yanıt vermiyor: {}
+OBS closed the connection: {}	OBS bağlantıyı kapattı: {}
+No rate for {}	{} için kur yok
+The feed answered {}	Kaynak {} yanıtını verdi
+No price for {}	{} için fiyat yok
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Adları virgülle ayırın. Şu an çalan: {}.
+{}. Restart Brim once it's free.	{}. Boşalınca Brim'i yeniden başlatın.
+Connected{}.	Bağlandı{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	4 içinden {} seçildi. Kaldırmak için bir sayıya, eklemek için + simgesine tıklayın; eklediğiniz sırayla görünürler. Masaüstü bir kutucuğu masaüstüne, pencerelerin altına sabitler; taşımak için oraya sürükleyin.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Tahminler Open-Meteo'dan gelir; bu bilgisayardan yalnızca yer bilgisi çıkar.
+Version {}	Sürüm {}
+Can't play this video: {}	Bu video oynatılamıyor: {}
+Location unavailable: {}	Konum kullanılamıyor: {}
+Performance	Performans
+Every screen	Her ekran
+Screen {} · {} × {}	Ekran {} · {} × {}
+Taskbar	Görev çubuğu
+System tray	Sistem tepsisi
+Choose which icons show	Gösterilecek simgeleri seç
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Saatin yanındaki simgeleri Windows seçer: görev çubuğu ayarlarındaki Diğer sistem tepsisi simgeleri bölümünden açıp kapatın.
+Open Windows settings	Windows ayarlarını aç
+Windows' taskbar	Windows görev çubuğu
+Hide the taskbar	Görev çubuğunu gizle
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Windows görev çubuğunu tüm ekranlardan kaldırır, böylece pencereler tüm yüksekliği kullanır. Windows tuşu yine Başlat'ı açar, açık adadaki dişli de bu ayarları açar. Bunu kapattığınızda veya Brim'den çıktığınızda eski haline döner.
+Auto-hide it while the island is on a side	Ada yandayken otomatik gizle
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Ada solda veya sağdayken, işaretçiyi alt kenara itene kadar görev çubuğu gizlenir.
+Brim's taskbar	Brim görev çubuğu
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Windows görev çubuğu yerine ana ekranın alt kenarı boyunca, ada görünümünde bir çentik: Başlat, sabitlenmiş ve açık uygulamalar ve saat. Sabitlemek için bir uygulamaya sağ tıklayın. Bunu kapattığınızda veya Brim'den çıktığınızda Windows görev çubuğu eski haline döner.
+Bar style	Çubuk stili
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Çentik, adanın üst kenardan sarkması gibi alt kenardan sarkar. Hap, kenarın hemen üstünde süzülür ve bekleyen ada gibi yuvarlaktır.
+Pill	Hap
+Start	Başlat
+Play	Oynat
+Pause	Duraklat
+Quick settings	Hızlı ayarlar
+Brim's Start	Brim Başlat
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Başlat düğmesi ve Windows tuşu, ada görünümünde Brim'in kendi Başlat'ını açar: sabitlenmiş uygulamalar, tüm uygulamalar, arama ve güç. Sabitlemek için bir uygulamaya sağ tıklayın. Kapalıyken Windows Başlat her zamanki gibi açılır.
+Search apps	Uygulama ara
+All apps	Tüm uygulamalar
+Right-click an app to pin it.	Sabitlemek için bir uygulamaya sağ tıklayın.
+No apps found	Uygulama bulunamadı
+Loading…	Yükleniyor…
+Lock	Kilitle
+Sleep	Uyku
+Restart	Yeniden başlat
+Shut down	Kapat
+Dock effect	Dock efekti
+Icons grow as the pointer passes over them and push their neighbours aside.	İşaretçi üzerinden geçerken simgeler büyür ve komşularını kenara iter.
+Dock size	Dock boyutu
+How big the icon right under the pointer gets.	İşaretçinin hemen altındaki simgenin ne kadar büyüyeceği.
+Windows key + number	Windows tuşu + sayı
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 ile Win+9 ve Win+0, Windows'un kendi görev çubuğunda olduğu gibi Brim görev çubuğunda o sıradaki uygulamayı öne getirir. Bu tuşları başka bir program kullanıyorsa kapatın; tuşlar o zaman Windows'a veya o programa gider.
+Hide over maximized windows	Ekranı kaplayan pencerelerde gizle
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Ekranı kaplayan ve tam ekran pencereler tüm ekranı alır; biri öndeyken Brim görev çubuğu kenara çekilir. Geri getirmek için işaretçiyi alt kenara itin. Kapalıyken pencereler görev çubuğunun üstünde durur.
+Pin to taskbar	Görev çubuğuna sabitle
+Unpin from taskbar	Görev çubuğundan kaldır
+Close window	Pencereyi kapat
+Close all windows	Tüm pencereleri kapat
+Window previews	Pencere önizlemeleri
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Bir uygulamanın her penceresini başlığıyla canlı görmek için işaretçiyi üzerinde tutun. Birine tıklayınca öne gelir, X'ine tıklayınca kapanır. Birden çok penceresi olan bir uygulamaya tıklamak seçmeniz için onları gösterir. Kapalıyken bir etiket uygulamanın adını gösterir ve tıklama sonraki pencereye geçer.
+On every screen	Her ekranda
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Her ekranın alt kenarında Başlat, uygulamalarınız, şarkı, zamanlayıcı, hızlı ayarlar ve saat içeren bir görev çubuğu.
+Each screen's own apps	Her ekranın kendi uygulamaları
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Her görev çubuğu kendi ekranında açık uygulamaları gösterir, sabitlenenler hepsinde olur ve bir çubuktan başlatılan uygulama o ekranda açılır. Kapalıyken her çubuk tüm uygulamaları gösterir.
+Bottom	Alt
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Ekranın alt kenarı boyunca ya da sol veya sağ kenarı boyunca. Adayla aynı taraftaysa ada üste taşınır, ikisi hiç çakışmaz.
+Show every tray icon	Tüm tepsi simgelerini göster
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Tüm tepsi simgeleri Brim'in görev çubuğunda durur, hiçbiri okun arkasında kalmaz.
+Show hidden icons	Gizli simgeleri göster

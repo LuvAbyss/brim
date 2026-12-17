@@ -45,7 +45,9 @@ impl MediaState {
         let a = self.app.rsplit('!').next().unwrap_or(&self.app);
         let a = a.trim_end_matches(".exe");
         let mut c = a.chars();
-        c.next().map(|f| f.to_uppercase().chain(c).collect()).unwrap_or_default()
+        c.next()
+            .map(|f| f.to_uppercase().chain(c).collect())
+            .unwrap_or_default()
     }
 }
 
@@ -59,6 +61,42 @@ pub enum MediaCmd {
 
 const TICKS: f64 = 10_000_000.0; // WinRT TimeSpan units per second
 
+/// Settings → Island → Music from: 0 every app, 1 only the listed apps, 2 all but
+/// them; and the list, comma separated ("Spotify, foobar2000").
+pub static FILTER: Mutex<(u8, String)> = Mutex::new((0, String::new()));
+
+/// May this player (its app id, like "Spotify.exe" or "…!Chrome") take the music card?
+pub fn allowed(app: &str, mode: u8, list: &str) -> bool {
+    let app = app.to_ascii_lowercase();
+    let listed = list
+        .split(',')
+        .map(|n| n.trim().to_ascii_lowercase())
+        .filter(|n| !n.is_empty())
+        .any(|n| app.contains(&n));
+    match mode {
+        1 => listed,
+        2 => !listed,
+        _ => true,
+    }
+}
+
+/// The session the card follows: Windows' current one, or with a filter the first allowed.
+fn pick(m: &Manager) -> Option<Session> {
+    let (mode, list) = FILTER.lock().unwrap().clone();
+    let ok = |s: &Session| {
+        s.SourceAppUserModelId()
+            .is_ok_and(|id| allowed(&id.to_string_lossy(), mode, &list))
+    };
+    let current = m.GetCurrentSession().ok();
+    if mode == 0 || current.as_ref().is_some_and(ok) {
+        return current;
+    }
+    let all = m.GetSessions().ok()?;
+    (0..all.Size().ok()?)
+        .filter_map(|i| all.GetAt(i).ok())
+        .find(ok)
+}
+
 pub fn spawn(state: Arc<Mutex<MediaState>>, rx: Receiver<MediaCmd>, ctx: egui::Context) {
     std::thread::spawn(move || {
         let mut manager: Option<Manager> = None;
@@ -68,7 +106,7 @@ pub fn spawn(state: Arc<Mutex<MediaState>>, rx: Receiver<MediaCmd>, ctx: egui::C
             if manager.is_none() {
                 manager = Manager::RequestAsync().and_then(|op| op.join()).ok();
             }
-            let session = manager.as_ref().and_then(|m| m.GetCurrentSession().ok());
+            let session = manager.as_ref().and_then(pick);
 
             match session.as_ref().and_then(|s| read(s).ok()) {
                 Some(mut new) => {
@@ -85,7 +123,8 @@ pub fn spawn(state: Arc<Mutex<MediaState>>, rx: Receiver<MediaCmd>, ctx: egui::C
                     let need_art = cur.art.is_none() && art_tries < 4;
                     new.art = cur.art.clone();
                     new.art_version = cur.art_version;
-                    let changed = key_changed(&cur, &new) || cur.playing != new.playing || !cur.available;
+                    let changed =
+                        key_changed(&cur, &new) || cur.playing != new.playing || !cur.available;
                     *cur = new;
                     drop(cur);
                     if need_art {
@@ -104,7 +143,10 @@ pub fn spawn(state: Arc<Mutex<MediaState>>, rx: Receiver<MediaCmd>, ctx: egui::C
                 None => {
                     let mut cur = state.lock().unwrap();
                     if cur.available {
-                        *cur = MediaState { art_version: cur.art_version, ..Default::default() };
+                        *cur = MediaState {
+                            art_version: cur.art_version,
+                            ..Default::default()
+                        };
                         ctx.request_repaint();
                     }
                 }
@@ -114,12 +156,14 @@ pub fn spawn(state: Arc<Mutex<MediaState>>, rx: Receiver<MediaCmd>, ctx: egui::C
                 Ok(cmd) => {
                     if let Some(s) = &session {
                         let _ = match cmd {
-                            MediaCmd::Toggle => s.TryTogglePlayPauseAsync().and_then(|op| op.join()),
+                            MediaCmd::Toggle => {
+                                s.TryTogglePlayPauseAsync().and_then(|op| op.join())
+                            }
                             MediaCmd::Next => s.TrySkipNextAsync().and_then(|op| op.join()),
                             MediaCmd::Prev => s.TrySkipPreviousAsync().and_then(|op| op.join()),
-                            MediaCmd::Seek(secs) => {
-                                s.TryChangePlaybackPositionAsync((secs * TICKS) as i64).and_then(|op| op.join())
-                            }
+                            MediaCmd::Seek(secs) => s
+                                .TryChangePlaybackPositionAsync((secs * TICKS) as i64)
+                                .and_then(|op| op.join()),
                         };
                         // Give the player a moment, then show the new state promptly.
                         std::thread::sleep(Duration::from_millis(150));
@@ -188,4 +232,20 @@ fn filetime_now() -> i64 {
 pub fn fmt_time(secs: f64) -> String {
     let s = secs.max(0.0) as u64;
     format!("{}:{:02}", s / 60, s % 60)
+}
+
+#[cfg(test)]
+mod tests {
+    #[test]
+    fn music_from_filter() {
+        assert!(super::allowed("Spotify.exe", 0, ""));
+        assert!(super::allowed("Spotify.exe", 1, "spotify, foobar2000"));
+        assert!(!super::allowed("MSEdge", 1, "spotify, foobar2000"));
+        assert!(!super::allowed("Chrome", 2, "Chrome"));
+        assert!(super::allowed("Spotify.exe", 2, "Chrome"));
+        assert!(
+            !super::allowed("Spotify.exe", 1, " , "),
+            "an empty list allows nothing"
+        );
+    }
 }

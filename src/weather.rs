@@ -58,7 +58,9 @@ pub fn spawn(state: Arc<Mutex<WeatherState>>, rx: Receiver<WeatherCmd>, ctx: egu
             };
             // Refresh on request, and on its own every 15 minutes.
             let cmd = cmd.or_else(|| match &last {
-                Some((p, f, at)) if at.elapsed() > Duration::from_secs(15 * 60) => Some(WeatherCmd::Refresh(p.clone(), *f)),
+                Some((p, f, at)) if at.elapsed() > Duration::from_secs(15 * 60) => {
+                    Some(WeatherCmd::Refresh(p.clone(), *f))
+                }
                 _ => None,
             });
             let Some(cmd) = cmd else { continue };
@@ -74,7 +76,9 @@ pub fn spawn(state: Arc<Mutex<WeatherState>>, rx: Receiver<WeatherCmd>, ctx: egu
                         s.days = d;
                     })
                 }
-                WeatherCmd::Search(q) => search(&q).map(|r| state.lock().unwrap().search_results = r),
+                WeatherCmd::Search(q) => {
+                    search(&q).map(|r| state.lock().unwrap().search_results = r)
+                }
                 WeatherCmd::Locate => locate().map(|p| state.lock().unwrap().located = Some(p)),
             };
             let mut s = state.lock().unwrap();
@@ -126,14 +130,20 @@ fn forecast(p: &Place, fahrenheit: bool) -> Result<(Current, Vec<Day>), String> 
 }
 
 fn search(q: &str) -> Result<Vec<Place>, String> {
-    let url = format!("https://geocoding-api.open-meteo.com/v1/search?count=6&name={}", encode(q));
+    let url = format!(
+        "https://geocoding-api.open-meteo.com/v1/search?count=6&name={}",
+        encode(q)
+    );
     let v = get_json(&url)?;
     Ok(v["results"]
         .as_array()
         .map(|a| {
             a.iter()
                 .map(|r| {
-                    let parts: Vec<&str> = ["name", "admin1", "country"].iter().filter_map(|k| r[*k].as_str()).collect();
+                    let parts: Vec<&str> = ["name", "admin1", "country"]
+                        .iter()
+                        .filter_map(|k| r[*k].as_str())
+                        .collect();
                     Place {
                         name: parts.join(", "),
                         lat: r["latitude"].as_f64().unwrap_or_default(),
@@ -154,14 +164,20 @@ fn locate() -> Result<Place, String> {
         .and_then(|p| p.Coordinate())
         .and_then(|c| c.Point())
         .and_then(|p| p.Position())
-        .map_err(|e| format!("Location unavailable: {}", e.message()))?;
-    Ok(Place { name: "📍".into(), lat: pos.Latitude, lon: pos.Longitude })
+        .map_err(|e| crate::i18n::trf("Location unavailable: {}", &[&(e.message())]))?;
+    Ok(Place {
+        name: "📍".into(),
+        lat: pos.Latitude,
+        lon: pos.Longitude,
+    })
 }
 
-fn encode(s: &str) -> String {
+pub(crate) fn encode(s: &str) -> String {
     s.bytes()
         .map(|b| match b {
-            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => (b as char).to_string(),
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => {
+                (b as char).to_string()
+            }
             _ => format!("%{b:02X}"),
         })
         .collect()
@@ -170,7 +186,7 @@ fn encode(s: &str) -> String {
 /// A WMO weather code as (description key, icon).
 pub fn describe(code: i64, is_day: bool) -> (&'static str, &'static str) {
     match code {
-        0 => ("Clear", if is_day { "☀" } else { "🌙" }),
+        0 => ("Clear sky", if is_day { "☀" } else { "🌙" }),
         1 | 2 => ("Partly cloudy", if is_day { "⛅" } else { "☁" }),
         3 => ("Cloudy", "☁"),
         45 | 48 => ("Fog", "🌫"),
@@ -194,7 +210,7 @@ mod tests {
 
     #[test]
     fn describes_codes() {
-        assert_eq!(describe(0, true).0, "Clear");
+        assert_eq!(describe(0, true).0, "Clear sky");
         assert_eq!(describe(95, true).0, "Thunderstorm");
     }
 }

@@ -1,0 +1,769 @@
+Music	音楽
+Web	ウェブ
+Notifications	通知
+Files	ファイル
+Clipboard	クリップボード
+Widgets	ウィジェット
+Controls	コントロール
+Launcher	ランチャー
+Phone	スマホ
+Call	通話
+A touchpad, media keys and a slide clicker.	タッチパッド、メディアキー、スライド送り。
+Add a site	サイトを追加
+Add a site: any page, signed in, one click away.	サイトを追加：どのページでも、ログインしたまま、ワンクリックで。
+Add files to the shelf	ファイルを棚に追加
+Add files	ファイルを追加
+Add	追加
+All	すべて
+Allow	許可
+Both need the same Wi-Fi.	両方とも同じ Wi-Fi が必要です。
+Can't send right now	今は送信できません
+Check camera	カメラを確認
+Check your mic and speaker before you join.	参加する前にマイクとスピーカーを確認しましょう。
+Choose an app, file or folder	アプリ、ファイル、フォルダーを選ぶ
+Choose in Windows sound settings	Windows のサウンド設定で選ぶ
+Clear all but pinned	ピン留め以外をすべて消去
+Clear	消去
+Click to mute	クリックでミュート
+Click to open. Right-click to remove.	クリックで開く。右クリックで削除。
+Click to unmute	クリックでミュート解除
+Copied	コピーしました
+Copy text, links, files or pictures and they line up here.	テキスト、リンク、ファイル、画像をコピーするとここに並びます。
+Copy the colour under the pointer	ポインターの下の色をコピー
+Cycle the Windows power mode	Windows の電源モードを切り替え
+Deny	拒否
+Done	完了
+Drop files here	ここにファイルをドロップ
+File	ファイル
+Focus	集中
+Go live or end the stream in OBS	OBS で配信を開始・終了
+Hide or show the island	アイランドを隠す・表示
+Hide the island	アイランドを隠す
+Image	画像
+Images	画像
+Link	リンク
+Links	リンク
+Looking for lyrics…	歌詞を探しています…
+Lyrics, fullscreen	歌詞、全画面
+Mic muted	マイクはミュート中
+Mic on	マイクはオン
+Mute or unmute the microphone	マイクのミュートを切り替え
+Mute	ミュート
+Muted	ミュート中
+New reminder	新しいリマインダー
+New snippet	新しいスニペット
+Night light	夜間モード
+No lyrics found for this song.	この曲の歌詞が見つかりませんでした。
+No microphone	マイクがありません
+No phones yet. Ones that open the page ask here.	まだスマホはありません。ページを開いたスマホがここで参加を求めます。
+No speaker	スピーカーがありません
+Not found	見つかりません
+Nothing copied yet	まだ何もコピーしていません
+Nothing of this kind	この種類はありません
+Nothing playing	再生中のものはありません
+Nothing to install: your phone's browser opens it.	インストール不要：スマホのブラウザーで開きます。
+Nothing yet	まだ何もありません
+Notifications and things Brim saves show up here.	通知や Brim が保存したものがここに表示されます。
+Now	今
+Off until you turn it on. You allow each phone here.	オンにするまでオフのままです。スマホはここで一台ずつ許可します。
+Off	オフ
+On battery	バッテリー駆動
+On	オン
+Open Brim	Brim を開く
+Open or close the card	カードを開く・閉じる
+PHONE REMOTE	スマホリモコン
+Parked here until you need them	必要になるまでここに置いておけます
+Pick another filter to see the rest.	ほかのフィルターで残りを表示します。
+Pinned	ピン留め
+Play or pause	再生・一時停止
+Play something in any app and it shows up here.	どのアプリでも再生するとここに表示されます。
+Plug one in to talk	つなぐと通話できます
+Plugged in	電源に接続中
+Point your phone's camera at the code to download it.	スマホのカメラでコードを読み取るとダウンロードできます。
+Power	電源
+Put a file on the shelf first, then send it.	先にファイルを棚に置いてから送信してください。
+Quit Brim	Brim を終了
+Ready for calls	通話の準備完了
+Recent	最近
+Record	録画
+Remove	削除
+SEND TO PHONE	スマホに送る
+Scan with your phone's camera	スマホのカメラで読み取る
+Screenshot of every screen, to Pictures and the shelf	すべての画面を撮影し、ピクチャと棚へ
+Screenshot	スクリーンショット
+Send to phone	スマホに送る
+Settings…	設定…
+Shelf	棚
+Show as a list	リスト表示
+Show as cards	カード表示
+Snip	切り取り
+Snippets	スニペット
+Sound on	サウンドオン
+Start or stop recording in OBS	OBS で録画を開始・停止
+Start or stop recording the screen	画面録画を開始・停止
+Start, pause or resume the focus timer	集中タイマーを開始・一時停止・再開
+Starting the camera…	カメラを起動中…
+Stop sharing	共有を停止
+Stop	停止
+Switch to the next sound output	次のサウンド出力に切り替え
+Test	テスト
+Text	テキスト
+Turn off	オフにする
+Turn on	オンにする
+Type an address, like music.youtube.com	アドレスを入力（例：music.youtube.com）
+Type the text to keep, then Enter	残すテキストを入力して Enter
+Your phone, as a remote for this PC	あなたのスマホを、この PC のリモコンに
+General	全般
+Appearance	外観
+Island	アイランド
+Panels	パネル
+Keys	キー
+About	情報
+Search settings	設定を検索
+SETTINGS	設定
+Results	結果
+Language	言語
+Same as Windows	Windows と同じ
+Startup	スタートアップ
+Start with Windows	Windows と一緒に起動
+Opening	開くとき
+Open on	開く場所
+Last tab	前回のタブ
+Hover delay	ホバーの待ち時間
+Slim strip under full windows	全画面ウィンドウの下は細い帯に
+Hidden until hover	ホバーするまで隠す
+Reverse scrolling	スクロールを逆に
+Hide for full-screen apps	全画面アプリでは隠す
+Draw with the processor	プロセッサで描画
+Per-app rules	アプリごとのルール
+New rule	新しいルール
+Show	表示
+Slim	細く
+Hide	隠す
+Add rule	ルールを追加
+Gamer overlay	ゲーマーオーバーレイ
+Over every full-screen app	すべての全画面アプリで
+Show it everywhere	常に表示
+FPS counter	FPS カウンター
+Allow…	許可…
+Download	ダウンロード
+Upload	アップロード
+Clock	時計
+Usage bars	使用率バー
+Strip background	帯の背景
+Black	黒
+Glass	ガラス
+None	なし
+When nothing's on	何もないとき
+Nothing	何も表示しない
+Cat	ネコ
+Dog	イヌ
+Bunny	ウサギ
+Data	データ
+Clipboard history	クリップボード履歴
+Data folder	データフォルダー
+Open	開く
+Surface	サーフェス
+Glass blur	ガラスのぼかし
+Accent	アクセント
+Font	フォント
+System	システム
+Music from	音楽の取得元
+Every app	すべてのアプリ
+Only these	これらのみ
+All but these	これら以外
+Apps	アプリ
+Visualizer	ビジュアライザー
+Pixels	ピクセル
+Bars	バー
+Progress bar	進行バー
+Music background	音楽の背景
+Cover	カバー
+Plain	無地
+Lyrics in the pill	ピルに歌詞
+Song title in the pill	ピルに曲名
+Motion	モーション
+Fluid	なめらか
+Balanced	バランス
+Battery saver	バッテリー節約
+Animation speed	アニメーション速度
+Relaxed	ゆったり
+Normal	標準
+Quick	速い
+Corners	角
+Size	サイズ
+Open size	開いたときのサイズ
+Accessibility	アクセシビリティ
+Reduce motion	動きを減らす
+Higher contrast text	文字のコントラストを上げる
+Keep notices longer	通知を長めに表示
+Place	配置
+Position	位置
+Top	上
+Left	左
+Right	右
+Along the top	上辺での位置
+Centre	中央
+Height on the side	側面での高さ
+Notch	ノッチ
+Distance from the edge	端からの距離
+Screen	画面
+Main	メイン
+Pop-ups	ポップアップ
+Notification pop-up	通知ポップアップ
+Pop-up time	ポップアップの表示時間
+Volume	音量
+Hide the Windows volume pop-up	Windows の音量ポップアップを隠す
+Caps Lock, Num Lock and Scroll Lock	Caps Lock・Num Lock・Scroll Lock
+Brightness, battery and sound output	明るさ、バッテリー、音声出力
+Bluetooth devices	Bluetooth デバイス
+Live activities	ライブアクティビティ
+Calls	通話
+Downloads	ダウンロード
+Camera and microphone dots	カメラとマイクの表示点
+Ignore these apps	これらのアプリを無視
+Tabs	タブ
+Web extensions	Web 拡張機能
+Add an extension	拡張機能を追加
+Load an unpacked folder	展開済みフォルダーを読み込む
+Choose folder…	フォルダーを選択…
+Choose an unpacked extension	展開済み拡張機能を選択
+Keep	保持数
+Forget after	削除までの時間
+Layout	レイアウト
+Cards	カード
+List	リスト
+Clock times	時刻で表示
+Mirror Windows notifications	Windows の通知を取り込む
+Notices from scripts	スクリプトからの通知
+Port	ポート
+AI agents	AI エージェント
+Show AI agents	AI エージェントを表示
+Tell me when one finishes	終わったら知らせる
+Disconnect	接続を解除
+Connect	接続
+Looking for OBS…	OBS を探しています…
+Connect to OBS	OBS に接続
+Use OBS's own settings	OBS 自体の設定を使う
+Password	パスワード
+Stream chat	配信チャット
+Twitch channel	Twitch チャンネル
+Show new messages on the island	新着メッセージをアイランドに表示
+Recording and screenshots	録画とスクリーンショット
+Export folders	書き出しフォルダー
+Night light warning	夜間モードの警告
+Media info on drop	ドロップ時にメディア情報
+Record the microphone	マイクを録音
+Record PC sound	PC の音を録音
+Recordings	録画
+Screenshots	スクリーンショット
+Day clock	日付時計
+Day clock on the desktop	デスクトップに日付時計
+Style	スタイル
+Classic	クラシック
+Big date	大きな日付
+Stacked words	積み重ね
+Outline	アウトライン
+Mono time	等幅の時刻
+Colour	色
+Live wallpaper	ライブ壁紙
+Play a live wallpaper	ライブ壁紙を再生
+No video chosen	動画が未選択
+Video	動画
+Choose a video…	動画を選択…
+Choose a video	動画を選択
+Hue	色相
+Saturation	彩度
+Brightness	明るさ
+Contrast	コントラスト
+As made	元のまま
+Reset	リセット
+Widgets tab	ウィジェットタブ
+Four tiles	4 つのタイル
+Remove one first: the tab holds four	先に 1 つ外してください: タブは 4 つまで
+On the Widgets tab	ウィジェットタブ上
+Desk	デスク
+On the desktop	デスクトップ上
+Lock desktop widgets	デスクトップのウィジェットを固定
+Take all widgets off the desktop	デスクトップからすべてのウィジェットを外す
+Take all off	すべて外す
+Countdown	カウントダウン
+Summer trip	夏の旅行
+Countdown date	カウントダウンの日付
+Sites to watch	監視するサイト
+Meeting clock	会議時計
+Calendar address	カレンダーのアドレス
+Ping	Ping
+Prices	価格
+Currencies	通貨
+Photos folder	写真フォルダー
+Pictures	ピクチャ
+Time	時刻
+Time format	時刻の形式
+World clock	世界時計
+Second city	2 つ目の都市
+Third city	3 つ目の都市
+CPU and GPU temperature	CPU と GPU の温度
+Network speed	ネットワーク速度
+Reminders	リマインダー
+Remind me	リマインド
+Reminder sound	リマインダーの音
+Until answered	応答するまで
+Once	1 回
+Weather	天気
+Weather look	天気の見た目
+Minimal	ミニマル
+Colourful	カラフル
+No place yet	場所が未設定
+Use my location	現在地を使う
+Fahrenheit	華氏
+Focus timer	集中タイマー
+Focus length	集中時間
+Break length	休憩時間
+Brim's Alt+Tab	Brim の Alt+Tab
+Ring	リング
+Fan	扇
+Flip 3D	3D フリップ
+Shortcuts	ショートカット
+Not set	未設定
+Reset shortcuts	ショートカットをリセット
+Quit	終了
+Search for a city	都市を検索
+Searching…	検索中…
+Wave	ウェーブ
+Comet	彗星
+Song shape	曲の形
+Simple	シンプル
+Hearts	ハート
+Pure black	純黒
+Pure white	純白
+Rosé	ロゼ
+Lavender	ラベンダー
+Peach	ピーチ
+Graphite	グラファイト
+Acrylic	アクリル
+Sakura	桜
+Candy glass	キャンディガラス
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	アイランド、そのポップアップ、このウィンドウ。すぐに切り替わります。翻訳を追加中のため、一部はまだ英語です。
+Brim starts when you sign in, sitting quietly at the edge of the screen.	サインインすると Brim が起動し、画面の端に静かにとどまります。
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	前回のタブは、離れたときのカードを開き直します。音楽は常に音楽カードを開き、何も再生していなければウィジェットを開きます。
+How long the pointer rests on the island before it opens.	ポインターがアイランドの上で止まってから開くまでの時間。
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	最大化したウィンドウが画面を覆うと、アイランドは細い線に縮み、タブやツールバーを隠しません。
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	アイランドの位置にポインターが止まるまで何も表示しません。その後はいつも通りカードが開きます。ポップアップ、通話、録画、ダウンロードは表示されます。
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	アイランド上でホイールの向きを逆にします：リスト、タブ、音量（閉じたアイランド上でスクロール）。マウス付属のアプリですでに逆にしている場合に。
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	全画面で動くゲーム、動画、スライドショーには画面全体を譲り、終わるとアイランドが戻ります。
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	アイランドの周りの黒い枠やちらつきに。たいていグラフィックドライバーが原因です。プロセッサを少し多く使います。次回の Brim 起動時に反映：トレイから終了して開き直してください。
+The program's name as Windows shows it in Task Manager, without .exe.	タスクマネージャーに表示されるプログラム名（.exe なし）。
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	アプリが前面にあるときのアイランドの動き：いつも通り表示、細い線で待機、または隠す。
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	全画面ゲーム中は隠れる代わりに、FPS、CPU、GPU、RAM、ダウンロード、時刻の細い帯を表示します。ゲームはボーダーレスかウィンドウ全画面に：排他的全画面の上には何も描けません。
+Browsers and videos too, not only games.	ゲームだけでなく、ブラウザーや動画でも。
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	デスクトップでも、帯を常に表示します。ポイントするといつも通りカードが開きます。
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	ゲームのフレームを数えるには一度だけ許可が必要です：許可すると、Windows が管理者の承認を求めた後、Performance Log Users グループに追加されます。
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	許可した場合は、Windows からサインアウトしてサインインし直し、Brim を終了して開き直してください。それまで FPS はダッシュを表示します。
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	カウント中。Direct3D で描くゲームは毎秒フレーム数を、それ以外はダッシュを表示します。
+Frames per second of the game in front. Turn FPS on below.	前面のゲームの毎秒フレーム数。下で FPS をオンにしてください。
+A thin bar under CPU, GPU and RAM.	CPU、GPU、RAM の下に細いバー。
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	黒はどのゲームの上でも読みやすく、ガラスはアイランド自身のサーフェスのまま、なしは文字だけを残します。
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	音楽、タイマー、録画がないとき、アイランドは細い線で休むか、歩き回ったり座ったり、まばたきや昼寝をするペットを置けます。
+Remove every clip that isn't pinned.	ピン留めしていないクリップをすべて削除します。
+Settings, clipboard pictures and the island's log live here.	設定、クリップボードの画像、アイランドのログはここにあります。
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	アイランドとこのウィンドウの色。ガラス、アクリル、キャンディガラスはアイランドの後ろをぼかします。スクリーンショットや録画には写らないので、自分自身をぼかすことはありません。
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	透けるサーフェスが後ろをぼかす柔らかさ。低いほどくっきり。
+The dot under the open tab, the visualizer, progress and highlights.	開いているタブの下の点、ビジュアライザー、進行、ハイライト。
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	音楽カードが追うプレーヤー。ブラウザーの動画やゲームに乗っ取られないように。
+Names separated by commas, as Windows reports them.	Windows が報告する名前を、カンマで区切って。
+What moves on the resting pill while music plays.	音楽の再生中に、休んでいるピルで動くもの。
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	音楽カードの進行の見せ方。ウェーブは再生中に波打ち、一時停止で平らに。ピクセルは明るい先端へきらめき、彗星は消えていく尾と脈打つ頭を引き、曲の形は曲を棒の列で描き、シンプルは一本の線、ハートは一つずつ満ちます。
+Soft streaks of the cover's colours behind the music card, or the plain surface.	音楽カードの後ろにカバーの色の柔らかな筋、または無地のサーフェス。
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	曲の再生中、歌われている行がピルに表示されます。歌詞は LRCLIB から取得し、この PC から出るのは曲名とアーティストだけです。
+Show the song's name between the cover and the visualizer.	カバーとビジュアライザーの間に曲名を表示します。
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	なめらかは画面の最大フレームレートで少し弾んで開きます。バランスは弾みを抑え、毎秒 60 フレームで描きます。バッテリー節約は弾まず 30 フレームで描き、環境効果を遅くします。
+How quickly the island grows open and shrinks back.	アイランドが開いて縮むまでの速さ。
+From square to fully round. The pill and the open card both follow it.	四角から完全な丸まで。ピルも開いたカードも従います。
+The pill, the card, this window and all their text scale together.	ピル、カード、このウィンドウ、すべての文字が一緒に拡大縮小します。
+How big the card is when the island opens. The resting pill keeps its size.	アイランドが開いたときのカードの大きさ。休んでいるピルのサイズは変わりません。
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	アイランドの開閉で弾まず、脈打ったり漂ったりきらめいたりしません。Windows のアニメーション効果がオフのときも自動でオン。
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	補助的な文字をアイランドとここで明るく描きます。Windows のコントラストテーマ使用中も自動でオン。
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	ポップアップ、通知などのお知らせをアイランドに 2 倍長く表示し、読む時間をとります。
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	上端の中央、または画面の左右の辺に縦向きで。そこから横に同じカードが開きます。
+Where on the top edge the island sits.	上端のどこにアイランドを置くか。
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	画面の上から下まで。中ほどなら、スタート、閉じるボタン、角のウィンドウスナップの邪魔をしません。
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	上端で、浮かぶピルではなく、ノッチのように画面の縁にぴったり付け、上は四角、肩は曲線に。
+Space between the screen's edge and the island.	画面の端とアイランドの間隔。
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	アイランドを置く画面。すべての画面では各画面にアイランドを置き、全画面アプリはその画面のものだけを片付けます。外した画面のアイランドはメイン画面に移ります。
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	新しい通知や Brim が保存したものを、閉じたアイランドに少しの間表示します。上で止まると開きます。
+How long a pop-up stays.	ポップアップが表示される時間。
+Show the volume on the island when it changes.	音量が変わるとアイランドに表示します。
+Brim takes the volume keys itself, so only the island shows the change.	Brim が音量キーを受け取るので、変化はアイランドだけに表示されます。
+Show when they turn on or off.	オン・オフが切り替わったときに表示します。
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	明るさの変化、電源の接続・取り外しやバッテリー残量低下、そして今どのスピーカーやヘッドホンで音が鳴っているかを表示します。
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	接続と切断を、残量とともに表示します（Windows に残量を伝えるデバイスのみ）。
+While another app uses the microphone, the island shows it with a call timer.	ほかのアプリがマイクを使っている間、アイランドに通話タイマー付きで表示します。
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	ブラウザーがダウンロードフォルダーに保存している間、アイランドにファイルとここまでのサイズを表示し、完了したら知らせます。
+A green dot while another app uses the camera, an orange one for the microphone.	ほかのアプリがカメラを使うと緑の点、マイクならオレンジの点。
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	バックグラウンドでマイクやカメラを開いたままにするアプリを名前でカンマ区切りに。本当に使ったときだけ点が灯ります。
+What's playing in any app, with controls.	どのアプリで再生中のものも、操作ボタン付きで。
+Your sites in a small browser under the island, signed in.	アイランドの下の小さなブラウザーで、ログインしたままのサイト。
+What the island has announced, newest first.	アイランドが知らせたもの、新しい順。
+A shelf for files, and Send to phone.	ファイルの棚と、スマホに送る。
+What you copied, ready to copy again.	コピーしたもの、もう一度コピーできる状態で。
+Today, a focus timer, weather and system stats.	今日、集中タイマー、天気、システム情報。
+Brightness, volume, radios and power mode.	明るさ、音量、無線、電源モード。
+Screenshot, snip, record, and six favourites.	スクリーンショット、切り取り、録画、お気に入り 6 つ。
+Your phone as a touchpad and remote.	スマホをタッチパッドとリモコンに。
+Mic mute, devices and a camera mirror.	マイクのミュート、デバイス、カメラの鏡。
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Chrome ウェブストアか Edge アドオンのリンクを貼り付け、開いたページで追加を押します。広告ブロッカーや Dark Reader が向いています：サイトのウィンドウにはツールバーがありません。
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	拡張機能のページを指す Chrome ウェブストアや Edge アドオンのリンクではありません。
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	manifest.json のあるフォルダー。ストアにない拡張機能や自作のものに。次にサイトのウィンドウを開いたときに読み込みます。
+How many clips to keep. Pinned clips don't count and never expire.	残すクリップの数。ピン留めしたものは数に入らず、期限切れにもなりません。
+Clips older than this are dropped.	これより古いクリップは削除されます。
+Cards in a row, or a compact list.	カードの列か、コンパクトなリスト。
+Copy Windows notifications into the island and its Notifications tab.	Windows の通知をアイランドと通知タブに取り込みます。
+Notifications show the time they came in, like 14:05, instead of how long ago.	通知を、何分前ではなく 14:05 のような届いた時刻で表示します。
+Takes effect when Brim next starts.	次回の Brim 起動時に反映されます。
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	アイランドのコーディングエージェント：作業中のエージェントをピルに表示し、あなたが必要なときはお知らせします。Claude Code は下で接続できます。自作のハーネスは、お知らせ用ポートの /agent にフック入力を送り、X-Agent ヘッダーで名乗れます。
+A notice when an agent ends its turn, not only when it needs you.	あなたが必要なときだけでなく、エージェントがターンを終えたときもお知らせします。
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	接続済み：Brim のフックが Claude Code の設定に入っています。切断するとそれだけを取り除きます。
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Claude Code の設定に、作業内容を Brim に伝えるフックを追加します。先にファイルのコピーを残します。
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	ピルに REC や LIVE と時間、シーンを表示し、開始・停止のショートカット（キーの下）を使えます。OBS では ツール → WebSocket サーバー設定 → WebSocket サーバーを有効にする にチェックを。
+On: the port and password are read from OBS on this PC. Off: type them below.	オン：この PC の OBS からポートとパスワードを読み取ります。オフ：下に入力します。
+OBS's WebSocket port, 4455 unless changed.	OBS の WebSocket ポート。変更していなければ 4455。
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	OBS で認証がオフなら空欄に。この PC の Brim の設定に保存されます。
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	チャンネル名か twitch.tv のリンク。読み取り専用でサインイン不要：投稿はできません。
+Each new message shows for a few seconds while the island is closed.	アイランドが閉じている間、新しいメッセージを数秒ずつ表示します。
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	編集ソフトが書き出す場所をセミコロン区切りで。そこで大きくなっていくファイルはダウンロードのようにアイランドに表示され、完了するとポップアップで知らせます。
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Photoshop、Lightroom、Premiere、Resolve、Capture One、Affinity、GIMP、Krita、Blender が前面にあり夜間モードがオンのとき、アイランドが知らせ、オフにするボタンを出します。
+Drop one photo or video on the shelf and the island says its size, length and file size.	写真か動画を 1 つ棚にドロップすると、サイズ、長さ、ファイルサイズをアイランドが伝えます。
+Your voice goes into screen recordings.	あなたの声を画面録画に入れます。
+What the PC plays goes into screen recordings too.	PC で鳴っている音も画面録画に入れます。
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	曜日、日付、時刻を大きな文字で壁紙に、すべてのウィンドウの下に表示します。ドラッグで移動、上でスクロールしてサイズ変更。
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	クラシックは曜日を大きな大文字で字間を空けて。大きな日付は日の数字を大きく、残りを横に。積み重ねは曜日、日付、時刻を 1 行ずつ。アウトラインは曜日を中抜き文字で。等幅の時刻は大きく揃った数字で時刻を。デスクトップの時計を右クリックするとここに戻れます。
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	ホイールのどこでも選べます：中心は白。下のバーは黒から最大の明るさまで。
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	自分の動画をデスクトップアイコンの後ろ、メイン画面で再生します。ウィンドウがデスクトップを覆うかゲームが前面のときは一時停止し、1 分間誰にも見えなければメモリを返します。
+Off.	オフ。
+Choose a video to start.	動画を選ぶと始まります。
+Turns every colour around the colour wheel: 180 makes blue orange.	すべての色を色相環で回します：180 で青がオレンジに。
+Less colour to the left, more to the right. 100 is the video as made.	左で色が少なく、右で多く。100 は元の動画のまま。
+Darker below 0, lighter above it.	0 より下で暗く、上で明るく。
+100 is the video as made.	100 は元の動画のまま。
+All four back to the video's own colours.	4 つとも動画本来の色に戻します。
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	ピン留めしたタイルと日付時計は動かず、ドラッグしても何も起きません。ピン留めしたタイルを右クリックするとデスクトップから外せます。
+The tiles leave the desktop; they stay on the Widgets tab.	タイルはデスクトップから外れ、ウィジェットタブには残ります。
+What the Countdown widget counts down to: a trip, an exam, a launch.	カウントダウンウィジェットが数える先：旅行、試験、リリース。
+The day it counts to, written year-month-day, like 2026-12-25.	数える日付。年-月-日で、例：2026-12-25。
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	最大 3 つ、カンマ区切り。サイト確認ウィジェットが毎分それぞれ動いているか確かめます。送るのはアドレスだけで、普通のアクセスと同じです。
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	そのカレンダーの予定と重なる通話中、会議の残り時間をピルに表示します。
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	次の予定ウィジェット用：カレンダーが発行する非公開の .ics アドレス（Google：設定 → 自分のカレンダー → iCal 形式の非公開アドレス）。この PC に保存され、15 分ごとに読み込みます。
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Ping ウィジェットが測る相手：名前かアドレス、ゲームサーバーなら :ポート 付きで。空欄なら Cloudflare（one.one.one.one）。
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	価格ウィジェット用に最大 3 つの銘柄：株（AAPL）、暗号資産（BTC）、通貨ペア（EURUSD）、指数（^GSPC）。価格を付けると越えたときに知らせます：BTC>70000 や AAPL<180。ウィジェット表示中は 2 分ごと、アラートがあるときは常に Yahoo Finance から読み込みます。
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	写真ウィジェットが画像を探す場所（サブフォルダーを含む）。空欄ならピクチャフォルダー。この PC から何も出ません。
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	システムは Windows の地域設定に従います。Brim のすべての時計がこれに従います：アイランド、ウィジェット、日付時計、リマインダー。
+A city the Clock widget shows under your own time.	時計ウィジェットが自分の時刻の下に表示する都市。
+With two or three cities the Clock widget lists them beside your time.	2〜3 都市あると、時計ウィジェットは自分の時刻の横に並べます。
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	PC が報告する場合にシステム情報に表示：CPU は Windows の熱ゾーンから、GPU は NVIDIA のドライバーから。
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	ダウンロード表示と同じメガバイト毎秒か、速度テストや回線プランと同じメガビット毎秒。
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	時間になるとアイランドにスヌーズと完了付きで表示します。応答するまで、最大 1 分間 15 秒ごとに鳴ります。
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	ミニマルはほかと同じようにタイルに収まり、カラフルは空の色でタイルを塗ります。
+Show temperatures in °F instead of °C.	温度を °C ではなく °F で表示します。
+Minutes of work per round.	1 ラウンドの作業時間（分）。
+Minutes of rest after each round.	各ラウンド後の休憩時間（分）。
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab で下のスタイルでウィンドウを表示し、選んだものを手前に。Tab か矢印で進み、Alt を離すと切り替え、Esc でそのまま、またはウィンドウをクリック。オフなら Windows 標準の切り替え。
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	リングはウィンドウを円に並べて回し、扇はトランプのように広げ、3D フリップは傾けて重ね、めくっていきます。
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	新しいキーを Ctrl か Alt と一緒に押してください。Esc で取り消し、Backspace で消去。
+Not set. Click to give it a shortcut.	未設定。クリックしてショートカットを割り当て。
+Another app already uses this shortcut. Click it to pick another.	ほかのアプリがこのショートカットを使っています。クリックして別のものを。
+Click the keys to change them.	キーをクリックすると変更できます。
+Put every shortcut back to how Brim came.	すべてのショートカットを Brim の初期状態に戻します。
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Windows 画面の端に浮かぶアイランド：音楽、Web、通知、ファイル、クリップボード、ウィジェット、クイック操作、ランチャー、通話チェック。Rust 製。
+Close the island until you start Brim again.	Brim をもう一度起動するまでアイランドを閉じます。
+Preview. Changes apply to the island right away.	プレビュー。変更はすぐアイランドに反映されます。
+Today	今日
+The date, the week number and this week.	日付、週番号、今週。
+A Pomodoro timer you start on the island.	アイランドで始めるポモドーロタイマー。
+Now, and today's high and low.	今の天気と、今日の最高・最低気温。
+System stats	システム情報
+CPU, GPU and memory as they move.	CPU、GPU、メモリの動き。
+The time in big digits, with the day.	大きな数字の時刻と曜日。
+Analog clock	アナログ時計
+A plain clock face with two hands.	針が 2 本のシンプルな文字盤。
+To do	ToDo
+A short list you tick off.	チェックしていく短いリスト。
+Note	メモ
+A sticky note. Click it to write.	付箋。クリックして書けます。
+Days left until a date you set.	設定した日までの残り日数。
+Progress	経過
+How much of today, the week, the month and the year has gone.	今日、今週、今月、今年がどれだけ過ぎたか。
+Battery	バッテリー
+This PC's charge and whether it's plugged in.	この PC の残量と、電源につながっているか。
+Sun and moon	太陽と月
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	天気の場所の日の出、日の入り、日照時間、今夜の月。
+Music cover	音楽カバー
+The song playing as its cover, with play and skip.	再生中の曲をカバーで。再生とスキップ付き。
+Photos	写真
+Your pictures, a new one every half minute.	あなたの写真を、30 秒ごとに 1 枚ずつ。
+Plain weather	文字の天気
+The temperature, the sky and today's high and low, in words.	気温、空模様、今日の最高・最低を文章で。
+The weekday in spaced capitals, with the date and time.	字間を空けた大文字の曜日と、日付・時刻。
+Up to three stocks, coins or currency pairs, and how they've moved today.	最大 3 つの株、暗号資産、通貨ペアと今日の値動き。
+Batteries	各機器のバッテリー
+This PC, headphones, mouse and more: whatever reports its charge.	この PC、ヘッドホン、マウスなど、残量を伝えるもの。
+Play time	プレイ時間
+How long you've played full-screen games today, counted on your PC only.	今日、全画面ゲームを遊んだ時間。この PC だけで数えます。
+Up next	次の予定
+What's left on today's calendar, from a calendar address you add.	追加したカレンダーのアドレスから、今日の残りの予定。
+Screen time	スクリーンタイム
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	今日この PC を使った時間と、よく使ったアプリ。ここで数え、ここに保存。
+Currency rates	為替レート
+Up to three exchange rates you pick, updated daily.	選んだ最大 3 つの為替レート、毎日更新。
+Spinning record	回るレコード
+The song playing as a record that turns while it plays.	再生中の曲を、再生中に回るレコードで。
+Calculator	電卓
+Type a sum; Enter keeps the answer to go on from.	計算式を入力。Enter で答えを残して続けられます。
+How quickly the internet answers, and the last two minutes.	インターネットの応答の速さと、直近 2 分間。
+Website check	サイト確認
+Whether a site you set is up, and how fast it answers.	設定したサイトが動いているか、どれだけ速く応答するか。
+Air quality	大気質
+The European air quality index and fine dust, for your weather place.	天気の場所のヨーロッパ大気質指数と微小粒子。
+Offline	オフライン
+Nothing here reports a charge	残量を伝えるものがありません
+No games yet	まだゲームはありません
+Counting from now	今から数えます
+All day	終日
+same time	同時刻
+New moon	新月
+Waxing crescent	三日月
+First quarter	上弦の月
+Waxing gibbous	十三夜月
+Full moon	満月
+Waning gibbous	寝待月
+Last quarter	下弦の月
+Waning crescent	有明月
+Set sites in Settings → Widgets	設定 → ウィジェット でサイトを設定
+Checking…	確認中…
+Down	ダウン
+Pick a weather place first	先に天気の場所を選んでください
+Reading…	読み込み中…
+Something to do, then Enter	やることを入力して Enter
+Nothing yet. Press + to add.	まだありません。+ で追加。
+A note. Click to write.	メモ。クリックして書く。
+Set what and when in Settings → Widgets.	設定 → ウィジェット で内容と日付を設定。
+day to go	日後
+days to go	日後
+days since	日経過
+Set a weather place for sunrise and sunset.	日の出・日の入りには天気の場所を設定してください。
+The sun doesn't set or rise today	今日は太陽が沈まないか昇りません
+Pick a weather place in Settings → Widgets	設定 → ウィジェット で天気の場所を選択
+Getting the weather…	天気を取得中…
+Add a calendar address in Settings → Widgets	設定 → ウィジェット でカレンダーのアドレスを追加
+Reading your calendar…	カレンダーを読み込み中…
+Nothing else today	今日はもう予定がありません
+Add symbols in Settings → Widgets	設定 → ウィジェット で銘柄を追加
+Fetching…	取得中…
+Rates	レート
+Pick currencies in Settings → Widgets	設定 → ウィジェット で通貨を選択
+No pictures found yet	まだ写真が見つかりません
+Day	日
+Week	週
+Month	月
+Year	年
+This PC	この PC
+No battery: this PC runs on mains power.	バッテリーなし：この PC は電源で動いています。
+Charging	充電中
+MONDAY	月曜日
+TUESDAY	火曜日
+WEDNESDAY	水曜日
+THURSDAY	木曜日
+FRIDAY	金曜日
+SATURDAY	土曜日
+SUNDAY	日曜日
+Monday	月曜日
+Tuesday	火曜日
+Wednesday	水曜日
+Thursday	木曜日
+Friday	金曜日
+Saturday	土曜日
+Sunday	日曜日
+January	1月
+February	2月
+March	3月
+April	4月
+May	5月
+June	6月
+July	7月
+August	8月
+September	9月
+October	10月
+November	11月
+December	12月
+MON	月
+TUE	火
+WED	水
+THU	木
+FRI	金
+SAT	土
+SUN	日
+JANUARY	1月
+FEBRUARY	2月
+MARCH	3月
+APRIL	4月
+MAY	5月
+JUNE	6月
+JULY	7月
+AUGUST	8月
+SEPTEMBER	9月
+OCTOBER	10月
+NOVEMBER	11月
+DECEMBER	12月
+JAN	1月
+FEB	2月
+MAR	3月
+APR	4月
+JUN	6月
+JUL	7月
+AUG	8月
+SEP	9月
+OCT	10月
+NOV	11月
+DEC	12月
+Clear sky	快晴
+Partly cloudy	晴れ時々曇り
+Cloudy	曇り
+Fog	霧
+Drizzle	霧雨
+Rain	雨
+Snow	雪
+Showers	にわか雨
+Thunderstorm	雷雨
+Nothing set. Type what and when, then Enter.	未設定。内容と時間を入力して Enter。
+In 10 min	10 分後
+In an hour	1 時間後
+Tomorrow 9:00	明日 9:00
+Double-click to reset	ダブルクリックでリセット
+Break	休憩
+Pick a place	場所を選ぶ
+Needs you	対応が必要
+On a call	通話中
+Snooze	スヌーズ
+Remind me again in 10 minutes	10 分後にもう一度通知
+Battery low	バッテリー残量低下
+Couldn't read the screen	画面を読み取れませんでした
+Screenshot saved	スクリーンショットを保存しました
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	オン
+OFF	オフ
+Focus session done	集中セッション完了
+Break's over	休憩終了
+Ready for another round	次のラウンドへ
+Reminder	リマインダー
+Recording saved	録画を保存しました
+Sent to your phone	スマホに送信しました
+{} chars	{} 文字
+{} and {} more	{} ほか {} 件
+Picture {}×{}	画像 {}×{}
+{} asks to join	{} が参加を希望
+and {} more	ほか {} 件
+Downloaded {}×	{} 回ダウンロード
+Stop  {}	停止  {}
+peak {} ms	ピーク {} ms
+Down · {}	ダウン · {}
+Answers {}	応答 {}
+{}h {}m of daylight	日照 {} 時間 {} 分
+Today {}° to {}°	今日 {}°〜{}°
+{}h {}m left	残り {} 時間 {} 分
+{} min left	残り {} 分
+{}: drop outside to pin	{}：外にドロップして固定
+{} h {} min	{} 時間 {} 分
+{} min	{} 分
+Next: {}, in {}	次：{}、{}後
+in {} h {} min	{} 時間 {} 分後
+in {} min	{} 分後
+{} min, then back to it	{} 分、その後再開
+{} + {} min	{} + {} 分
+Week {}	第 {} 週
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	カメラを使えません：{}。Windows の設定 > プライバシーとセキュリティ > カメラ を確認してください。
+Can't reach Twitch: {}	Twitch に接続できません：{}
+Port {} is busy: {}	ポート {} は使用中です：{}
+Windows wouldn't start counting (error {}).	Windows が計測を開始しませんでした（エラー {}）。
+{} copied	{} をコピーしました
+Power mode: {}	電源モード：{}
+{} needs you	{} が対応を求めています
+{} is done	{} が完了しました
+Night light is on: colours in {} look warmer than they are	夜間モードがオン：{} の色は実際より暖かく見えます
+{} connected · {}%	{} 接続 · {}%
+{} disconnected	{} 切断
+Downloaded {}	{} をダウンロードしました
+Finished {}	{} が完了しました
+{} minute break	{} 分の休憩
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows がこのアプリの通知アクセスを拒否しました（{}）。Windows はパッケージ化（MSIX）アプリにのみ通知を共有します。
+OBS didn't answer: {}	OBS が応答しません：{}
+OBS closed the connection: {}	OBS が接続を閉じました：{}
+No rate for {}	{} のレートがありません
+The feed answered {}	フィードの応答 {}
+No price for {}	{} の価格がありません
+Windows ({})	Windows（{}）
+Names separated by commas. Playing now: {}.	名前はカンマ区切り。再生中：{}。
+{}. Restart Brim once it's free.	{}。空いたら Brim を再起動してください。
+Connected{}.	接続済み{}。
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{}/4 を選択中。番号をクリックで削除、+ で追加。追加した順に表示されます。デスクはタイルをデスクトップのウィンドウの下に固定します。ドラッグで移動。
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}。予報は Open-Meteo から。この PC から出るのは場所だけです。
+Version {}	バージョン {}
+Can't play this video: {}	この動画を再生できません：{}
+Location unavailable: {}	位置情報を使えません：{}
+Performance	パフォーマンス
+Every screen	すべての画面
+Screen {} · {} × {}	画面 {} · {} × {}
+Taskbar	タスクバー
+System tray	システムトレイ
+Choose which icons show	表示するアイコンを選ぶ
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	時計の横のアイコンは Windows が決めます。タスクバー設定の「その他のシステムトレイアイコン」でオン・オフしてください。
+Open Windows settings	Windows の設定を開く
+Windows' taskbar	Windows のタスクバー
+Hide the taskbar	タスクバーを隠す
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Windows のタスクバーをすべての画面から外し、ウィンドウが高さいっぱいに使えるようにします。Windows キーでスタートは開き、開いたアイランドの歯車でこの設定を開けます。オフにするか Brim を終了すると元に戻ります。
+Auto-hide it while the island is on a side	アイランドが横にあるときは自動で隠す
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	アイランドが左右にあるとき、ポインターを画面の下端に押し当てるまでタスクバーが引っ込みます。
+Brim's taskbar	Brim のタスクバー
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Windows のタスクバーの代わりにメイン画面の下端に沿うノッチ。アイランドと同じ見た目で、スタート、ピン留めと起動中のアプリ、時計が並びます。アプリを右クリックでピン留め。オフにするか Brim を終了すると Windows のタスクバーは元に戻ります。
+Bar style	バーのスタイル
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	ノッチはアイランドが上端から下がるように下端から伸びます。ピルは下端の少し上に浮かび、待機中のアイランドのように丸みがあります。
+Pill	ピル
+Start	スタート
+Play	再生
+Pause	一時停止
+Quick settings	クイック設定
+Brim's Start	Brim のスタート
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	スタートボタンと Windows キーで Brim 独自のスタートを開きます。アイランドと同じ見た目で、ピン留めしたアプリ、すべてのアプリ、検索、電源があります。アプリを右クリックでピン留め。オフのときは Windows のスタートが通常どおり開きます。
+Search apps	アプリを検索
+All apps	すべてのアプリ
+Right-click an app to pin it.	アプリを右クリックでピン留めできます。
+No apps found	アプリが見つかりません
+Loading…	読み込み中…
+Lock	ロック
+Sleep	スリープ
+Restart	再起動
+Shut down	シャットダウン
+Dock effect	Dock エフェクト
+Icons grow as the pointer passes over them and push their neighbours aside.	ポインターが通るとアイコンが大きくなり、隣のアイコンを押しのけます。
+Dock size	Dock のサイズ
+How big the icon right under the pointer gets.	ポインターの真下のアイコンがどこまで大きくなるか。
+Windows key + number	Windows キー + 数字
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1〜Win+9 と Win+0 で、Brim のタスクバーのその位置にあるアプリを前面に出します。Windows 本来のタスクバーと同じです。ほかのプログラムがこれらのキーを使う場合はオフにしてください。キーは Windows かそのプログラムに渡ります。
+Hide over maximized windows	最大化ウィンドウでは隠す
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	最大化と全画面のウィンドウが画面全体を使い、それが前面にある間は Brim のタスクバーが退きます。ポインターを下端まで動かすと戻ります。オフのときはウィンドウがタスクバーの上で止まります。
+Pin to taskbar	タスクバーにピン留め
+Unpin from taskbar	タスクバーからピン留めを外す
+Close window	ウィンドウを閉じる
+Close all windows	すべてのウィンドウを閉じる
+Window previews	ウィンドウのプレビュー
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	アプリにポインターを置くと、各ウィンドウがタイトル付きでライブ表示されます。クリックで前面に出し、X で閉じます。複数のウィンドウがあるアプリをクリックすると一覧から選べます。オフのときはアプリ名のラベルが出て、クリックで次のウィンドウに移ります。
+On every screen	すべての画面に
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	各画面の下端にタスクバーを置き、スタート、アプリ、曲、タイマー、クイック設定、時計を並べます。
+Each screen's own apps	画面ごとのアプリ
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	各タスクバーにはその画面で開いているアプリだけを表示し、ピン留めはすべてに表示します。タスクバーから起動したアプリはその画面に開きます。オフのときはどのタスクバーにもすべてのアプリを表示します。
+Bottom	下
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	画面の下端、または左右どちらかの端に沿って置きます。アイランドと同じ側なら、アイランドは上に移り、重なりません。
+Show every tray icon	すべてのトレイアイコンを表示
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	すべてのトレイアイコンを Brim のタスクバーに並べ、矢印の奥には隠しません。
+Show hidden icons	隠れているアイコンを表示

@@ -8,6 +8,8 @@ use std::f32::consts::PI;
 pub enum Icon {
     Music,
     Bell,
+    BellOff,
+    Moon,
     Folder,
     Clipboard,
     Grid,
@@ -82,11 +84,13 @@ impl Pen<'_> {
     }
     fn closed(&self, pts: &[(f32, f32)]) {
         let pts: Vec<Pos2> = pts.iter().map(|&(x, y)| self.at(x, y)).collect();
-        self.p.add(Shape::Path(PathShape::closed_line(pts, self.stroke)));
+        self.p
+            .add(Shape::Path(PathShape::closed_line(pts, self.stroke)));
     }
     fn fill(&self, pts: &[(f32, f32)]) {
         let pts: Vec<Pos2> = pts.iter().map(|&(x, y)| self.at(x, y)).collect();
-        self.p.add(Shape::convex_polygon(pts, self.color, Stroke::NONE));
+        self.p
+            .add(Shape::convex_polygon(pts, self.color, Stroke::NONE));
     }
     fn circle(&self, x: f32, y: f32, r: f32) {
         self.p.circle_stroke(self.at(x, y), r * self.k, self.stroke);
@@ -107,7 +111,12 @@ impl Pen<'_> {
     }
     fn rrect(&self, x: f32, y: f32, w: f32, h: f32, r: f32) {
         let rect = Rect::from_min_size(self.at(x, y), Vec2::new(w, h) * self.k);
-        self.p.rect_stroke(rect, r * self.k, self.stroke, eframe::egui::StrokeKind::Middle);
+        self.p.rect_stroke(
+            rect,
+            r * self.k,
+            self.stroke,
+            eframe::egui::StrokeKind::Middle,
+        );
     }
     fn rfill(&self, x: f32, y: f32, w: f32, h: f32, r: f32) {
         let rect = Rect::from_min_size(self.at(x, y), Vec2::new(w, h) * self.k);
@@ -121,13 +130,24 @@ pub fn draw(p: &Painter, icon: Icon, rect: Rect, color: Color32) {
     let o = rect.center() - Vec2::splat(size / 2.0);
     let k = size / 24.0;
     let width = (size / 12.0).clamp(1.15, 2.4);
-    let pen = Pen { p, o, k, stroke: Stroke::new(width, color), color };
+    let pen = Pen {
+        p,
+        o,
+        k,
+        stroke: Stroke::new(width, color),
+        color,
+    };
     paint(&pen, icon);
 }
 
 /// Draw an icon of `size` centred on `center`.
 pub fn at(p: &Painter, icon: Icon, center: Pos2, size: f32, color: Color32) {
-    draw(p, icon, Rect::from_center_size(center, Vec2::splat(size)), color);
+    draw(
+        p,
+        icon,
+        Rect::from_center_size(center, Vec2::splat(size)),
+        color,
+    );
 }
 
 fn paint(d: &Pen, icon: Icon) {
@@ -137,7 +157,15 @@ fn paint(d: &Pen, icon: Icon) {
             d.circle(6.5, 18.0, 2.6);
             d.circle(17.5, 16.0, 2.6);
         }
-        Icon::Bell => {
+        Icon::Moon => {
+            // A crescent: the outer edge of one circle, cut by another.
+            d.arc(12.0, 12.5, 8.5, 8.9, 261.1);
+            d.arc(16.5, 8.0, 7.0, 56.2, 213.8);
+        }
+        Icon::Bell | Icon::BellOff => {
+            if icon == Icon::BellOff {
+                d.line(&[(3.0, 3.0), (21.0, 21.0)]);
+            }
             d.line(&[(4.0, 17.0), (20.0, 17.0)]);
             d.line(&[(5.5, 17.0), (6.5, 15.0), (6.5, 10.0)]);
             d.line(&[(18.5, 17.0), (17.5, 15.0), (17.5, 10.0)]);
@@ -145,10 +173,24 @@ fn paint(d: &Pen, icon: Icon) {
             d.arc(12.0, 19.0, 2.0, 0.0, 180.0);
         }
         Icon::Folder => {
-            d.closed(&[(3.0, 6.0), (9.0, 6.0), (11.0, 8.0), (21.0, 8.0), (21.0, 19.0), (3.0, 19.0)]);
+            d.closed(&[
+                (3.0, 6.0),
+                (9.0, 6.0),
+                (11.0, 8.0),
+                (21.0, 8.0),
+                (21.0, 19.0),
+                (3.0, 19.0),
+            ]);
         }
         Icon::FolderOpen => {
-            d.line(&[(3.0, 18.0), (3.0, 6.0), (9.0, 6.0), (11.0, 8.0), (18.0, 8.0), (18.0, 11.0)]);
+            d.line(&[
+                (3.0, 18.0),
+                (3.0, 6.0),
+                (9.0, 6.0),
+                (11.0, 8.0),
+                (18.0, 8.0),
+                (18.0, 11.0),
+            ]);
             d.closed(&[(3.0, 18.0), (6.0, 11.0), (22.0, 11.0), (19.0, 18.0)]);
         }
         Icon::Clipboard => {
@@ -185,13 +227,16 @@ fn paint(d: &Pen, icon: Icon) {
             d.circle(12.0, 12.0, 7.0);
             for i in 0..8 {
                 let a = i as f32 * PI / 4.0;
-                d.line(&[(12.0 + 7.0 * a.cos(), 12.0 + 7.0 * a.sin()), (12.0 + 9.5 * a.cos(), 12.0 + 9.5 * a.sin())]);
+                d.line(&[
+                    (12.0 + 7.0 * a.cos(), 12.0 + 7.0 * a.sin()),
+                    (12.0 + 9.5 * a.cos(), 12.0 + 9.5 * a.sin()),
+                ]);
             }
         }
         Icon::Play => d.fill(&[(7.0, 4.0), (20.0, 12.0), (7.0, 20.0)]),
         Icon::Pause => {
-            d.rfill(6.0, 4.0, 4.2, 16.0, 1.2);
-            d.rfill(13.8, 4.0, 4.2, 16.0, 1.2);
+            d.rfill(5.1, 4.0, 6.1, 16.0, 1.0);
+            d.rfill(12.8, 4.0, 6.1, 16.0, 1.0);
         }
         Icon::Prev => {
             d.fill(&[(12.0, 6.0), (12.0, 18.0), (3.0, 12.0)]);
@@ -203,28 +248,42 @@ fn paint(d: &Pen, icon: Icon) {
         }
         Icon::Palette => {
             d.arc(12.0, 12.0, 9.0, 60.0, 330.0);
-            d.line(&[(19.8, 7.5), (19.0, 11.0), (16.0, 12.5), (15.0, 15.5), (16.5, 19.8)]);
+            d.line(&[
+                (19.8, 7.5),
+                (19.0, 11.0),
+                (16.0, 12.5),
+                (15.0, 15.5),
+                (16.5, 19.8),
+            ]);
             d.dot(8.0, 9.0, 1.3);
             d.dot(12.0, 7.0, 1.3);
             d.dot(7.5, 13.5, 1.3);
         }
         Icon::Volume | Icon::VolumeOff | Icon::Speaker => {
-            d.closed(&[(3.0, 9.5), (7.0, 9.5), (12.0, 5.0), (12.0, 19.0), (7.0, 14.5), (3.0, 14.5)]);
+            d.closed(&[
+                (3.0, 9.5),
+                (7.0, 9.5),
+                (12.0, 5.0),
+                (12.0, 19.0),
+                (7.0, 14.5),
+                (3.0, 14.5),
+            ]);
             if icon == Icon::VolumeOff {
                 d.line(&[(15.5, 9.0), (21.0, 15.0)]);
                 d.line(&[(21.0, 9.0), (15.5, 15.0)]);
             } else {
                 d.arc(12.0, 12.0, 4.0, -45.0, 45.0);
-                if icon == Icon::Speaker {
-                    d.arc(12.0, 12.0, 8.0, -45.0, 45.0);
-                }
+                d.arc(12.0, 12.0, 8.0, -45.0, 45.0);
             }
         }
         Icon::Sun => {
             d.circle(12.0, 12.0, 4.0);
             for i in 0..8 {
                 let a = i as f32 * PI / 4.0;
-                d.line(&[(12.0 + 6.5 * a.cos(), 12.0 + 6.5 * a.sin()), (12.0 + 9.0 * a.cos(), 12.0 + 9.0 * a.sin())]);
+                d.line(&[
+                    (12.0 + 6.5 * a.cos(), 12.0 + 6.5 * a.sin()),
+                    (12.0 + 9.0 * a.cos(), 12.0 + 9.0 * a.sin()),
+                ]);
             }
         }
         Icon::Wifi => {
@@ -234,7 +293,14 @@ fn paint(d: &Pen, icon: Icon) {
             d.dot(12.0, 19.0, 1.4);
         }
         Icon::Bluetooth => {
-            d.line(&[(6.5, 7.0), (17.0, 16.5), (12.0, 21.0), (12.0, 3.0), (17.0, 7.5), (6.5, 17.0)]);
+            d.line(&[
+                (6.5, 7.0),
+                (17.0, 16.5),
+                (12.0, 21.0),
+                (12.0, 3.0),
+                (17.0, 7.5),
+                (6.5, 17.0),
+            ]);
         }
         Icon::Mic | Icon::MicOff => {
             d.rrect(9.0, 2.5, 6.0, 11.5, 3.0);
@@ -255,7 +321,16 @@ fn paint(d: &Pen, icon: Icon) {
             d.line(&[(16.0, 11.0), (16.0, 10.5)]);
         }
         Icon::Camera => {
-            d.closed(&[(3.0, 8.0), (7.5, 8.0), (9.0, 5.5), (15.0, 5.5), (16.5, 8.0), (21.0, 8.0), (21.0, 19.0), (3.0, 19.0)]);
+            d.closed(&[
+                (3.0, 8.0),
+                (7.5, 8.0),
+                (9.0, 5.5),
+                (15.0, 5.5),
+                (16.5, 8.0),
+                (21.0, 8.0),
+                (21.0, 19.0),
+                (3.0, 19.0),
+            ]);
             d.circle(12.0, 13.0, 3.5);
         }
         Icon::Scissors => {
@@ -274,21 +349,44 @@ fn paint(d: &Pen, icon: Icon) {
         }
         Icon::Pin => {
             d.line(&[(12.0, 16.0), (12.0, 22.0)]);
-            d.closed(&[(8.0, 3.0), (16.0, 3.0), (15.0, 9.0), (18.0, 13.0), (18.0, 16.0), (6.0, 16.0), (6.0, 13.0), (9.0, 9.0)]);
+            d.closed(&[
+                (8.0, 3.0),
+                (16.0, 3.0),
+                (15.0, 9.0),
+                (18.0, 13.0),
+                (18.0, 16.0),
+                (6.0, 16.0),
+                (6.0, 13.0),
+                (9.0, 9.0),
+            ]);
         }
-        Icon::Bookmark => d.closed(&[(6.0, 3.0), (18.0, 3.0), (18.0, 21.0), (12.0, 16.5), (6.0, 21.0)]),
+        Icon::Bookmark => d.closed(&[
+            (6.0, 3.0),
+            (18.0, 3.0),
+            (18.0, 21.0),
+            (12.0, 16.5),
+            (6.0, 21.0),
+        ]),
         Icon::Globe => {
             d.circle(12.0, 12.0, 9.0);
             d.line(&[(3.0, 12.0), (21.0, 12.0)]);
             let k = 0.45;
-            let pts: Vec<(f32, f32)> =
-                (0..=16).map(|i| (i as f32 / 16.0) * PI).map(|a| (12.0 + 9.0 * k * a.sin(), 3.0 + 18.0 * (i_of(a)))).collect();
+            let pts: Vec<(f32, f32)> = (0..=16)
+                .map(|i| (i as f32 / 16.0) * PI)
+                .map(|a| (12.0 + 9.0 * k * a.sin(), 3.0 + 18.0 * (i_of(a))))
+                .collect();
             d.line(&pts);
             let pts: Vec<(f32, f32)> = pts.iter().map(|&(x, y)| (24.0 - x, y)).collect();
             d.line(&pts);
         }
         Icon::File => {
-            d.closed(&[(5.0, 2.5), (14.0, 2.5), (19.0, 7.5), (19.0, 21.5), (5.0, 21.5)]);
+            d.closed(&[
+                (5.0, 2.5),
+                (14.0, 2.5),
+                (19.0, 7.5),
+                (19.0, 21.5),
+                (5.0, 21.5),
+            ]);
             d.line(&[(14.0, 2.5), (14.0, 7.5), (19.0, 7.5)]);
         }
         Icon::Text => {
@@ -299,7 +397,13 @@ fn paint(d: &Pen, icon: Icon) {
         Icon::Image => {
             d.rrect(3.0, 4.0, 18.0, 16.0, 2.5);
             d.circle(9.0, 9.5, 1.8);
-            d.line(&[(3.5, 18.0), (9.0, 13.0), (13.0, 16.5), (16.0, 13.5), (20.5, 17.5)]);
+            d.line(&[
+                (3.5, 18.0),
+                (9.0, 13.0),
+                (13.0, 16.5),
+                (16.0, 13.5),
+                (20.5, 17.5),
+            ]);
         }
         Icon::Search => {
             d.circle(10.5, 10.5, 6.5);
@@ -346,7 +450,10 @@ fn paint(d: &Pen, icon: Icon) {
             d.arc(9.0, 9.0, 3.5, 150.0, 400.0);
             for a in [180.0f32, 225.0, 270.0, 315.0] {
                 let r = a.to_radians();
-                d.line(&[(9.0 + 5.5 * r.cos(), 9.0 + 5.5 * r.sin()), (9.0 + 7.5 * r.cos(), 9.0 + 7.5 * r.sin())]);
+                d.line(&[
+                    (9.0 + 5.5 * r.cos(), 9.0 + 5.5 * r.sin()),
+                    (9.0 + 7.5 * r.cos(), 9.0 + 7.5 * r.sin()),
+                ]);
             }
             d.arc(10.0, 16.0, 3.5, 90.0, 270.0);
             d.arc(14.5, 13.5, 4.5, 200.0, 340.0);

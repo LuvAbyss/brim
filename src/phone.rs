@@ -36,7 +36,10 @@ pub fn share(path: &str) -> Result<Share, String> {
     let port = listener.local_addr().map_err(|e| e.to_string())?.port();
 
     let token = random_token();
-    let file_name = path.file_name().map(|n| n.to_string_lossy().into_owned()).unwrap_or_default();
+    let file_name = path
+        .file_name()
+        .map(|n| n.to_string_lossy().into_owned())
+        .unwrap_or_default();
     let url = format!("http://{ip}:{port}/{token}/{}", encode(&file_name));
     let qr = qr_image(&url)?;
 
@@ -47,7 +50,12 @@ pub fn share(path: &str) -> Result<Share, String> {
         while !stop2.load(Ordering::Relaxed) {
             match listener.accept() {
                 Ok((stream, _)) => {
-                    let (path, token, name, dl) = (path.clone(), token.clone(), name2.clone(), downloads2.clone());
+                    let (path, token, name, dl) = (
+                        path.clone(),
+                        token.clone(),
+                        name2.clone(),
+                        downloads2.clone(),
+                    );
                     std::thread::spawn(move || {
                         if serve(stream, &path, &token, &name).unwrap_or(false) {
                             dl.fetch_add(1, Ordering::Relaxed);
@@ -58,7 +66,13 @@ pub fn share(path: &str) -> Result<Share, String> {
             }
         }
     });
-    Ok(Share { url, file_name, qr, downloads, stop })
+    Ok(Share {
+        url,
+        file_name,
+        qr,
+        downloads,
+        stop,
+    })
 }
 
 /// Answer one request: the file if the link's token matches, 404 otherwise.
@@ -70,12 +84,17 @@ fn serve(mut stream: TcpStream, path: &PathBuf, token: &str, name: &str) -> std:
     reader.read_line(&mut request_line)?;
     let target = request_line.split_whitespace().nth(1).unwrap_or("");
     if !target.starts_with(&format!("/{token}/")) {
-        stream.write_all(b"HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nConnection: close\r\n\r\n")?;
+        stream.write_all(
+            b"HTTP/1.1 404 Not Found\r\nContent-Length: 0\r\nConnection: close\r\n\r\n",
+        )?;
         return Ok(false);
     }
     let mut file = std::fs::File::open(path)?;
     let len = file.metadata()?.len();
-    let ascii_name: String = name.chars().map(|c| if c.is_ascii() && c != '"' { c } else { '_' }).collect();
+    let ascii_name: String = name
+        .chars()
+        .map(|c| if c.is_ascii() && c != '"' { c } else { '_' })
+        .collect();
     write!(
         stream,
         "HTTP/1.1 200 OK\r\nContent-Type: application/octet-stream\r\nContent-Length: {len}\r\n\
@@ -88,9 +107,11 @@ fn serve(mut stream: TcpStream, path: &PathBuf, token: &str, name: &str) -> std:
 
 /// This PC's address on the local network. Connecting a UDP socket sends nothing;
 /// it only asks Windows which interface would be used.
-fn lan_ip() -> Option<std::net::IpAddr> {
+pub(crate) fn lan_ip() -> Option<std::net::IpAddr> {
     let s = UdpSocket::bind("0.0.0.0:0").ok()?;
-    s.connect("192.168.0.1:80").or_else(|_| s.connect("8.8.8.8:80")).ok()?;
+    s.connect("192.168.0.1:80")
+        .or_else(|_| s.connect("8.8.8.8:80"))
+        .ok()?;
     let ip = s.local_addr().ok()?.ip();
     (!ip.is_unspecified() && !ip.is_loopback()).then_some(ip)
 }
@@ -106,13 +127,15 @@ fn random_token() -> String {
 fn encode(s: &str) -> String {
     s.bytes()
         .map(|b| match b {
-            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => (b as char).to_string(),
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => {
+                (b as char).to_string()
+            }
             _ => format!("%{b:02X}"),
         })
         .collect()
 }
 
-fn qr_image(text: &str) -> Result<ColorImage, String> {
+pub(crate) fn qr_image(text: &str) -> Result<ColorImage, String> {
     let code = qrcode::QrCode::new(text.as_bytes()).map_err(|e| e.to_string())?;
     let n = code.width();
     let colors = code.to_colors();

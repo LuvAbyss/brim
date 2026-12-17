@@ -1,0 +1,769 @@
+Music	Nhạc
+Web	Web
+Notifications	Thông báo
+Files	Tệp
+Clipboard	Bộ nhớ tạm
+Widgets	Tiện ích
+Controls	Điều khiển
+Launcher	Trình mở nhanh
+Phone	Điện thoại
+Call	Cuộc gọi
+A touchpad, media keys and a slide clicker.	Bàn di chuột, phím đa phương tiện và nút chuyển trang trình chiếu.
+Add a site	Thêm trang
+Add a site: any page, signed in, one click away.	Thêm trang: trang nào cũng được, đã đăng nhập, một cú nhấp là tới.
+Add files to the shelf	Thêm tệp vào kệ
+Add files	Thêm tệp
+Add	Thêm
+All	Tất cả
+Allow	Cho phép
+Both need the same Wi-Fi.	Cả hai cần cùng mạng Wi-Fi.
+Can't send right now	Chưa gửi được lúc này
+Check camera	Kiểm tra camera
+Check your mic and speaker before you join.	Kiểm tra micrô và loa trước khi vào cuộc gọi.
+Choose an app, file or folder	Chọn ứng dụng, tệp hoặc thư mục
+Choose in Windows sound settings	Chọn trong cài đặt âm thanh của Windows
+Clear all but pinned	Xoá hết trừ mục đã ghim
+Clear	Xoá
+Click to mute	Nhấp để tắt tiếng
+Click to open. Right-click to remove.	Nhấp để mở. Nhấp chuột phải để gỡ.
+Click to unmute	Nhấp để bật tiếng
+Copied	Đã sao chép
+Copy text, links, files or pictures and they line up here.	Sao chép chữ, liên kết, tệp hoặc ảnh, chúng sẽ xếp hàng ở đây.
+Copy the colour under the pointer	Sao chép màu dưới con trỏ
+Cycle the Windows power mode	Đổi chế độ nguồn của Windows
+Deny	Từ chối
+Done	Xong
+Drop files here	Thả tệp vào đây
+File	Tệp
+Focus	Tập trung
+Go live or end the stream in OBS	Bắt đầu hoặc kết thúc phát trực tiếp trong OBS
+Hide or show the island	Ẩn hoặc hiện đảo
+Hide the island	Ẩn đảo
+Image	Ảnh
+Images	Ảnh
+Link	Liên kết
+Links	Liên kết
+Looking for lyrics…	Đang tìm lời bài hát…
+Lyrics, fullscreen	Lời bài hát, toàn màn hình
+Mic muted	Đã tắt micrô
+Mic on	Micrô đang bật
+Mute or unmute the microphone	Tắt hoặc bật tiếng micrô
+Mute	Tắt tiếng
+Muted	Đã tắt tiếng
+New reminder	Lời nhắc mới
+New snippet	Đoạn văn mới
+Night light	Ánh sáng ban đêm
+No lyrics found for this song.	Không tìm thấy lời bài hát này.
+No microphone	Không có micrô
+No phones yet. Ones that open the page ask here.	Chưa có điện thoại nào. Máy nào mở trang sẽ xin vào ở đây.
+No speaker	Không có loa
+Not found	Không tìm thấy
+Nothing copied yet	Chưa sao chép gì
+Nothing of this kind	Không có mục loại này
+Nothing playing	Không có gì đang phát
+Nothing to install: your phone's browser opens it.	Không cần cài gì: trình duyệt của điện thoại sẽ mở nó.
+Nothing yet	Chưa có gì
+Notifications and things Brim saves show up here.	Thông báo và những thứ Brim lưu sẽ hiện ở đây.
+Now	Bây giờ
+Off until you turn it on. You allow each phone here.	Tắt cho tới khi bạn bật. Bạn cho phép từng điện thoại ở đây.
+Off	Tắt
+On battery	Đang dùng pin
+On	Bật
+Open Brim	Mở Brim
+Open or close the card	Mở hoặc đóng thẻ
+PHONE REMOTE	ĐIỀU KHIỂN BẰNG ĐIỆN THOẠI
+Parked here until you need them	Để tạm ở đây tới khi bạn cần
+Pick another filter to see the rest.	Chọn bộ lọc khác để xem phần còn lại.
+Pinned	Đã ghim
+Play or pause	Phát hoặc tạm dừng
+Play something in any app and it shows up here.	Phát gì đó trong bất kỳ ứng dụng nào, nó sẽ hiện ở đây.
+Plug one in to talk	Cắm một cái vào để nói chuyện
+Plugged in	Đang cắm sạc
+Point your phone's camera at the code to download it.	Hướng camera điện thoại vào mã để tải về.
+Power	Nguồn
+Put a file on the shelf first, then send it.	Hãy đặt một tệp lên kệ trước, rồi gửi.
+Quit Brim	Thoát Brim
+Ready for calls	Sẵn sàng cho cuộc gọi
+Recent	Gần đây
+Record	Ghi hình
+Remove	Gỡ
+SEND TO PHONE	GỬI SANG ĐIỆN THOẠI
+Scan with your phone's camera	Quét bằng camera điện thoại
+Screenshot of every screen, to Pictures and the shelf	Chụp mọi màn hình, lưu vào Ảnh và kệ
+Screenshot	Chụp màn hình
+Send to phone	Gửi sang điện thoại
+Settings…	Cài đặt…
+Shelf	Kệ
+Show as a list	Xem dạng danh sách
+Show as cards	Xem dạng thẻ
+Snip	Cắt màn hình
+Snippets	Đoạn văn
+Sound on	Đang có tiếng
+Start or stop recording in OBS	Bắt đầu hoặc dừng ghi trong OBS
+Start or stop recording the screen	Bắt đầu hoặc dừng quay màn hình
+Start, pause or resume the focus timer	Bắt đầu, tạm dừng hoặc tiếp tục hẹn giờ tập trung
+Starting the camera…	Đang mở camera…
+Stop sharing	Dừng chia sẻ
+Stop	Dừng
+Switch to the next sound output	Chuyển sang thiết bị phát âm thanh kế tiếp
+Test	Thử
+Text	Chữ
+Turn off	Tắt
+Turn on	Bật
+Type an address, like music.youtube.com	Nhập địa chỉ, ví dụ music.youtube.com
+Type the text to keep, then Enter	Nhập chữ cần giữ, rồi nhấn Enter
+Your phone, as a remote for this PC	Điện thoại của bạn, làm điều khiển cho máy tính này
+General	Chung
+Appearance	Giao diện
+Island	Đảo
+Panels	Bảng
+Keys	Phím
+About	Giới thiệu
+Search settings	Tìm trong cài đặt
+SETTINGS	CÀI ĐẶT
+Results	Kết quả
+Language	Ngôn ngữ
+Same as Windows	Giống Windows
+Startup	Khởi động
+Start with Windows	Chạy cùng Windows
+Opening	Khi mở
+Open on	Mở vào
+Last tab	Thẻ gần nhất
+Hover delay	Độ trễ khi rê chuột
+Slim strip under full windows	Dải mỏng dưới cửa sổ toàn màn hình
+Hidden until hover	Ẩn cho đến khi rê chuột
+Reverse scrolling	Đảo chiều cuộn
+Hide for full-screen apps	Ẩn khi ứng dụng toàn màn hình
+Draw with the processor	Vẽ bằng bộ xử lý
+Per-app rules	Quy tắc theo ứng dụng
+New rule	Quy tắc mới
+Show	Hiện
+Slim	Mỏng
+Hide	Ẩn
+Add rule	Thêm quy tắc
+Gamer overlay	Lớp phủ chơi game
+Over every full-screen app	Trên mọi ứng dụng toàn màn hình
+Show it everywhere	Luôn hiện ở mọi nơi
+FPS counter	Bộ đếm FPS
+Allow…	Cho phép…
+Download	Tải xuống
+Upload	Tải lên
+Clock	Đồng hồ
+Usage bars	Thanh mức dùng
+Strip background	Nền dải
+Black	Đen
+Glass	Kính
+None	Không
+When nothing's on	Khi không có gì
+Nothing	Không gì cả
+Cat	Mèo
+Dog	Chó
+Bunny	Thỏ
+Data	Dữ liệu
+Clipboard history	Lịch sử bộ nhớ tạm
+Data folder	Thư mục dữ liệu
+Open	Mở
+Surface	Bề mặt
+Glass blur	Độ mờ kính
+Accent	Màu nhấn
+Font	Phông chữ
+System	Hệ thống
+Music from	Nhạc từ
+Every app	Mọi ứng dụng
+Only these	Chỉ những ứng dụng này
+All but these	Trừ những ứng dụng này
+Apps	Ứng dụng
+Visualizer	Hiệu ứng nhạc
+Pixels	Điểm ảnh
+Bars	Cột
+Progress bar	Thanh tiến trình
+Music background	Nền nhạc
+Cover	Ảnh bìa
+Plain	Trơn
+Lyrics in the pill	Lời bài hát trên viên thuốc
+Song title in the pill	Tên bài hát trên viên thuốc
+Motion	Chuyển động
+Fluid	Mượt
+Balanced	Cân bằng
+Battery saver	Tiết kiệm pin
+Animation speed	Tốc độ hoạt ảnh
+Relaxed	Thong thả
+Normal	Bình thường
+Quick	Nhanh
+Corners	Góc bo
+Size	Kích thước
+Open size	Kích thước khi mở
+Accessibility	Trợ năng
+Reduce motion	Giảm chuyển động
+Higher contrast text	Chữ tương phản cao hơn
+Keep notices longer	Giữ thông báo lâu hơn
+Place	Vị trí đặt
+Position	Vị trí
+Top	Trên
+Left	Trái
+Right	Phải
+Along the top	Dọc cạnh trên
+Centre	Giữa
+Height on the side	Độ cao ở cạnh bên
+Notch	Tai thỏ
+Distance from the edge	Khoảng cách với mép
+Screen	Màn hình
+Main	Chính
+Pop-ups	Cửa sổ bật lên
+Notification pop-up	Thông báo bật lên
+Pop-up time	Thời gian bật lên
+Volume	Âm lượng
+Hide the Windows volume pop-up	Ẩn bảng âm lượng của Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock và Scroll Lock
+Brightness, battery and sound output	Độ sáng, pin và đầu ra âm thanh
+Bluetooth devices	Thiết bị Bluetooth
+Live activities	Hoạt động trực tiếp
+Calls	Cuộc gọi
+Downloads	Tải xuống
+Camera and microphone dots	Chấm camera và micrô
+Ignore these apps	Bỏ qua các ứng dụng này
+Tabs	Thẻ
+Web extensions	Tiện ích mở rộng web
+Add an extension	Thêm tiện ích mở rộng
+Load an unpacked folder	Nạp thư mục chưa đóng gói
+Choose folder…	Chọn thư mục…
+Choose an unpacked extension	Chọn tiện ích mở rộng chưa đóng gói
+Keep	Giữ
+Forget after	Quên sau
+Layout	Bố cục
+Cards	Thẻ lớn
+List	Danh sách
+Clock times	Giờ cụ thể
+Mirror Windows notifications	Sao chép thông báo Windows
+Notices from scripts	Thông báo từ script
+Port	Cổng
+AI agents	Tác tử AI
+Show AI agents	Hiện tác tử AI
+Tell me when one finishes	Báo khi một tác tử xong việc
+Disconnect	Ngắt kết nối
+Connect	Kết nối
+Looking for OBS…	Đang tìm OBS…
+Connect to OBS	Kết nối với OBS
+Use OBS's own settings	Dùng cài đặt của OBS
+Password	Mật khẩu
+Stream chat	Trò chuyện trên luồng
+Twitch channel	Kênh Twitch
+Show new messages on the island	Hiện tin nhắn mới trên đảo
+Recording and screenshots	Ghi hình và ảnh chụp màn hình
+Export folders	Thư mục xuất
+Night light warning	Cảnh báo ánh sáng ban đêm
+Media info on drop	Thông tin tệp khi thả vào
+Record the microphone	Ghi micrô
+Record PC sound	Ghi âm thanh máy tính
+Recordings	Bản ghi hình
+Screenshots	Ảnh chụp màn hình
+Day clock	Đồng hồ ngày
+Day clock on the desktop	Đồng hồ ngày trên màn hình nền
+Style	Kiểu
+Classic	Cổ điển
+Big date	Ngày lớn
+Stacked words	Chữ xếp chồng
+Outline	Viền chữ
+Mono time	Giờ đơn cách
+Colour	Màu
+Live wallpaper	Hình nền động
+Play a live wallpaper	Phát hình nền động
+No video chosen	Chưa chọn video
+Video	Video
+Choose a video…	Chọn video…
+Choose a video	Chọn video
+Hue	Sắc độ
+Saturation	Độ bão hòa
+Brightness	Độ sáng
+Contrast	Độ tương phản
+As made	Như bản gốc
+Reset	Đặt lại
+Widgets tab	Thẻ Tiện ích
+Four tiles	Bốn ô
+Remove one first: the tab holds four	Bỏ bớt một ô trước: thẻ chỉ chứa bốn
+On the Widgets tab	Trên thẻ Tiện ích
+Desk	Nền
+On the desktop	Trên màn hình nền
+Lock desktop widgets	Khóa tiện ích trên màn hình nền
+Take all widgets off the desktop	Gỡ mọi tiện ích khỏi màn hình nền
+Take all off	Gỡ tất cả
+Countdown	Đếm ngược
+Summer trip	Chuyến đi mùa hè
+Countdown date	Ngày đếm ngược
+Sites to watch	Trang web cần theo dõi
+Meeting clock	Đồng hồ cuộc họp
+Calendar address	Địa chỉ lịch
+Ping	Ping
+Prices	Giá
+Currencies	Tiền tệ
+Photos folder	Thư mục ảnh
+Pictures	Ảnh
+Time	Thời gian
+Time format	Định dạng giờ
+World clock	Đồng hồ thế giới
+Second city	Thành phố thứ hai
+Third city	Thành phố thứ ba
+CPU and GPU temperature	Nhiệt độ CPU và GPU
+Network speed	Tốc độ mạng
+Reminders	Lời nhắc
+Remind me	Nhắc tôi
+Reminder sound	Âm thanh lời nhắc
+Until answered	Đến khi trả lời
+Once	Một lần
+Weather	Thời tiết
+Weather look	Kiểu thời tiết
+Minimal	Tối giản
+Colourful	Nhiều màu
+No place yet	Chưa có địa điểm
+Use my location	Dùng vị trí của tôi
+Fahrenheit	Độ F
+Focus timer	Hẹn giờ tập trung
+Focus length	Thời lượng tập trung
+Break length	Thời lượng nghỉ
+Brim's Alt+Tab	Alt+Tab của Brim
+Ring	Vòng tròn
+Fan	Quạt
+Flip 3D	Lật 3D
+Shortcuts	Phím tắt
+Not set	Chưa đặt
+Reset shortcuts	Đặt lại phím tắt
+Quit	Thoát
+Search for a city	Tìm thành phố
+Searching…	Đang tìm…
+Wave	Sóng
+Comet	Sao chổi
+Song shape	Hình bài hát
+Simple	Đơn giản
+Hearts	Trái tim
+Pure black	Đen tuyền
+Pure white	Trắng tinh
+Rosé	Hồng rosé
+Lavender	Oải hương
+Peach	Đào
+Graphite	Than chì
+Acrylic	Acrylic
+Sakura	Anh đào
+Candy glass	Kính kẹo
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Đảo, các cửa sổ bật lên của nó và cửa sổ này. Đổi ngay lập tức. Một số chữ vẫn còn tiếng Anh trong khi bản dịch đang được bổ sung.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim khởi động khi bạn đăng nhập, nằm yên ở mép màn hình.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Thẻ gần nhất mở lại thẻ bạn đã rời đi. Nhạc luôn mở thẻ nhạc, hoặc tiện ích khi không có gì phát.
+How long the pointer rests on the island before it opens.	Thời gian con trỏ dừng trên đảo trước khi nó mở ra.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Khi một cửa sổ phóng to phủ màn hình, đảo thu lại thành một đường mảnh để không che thẻ hay thanh công cụ.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Không hiện gì cho đến khi con trỏ dừng ở chỗ của đảo; rồi thẻ mở như thường. Cửa sổ bật lên, cuộc gọi, ghi hình và tải xuống vẫn hiện.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Đảo chiều con lăn trên đảo: danh sách, thẻ và âm lượng (cuộn trên đảo khi đóng). Dành cho khi ứng dụng chuột của bạn đã đảo chiều sẵn.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Trò chơi, video và trình chiếu toàn màn hình được dùng cả màn hình; đảo quay lại khi chúng kết thúc.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Dành cho khung đen quanh đảo hoặc hiện tượng nhấp nháy, thường do trình điều khiển card đồ họa. Tốn thêm chút bộ xử lý. Áp dụng khi Brim khởi động lần sau: thoát từ khay hệ thống rồi mở lại.
+The program's name as Windows shows it in Task Manager, without .exe.	Tên chương trình như Windows hiển thị trong Trình quản lý tác vụ, không có .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Đảo làm gì khi một ứng dụng ở phía trước: hiện như thường, nằm thành đường mảnh, hoặc ẩn.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Trong trò chơi toàn màn hình, một dải mảnh hiện FPS, CPU, GPU, RAM, tải xuống và giờ thay vì ẩn đi. Đặt trò chơi ở chế độ không viền hoặc cửa sổ toàn màn hình: không gì vẽ đè được lên toàn màn hình độc quyền.
+Browsers and videos too, not only games.	Cả trình duyệt và video, không chỉ trò chơi.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Luôn giữ dải hiện, cả trên màn hình nền. Trỏ vào là thẻ mở như thường.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Đếm khung hình của trò chơi cần cấp quyền một lần: Cho phép sẽ thêm bạn vào nhóm Performance Log Users của Windows, sau khi Windows hỏi quản trị viên đồng ý.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Nếu bạn đã cho phép, hãy đăng xuất khỏi Windows rồi đăng nhập lại, sau đó thoát và mở lại Brim. Cho đến lúc đó FPS hiện dấu gạch.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Đang đếm. Trò chơi vẽ bằng Direct3D hiện số khung hình mỗi giây; các trò khác hiện dấu gạch.
+Frames per second of the game in front. Turn FPS on below.	Số khung hình mỗi giây của trò chơi phía trước. Bật FPS ở bên dưới.
+A thin bar under CPU, GPU and RAM.	Một thanh mảnh dưới CPU, GPU và RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Đen dễ đọc trên mọi trò chơi. Kính giữ bề mặt của đảo. Không chỉ để lại chữ.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Khi không có nhạc, hẹn giờ hay ghi hình, đảo có thể nằm thành đường mảnh hoặc có một thú cưng đi lại, ngồi, chớp mắt và ngủ trưa.
+Remove every clip that isn't pinned.	Xóa mọi mục chưa ghim.
+Settings, clipboard pictures and the island's log live here.	Cài đặt, ảnh trong bộ nhớ tạm và nhật ký của đảo nằm ở đây.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Màu của đảo và cửa sổ này. Kính, Acrylic và Kính kẹo làm mờ phía sau đảo; chúng giữ đảo ngoài ảnh chụp màn hình và bản ghi để nó không tự làm mờ chính mình.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Mức mềm khi các bề mặt trong suốt làm mờ phía sau đảo. Thấp hơn là rõ hơn.
+The dot under the open tab, the visualizer, progress and highlights.	Chấm dưới thẻ đang mở, hiệu ứng nhạc, tiến trình và các điểm nhấn.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Thẻ nhạc theo những trình phát nào, để video trong trình duyệt hay trò chơi không chiếm mất.
+Names separated by commas, as Windows reports them.	Các tên cách nhau bằng dấu phẩy, như Windows báo.
+What moves on the resting pill while music plays.	Thứ chuyển động trên viên thuốc khi nhạc phát.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Cách thẻ nhạc hiện tiến trình bài hát. Sóng gợn khi phát và phẳng khi tạm dừng; Điểm ảnh lấp lánh tới một đầu sáng; Sao chổi kéo đuôi mờ dần với đầu nhịp đập; Hình bài hát vẽ bài thành hàng cột; Đơn giản là một đường trơn; Trái tim lần lượt tô đầy.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Những vệt mềm theo màu ảnh bìa sau thẻ nhạc, hoặc bề mặt trơn.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Khi bài hát phát, câu đang hát hiện trong viên thuốc. Lời lấy từ LRCLIB; chỉ tên bài và nghệ sĩ rời khỏi máy này.
+Show the song's name between the cover and the visualizer.	Hiện tên bài hát giữa ảnh bìa và hiệu ứng nhạc.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Mượt bung ra với chút nảy ở tốc độ khung hình tối đa của màn hình. Cân bằng nảy ít hơn và vẽ 60 khung hình mỗi giây. Tiết kiệm pin không nảy, vẽ 30 và làm chậm các hiệu ứng nền.
+How quickly the island grows open and shrinks back.	Đảo mở rộng và thu lại nhanh đến mức nào.
+From square to fully round. The pill and the open card both follow it.	Từ vuông đến tròn hẳn. Viên thuốc và thẻ khi mở đều theo.
+The pill, the card, this window and all their text scale together.	Viên thuốc, thẻ, cửa sổ này và mọi chữ của chúng cùng co giãn.
+How big the card is when the island opens. The resting pill keeps its size.	Thẻ lớn cỡ nào khi đảo mở. Viên thuốc lúc nghỉ giữ nguyên kích thước.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Không nảy khi đảo mở hay đóng, không gì nhấp nháy, trôi hay lấp lánh. Cũng bật khi Hiệu ứng hoạt ảnh của Windows tắt.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Chữ phụ được vẽ sáng hơn trên đảo và ở đây. Cũng bật khi Windows dùng chủ đề tương phản.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Cửa sổ bật lên, thông báo và các tin khác ở trên đảo lâu gấp đôi, để có thời gian đọc.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Giữa cạnh trên, hoặc dựng đứng sát cạnh trái hay phải màn hình, nơi nó mở ngang thành cùng một thẻ.
+Where on the top edge the island sits.	Đảo nằm ở đâu trên cạnh trên.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Từ đỉnh đến đáy màn hình. Phần giữa tránh xa nút Start, nút đóng và chỗ ghim cửa sổ ở các góc.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Ở cạnh trên, áp sát mép màn hình như tai thỏ, vuông phía trên với vai cong, thay vì viên thuốc lơ lửng.
+Space between the screen's edge and the island.	Khoảng cách giữa mép màn hình và đảo.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Màn hình nơi đảo nằm. Mọi màn hình đặt một đảo trên từng màn hình; ứng dụng toàn màn hình chỉ cất đảo trên màn hình của nó. Màn hình bị rút ra sẽ chuyển đảo về màn hình chính.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Thông báo mới và những gì Brim lưu hiện trên đảo đóng trong chốc lát. Dừng chuột trên đó để mở.
+How long a pop-up stays.	Một cửa sổ bật lên ở lại bao lâu.
+Show the volume on the island when it changes.	Hiện âm lượng trên đảo khi nó thay đổi.
+Brim takes the volume keys itself, so only the island shows the change.	Brim tự nhận phím âm lượng, nên chỉ đảo hiện thay đổi.
+Show when they turn on or off.	Hiện khi chúng bật hoặc tắt.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Hiện độ sáng khi đổi, khi máy cắm hoặc rút sạc hay pin yếu, và loa hay tai nghe nào đang phát âm thanh.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Kết nối và ngắt kết nối, kèm mức pin, với thiết bị báo pin cho Windows.
+While another app uses the microphone, the island shows it with a call timer.	Khi ứng dụng khác dùng micrô, đảo hiện điều đó kèm đồng hồ cuộc gọi.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Khi trình duyệt tải vào thư mục Tải xuống, đảo hiện tệp và dung lượng đã tải, rồi báo khi xong.
+A green dot while another app uses the camera, an orange one for the microphone.	Chấm xanh khi ứng dụng khác dùng camera, chấm cam khi dùng micrô.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Những ứng dụng giữ micrô hay camera mở ở nền, theo tên và cách nhau bằng dấu phẩy, để chỉ việc dùng thật mới làm sáng chấm.
+What's playing in any app, with controls.	Thứ đang phát ở bất kỳ ứng dụng nào, kèm nút điều khiển.
+Your sites in a small browser under the island, signed in.	Các trang của bạn trong một trình duyệt nhỏ dưới đảo, đã đăng nhập.
+What the island has announced, newest first.	Những gì đảo đã báo, mới nhất trước.
+A shelf for files, and Send to phone.	Một chiếc kệ cho tệp, và Gửi sang điện thoại.
+What you copied, ready to copy again.	Những gì bạn đã sao chép, sẵn để sao chép lại.
+Today, a focus timer, weather and system stats.	Hôm nay, hẹn giờ tập trung, thời tiết và thông số hệ thống.
+Brightness, volume, radios and power mode.	Độ sáng, âm lượng, sóng vô tuyến và chế độ nguồn.
+Screenshot, snip, record, and six favourites.	Chụp màn hình, cắt, ghi hình và sáu mục yêu thích.
+Your phone as a touchpad and remote.	Điện thoại của bạn làm bàn di chuột và điều khiển.
+Mic mute, devices and a camera mirror.	Tắt tiếng micrô, thiết bị và gương camera.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Dán liên kết Chrome Web Store hoặc Edge Add-ons của nó, rồi bấm Thêm trên trang vừa mở. Trình chặn quảng cáo và Dark Reader hợp nhất: cửa sổ trang không có thanh công cụ.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Đó không phải liên kết Chrome Web Store hay Edge Add-ons tới trang của một tiện ích.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Một thư mục có manifest.json, cho tiện ích không có trên cửa hàng hoặc do bạn đang làm. Được nạp lần tới khi cửa sổ trang mở.
+How many clips to keep. Pinned clips don't count and never expire.	Giữ bao nhiêu mục. Mục đã ghim không tính và không bao giờ hết hạn.
+Clips older than this are dropped.	Mục cũ hơn mức này sẽ bị bỏ.
+Cards in a row, or a compact list.	Thẻ xếp thành hàng, hoặc danh sách gọn.
+Copy Windows notifications into the island and its Notifications tab.	Sao chép thông báo Windows vào đảo và thẻ Thông báo.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Thông báo hiện giờ đến, như 14:05, thay vì đã bao lâu.
+Takes effect when Brim next starts.	Có hiệu lực khi Brim khởi động lần sau.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Tác tử lập trình trên đảo: viên thuốc hiện tác tử đang làm việc, và một thông báo nói khi tác tử cần bạn. Claude Code kết nối bên dưới; công cụ của riêng bạn có thể gửi đầu vào hook tới /agent trên cổng thông báo, tự xưng tên trong tiêu đề X-Agent.
+A notice when an agent ends its turn, not only when it needs you.	Một thông báo khi tác tử kết thúc lượt, không chỉ khi nó cần bạn.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Đã kết nối: hook của Brim nằm trong cài đặt của Claude Code. Ngắt kết nối chỉ gỡ những hook đó.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Thêm hook vào cài đặt của Claude Code để báo Brim nó đang làm gì. Một bản sao của tệp được giữ trước.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC hoặc LIVE kèm thời gian và cảnh trong viên thuốc, và phím tắt (trong Phím) để bắt đầu và dừng. Trong OBS, đánh dấu Tools → WebSocket Server Settings → Enable WebSocket server.
+On: the port and password are read from OBS on this PC. Off: type them below.	Bật: cổng và mật khẩu được đọc từ OBS trên máy này. Tắt: nhập bên dưới.
+OBS's WebSocket port, 4455 unless changed.	Cổng WebSocket của OBS, 4455 nếu chưa đổi.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Để trống nếu OBS tắt xác thực. Được giữ trên máy này trong cài đặt của Brim.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Tên kênh hoặc liên kết twitch.tv của nó. Chỉ đọc, không đăng nhập: không thể đăng gì.
+Each new message shows for a few seconds while the island is closed.	Mỗi tin nhắn mới hiện vài giây khi đảo đóng.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Nơi trình chỉnh sửa ghi bản xuất, cách nhau bằng dấu chấm phẩy. Tệp đang lớn dần ở đó hiện trên đảo như một lượt tải, và cửa sổ bật lên báo khi xong.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Khi Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita hoặc Blender ở phía trước mà Ánh sáng ban đêm đang bật, đảo sẽ nhắc, kèm nút để tắt nó.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Thả một ảnh hoặc video lên kệ và đảo cho biết kích thước, độ dài và dung lượng.
+Your voice goes into screen recordings.	Giọng bạn được đưa vào bản ghi màn hình.
+What the PC plays goes into screen recordings too.	Âm thanh máy tính phát cũng được đưa vào bản ghi màn hình.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	Thứ, ngày và giờ bằng chữ lớn trên hình nền, dưới mọi cửa sổ. Kéo để di chuyển; cuộn trên nó để đổi cỡ.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Cổ điển giãn tên thứ thành chữ hoa lớn. Ngày lớn đặt số ngày to với phần còn lại bên cạnh. Chữ xếp chồng cho thứ, ngày và giờ mỗi thứ một dòng. Viền chữ vẽ tên thứ bằng chữ rỗng. Giờ đơn cách hiện giờ bằng chữ số lớn đều nhau. Nhấp chuột phải vào đồng hồ trên màn hình nền để quay lại đây.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Chọn bất kỳ đâu trên vòng màu: chính giữa là trắng. Thanh bên dưới đi từ đen đến sáng nhất.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Một video của riêng bạn phát sau các biểu tượng màn hình nền, trên màn hình chính. Nó tạm dừng khi cửa sổ che màn hình nền hoặc trò chơi ở phía trước, và trả lại bộ nhớ sau một phút không ai nhìn thấy.
+Off.	Tắt.
+Choose a video to start.	Chọn một video để bắt đầu.
+Turns every colour around the colour wheel: 180 makes blue orange.	Xoay mọi màu quanh vòng màu: 180 biến xanh dương thành cam.
+Less colour to the left, more to the right. 100 is the video as made.	Ít màu hơn bên trái, nhiều hơn bên phải. 100 là video như gốc.
+Darker below 0, lighter above it.	Tối hơn dưới 0, sáng hơn trên 0.
+100 is the video as made.	100 là video như gốc.
+All four back to the video's own colours.	Đưa cả bốn về màu gốc của video.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Ô đã ghim và đồng hồ ngày đứng yên; kéo chúng không có tác dụng. Nhấp chuột phải vào một ô đã ghim để gỡ khỏi màn hình nền.
+The tiles leave the desktop; they stay on the Widgets tab.	Các ô rời màn hình nền; chúng vẫn ở trên thẻ Tiện ích.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Tiện ích Đếm ngược đếm tới điều gì: một chuyến đi, kỳ thi, buổi ra mắt.
+The day it counts to, written year-month-day, like 2026-12-25.	Ngày nó đếm tới, viết năm-tháng-ngày, như 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Tối đa ba, cách nhau bằng dấu phẩy. Tiện ích Kiểm tra trang web hỏi từng trang mỗi phút xem còn chạy không; chỉ địa chỉ được gửi, như mọi lượt truy cập.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	Trong cuộc gọi trùng với một sự kiện trên lịch đó, viên thuốc hiện cuộc họp còn bao lâu.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Cho tiện ích Sắp tới: địa chỉ .ics riêng tư mà lịch của bạn cung cấp (Google: Cài đặt → lịch của bạn → Địa chỉ bí mật ở định dạng iCal). Nó ở lại trên máy này và được đọc mỗi 15 phút.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Tiện ích Ping đo gì: một tên hoặc địa chỉ, kèm :cổng cho máy chủ game. Để trống thì dùng Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Tối đa ba mã cho tiện ích Giá: cổ phiếu (AAPL), tiền mã hóa (BTC), cặp tiền (EURUSD) hoặc chỉ số (^GSPC). Thêm một mức giá để được báo khi vượt qua: BTC>70000 hoặc AAPL<180. Đọc từ Yahoo Finance mỗi hai phút khi tiện ích hiện, hoặc luôn luôn khi có cảnh báo.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Nơi tiện ích Ảnh tìm hình, gồm cả thư mục con. Để trống thì dùng thư mục Ảnh của bạn; không gì rời khỏi máy này.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Hệ thống theo cài đặt vùng của Windows. Mọi đồng hồ Brim hiện đều theo: đảo, tiện ích, đồng hồ ngày và lời nhắc.
+A city the Clock widget shows under your own time.	Một thành phố mà tiện ích Đồng hồ hiện dưới giờ của bạn.
+With two or three cities the Clock widget lists them beside your time.	Với hai hoặc ba thành phố, tiện ích Đồng hồ liệt kê chúng bên cạnh giờ của bạn.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Hiện trên Thông số hệ thống khi máy báo: CPU từ vùng nhiệt của Windows, GPU từ trình điều khiển NVIDIA.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabyte mỗi giây, như khi tải xuống, hoặc megabit, như các bài đo tốc độ và gói internet.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Khi đến giờ, đảo hiện lời nhắc với Báo lại và Xong. Cho đến khi trả lời, nó kêu mỗi 15 giây trong tối đa một phút.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Tối giản nằm trên ô như các ô khác; Nhiều màu tô ô theo màu bầu trời.
+Show temperatures in °F instead of °C.	Hiện nhiệt độ bằng °F thay vì °C.
+Minutes of work per round.	Số phút làm việc mỗi lượt.
+Minutes of rest after each round.	Số phút nghỉ sau mỗi lượt.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab hiện các cửa sổ theo kiểu bên dưới, cửa sổ được chọn ở phía trước. Tab hoặc phím mũi tên để chuyển tiếp, buông Alt để đổi, Esc để ở nguyên, hoặc nhấp một cửa sổ. Khi tắt, dùng bộ chuyển của Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Vòng tròn xoay cửa sổ quanh một vòng. Quạt xòe chúng như cầm bài. Lật 3D xếp chồng nghiêng và lật qua từng cái.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Nhấn tổ hợp phím mới, có Ctrl hoặc Alt. Esc để hủy, Backspace để xóa.
+Not set. Click to give it a shortcut.	Chưa đặt. Nhấp để gán phím tắt.
+Another app already uses this shortcut. Click it to pick another.	Ứng dụng khác đã dùng phím tắt này. Nhấp để chọn phím khác.
+Click the keys to change them.	Nhấp vào phím để đổi.
+Put every shortcut back to how Brim came.	Đưa mọi phím tắt về như lúc Brim mới cài.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Một hòn đảo hiện khi rê chuột ở mép màn hình Windows: nhạc, web, thông báo, tệp, bộ nhớ tạm, tiện ích, điều khiển nhanh, trình khởi chạy và kiểm tra cuộc gọi. Viết bằng Rust.
+Close the island until you start Brim again.	Đóng đảo cho đến khi bạn mở lại Brim.
+Preview. Changes apply to the island right away.	Xem trước. Thay đổi áp dụng lên đảo ngay.
+Today	Hôm nay
+The date, the week number and this week.	Ngày, số tuần và tuần này.
+A Pomodoro timer you start on the island.	Hẹn giờ Pomodoro bạn bắt đầu trên đảo.
+Now, and today's high and low.	Bây giờ, và nhiệt độ cao, thấp hôm nay.
+System stats	Thông số hệ thống
+CPU, GPU and memory as they move.	CPU, GPU và bộ nhớ khi chúng thay đổi.
+The time in big digits, with the day.	Giờ bằng chữ số lớn, kèm thứ.
+Analog clock	Đồng hồ kim
+A plain clock face with two hands.	Mặt đồng hồ đơn giản với hai kim.
+To do	Việc cần làm
+A short list you tick off.	Một danh sách ngắn để đánh dấu.
+Note	Ghi chú
+A sticky note. Click it to write.	Một mẩu giấy ghi chú. Nhấp để viết.
+Days left until a date you set.	Số ngày còn lại tới ngày bạn đặt.
+Progress	Tiến độ
+How much of today, the week, the month and the year has gone.	Hôm nay, tuần, tháng và năm đã trôi qua bao nhiêu.
+Battery	Pin
+This PC's charge and whether it's plugged in.	Mức pin của máy này và có đang cắm sạc không.
+Sun and moon	Mặt trời và mặt trăng
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Bình minh, hoàng hôn, thời gian có nắng và trăng đêm nay, theo nơi xem thời tiết.
+Music cover	Ảnh bìa nhạc
+The song playing as its cover, with play and skip.	Bài đang phát dưới dạng ảnh bìa, có nút phát và chuyển bài.
+Photos	Ảnh
+Your pictures, a new one every half minute.	Ảnh của bạn, nửa phút lại đổi một tấm.
+Plain weather	Thời tiết bằng chữ
+The temperature, the sky and today's high and low, in words.	Nhiệt độ, bầu trời và mức cao, thấp hôm nay, viết thành lời.
+The weekday in spaced capitals, with the date and time.	Thứ trong tuần bằng chữ hoa giãn cách, kèm ngày và giờ.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Tối đa ba cổ phiếu, tiền mã hóa hoặc cặp tiền, và mức biến động hôm nay.
+Batteries	Các loại pin
+This PC, headphones, mouse and more: whatever reports its charge.	Máy này, tai nghe, chuột và hơn nữa: thứ gì báo mức pin.
+Play time	Thời gian chơi
+How long you've played full-screen games today, counted on your PC only.	Bạn đã chơi game toàn màn hình bao lâu hôm nay, chỉ đếm trên máy bạn.
+Up next	Sắp tới
+What's left on today's calendar, from a calendar address you add.	Những gì còn lại trên lịch hôm nay, từ địa chỉ lịch bạn thêm.
+Screen time	Thời gian dùng máy
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Bạn đã dùng máy này bao lâu hôm nay, và các ứng dụng dùng nhiều nhất. Đếm ở đây, lưu ở đây.
+Currency rates	Tỷ giá
+Up to three exchange rates you pick, updated daily.	Tối đa ba tỷ giá bạn chọn, cập nhật mỗi ngày.
+Spinning record	Đĩa than quay
+The song playing as a record that turns while it plays.	Bài đang phát dưới dạng đĩa than quay khi phát.
+Calculator	Máy tính
+Type a sum; Enter keeps the answer to go on from.	Gõ một phép tính; Enter giữ kết quả để tính tiếp.
+How quickly the internet answers, and the last two minutes.	Internet trả lời nhanh đến đâu, và hai phút gần nhất.
+Website check	Kiểm tra trang web
+Whether a site you set is up, and how fast it answers.	Trang bạn đặt có hoạt động không, và trả lời nhanh đến đâu.
+Air quality	Chất lượng không khí
+The European air quality index and fine dust, for your weather place.	Chỉ số chất lượng không khí châu Âu và bụi mịn, theo nơi xem thời tiết.
+Offline	Ngoại tuyến
+Nothing here reports a charge	Không có gì ở đây báo mức pin
+No games yet	Chưa có game nào
+Counting from now	Đếm từ bây giờ
+All day	Cả ngày
+same time	cùng giờ
+New moon	Trăng non
+Waxing crescent	Trăng lưỡi liềm đầu tháng
+First quarter	Bán nguyệt đầu tháng
+Waxing gibbous	Trăng khuyết đầu tháng
+Full moon	Trăng tròn
+Waning gibbous	Trăng khuyết cuối tháng
+Last quarter	Bán nguyệt cuối tháng
+Waning crescent	Trăng lưỡi liềm cuối tháng
+Set sites in Settings → Widgets	Đặt trang trong Cài đặt → Tiện ích
+Checking…	Đang kiểm tra…
+Down	Ngừng
+Pick a weather place first	Hãy chọn nơi xem thời tiết trước
+Reading…	Đang đọc…
+Something to do, then Enter	Việc cần làm, rồi Enter
+Nothing yet. Press + to add.	Chưa có gì. Bấm + để thêm.
+A note. Click to write.	Ghi chú. Nhấp để viết.
+Set what and when in Settings → Widgets.	Đặt điều gì và khi nào trong Cài đặt → Tiện ích.
+day to go	ngày nữa
+days to go	ngày nữa
+days since	ngày đã qua
+Set a weather place for sunrise and sunset.	Đặt nơi xem thời tiết để biết giờ mặt trời mọc, lặn.
+The sun doesn't set or rise today	Hôm nay mặt trời không mọc hoặc không lặn
+Pick a weather place in Settings → Widgets	Chọn nơi xem thời tiết trong Cài đặt → Tiện ích
+Getting the weather…	Đang lấy thời tiết…
+Add a calendar address in Settings → Widgets	Thêm địa chỉ lịch trong Cài đặt → Tiện ích
+Reading your calendar…	Đang đọc lịch của bạn…
+Nothing else today	Hôm nay không còn gì
+Add symbols in Settings → Widgets	Thêm mã trong Cài đặt → Tiện ích
+Fetching…	Đang tải…
+Rates	Tỷ giá
+Pick currencies in Settings → Widgets	Chọn tiền tệ trong Cài đặt → Tiện ích
+No pictures found yet	Chưa tìm thấy ảnh nào
+Day	Ngày
+Week	Tuần
+Month	Tháng
+Year	Năm
+This PC	Máy này
+No battery: this PC runs on mains power.	Không có pin: máy này chạy bằng điện lưới.
+Charging	Đang sạc
+MONDAY	THỨ HAI
+TUESDAY	THỨ BA
+WEDNESDAY	THỨ TƯ
+THURSDAY	THỨ NĂM
+FRIDAY	THỨ SÁU
+SATURDAY	THỨ BẢY
+SUNDAY	CHỦ NHẬT
+Monday	Thứ Hai
+Tuesday	Thứ Ba
+Wednesday	Thứ Tư
+Thursday	Thứ Năm
+Friday	Thứ Sáu
+Saturday	Thứ Bảy
+Sunday	Chủ Nhật
+January	Tháng 1
+February	Tháng 2
+March	Tháng 3
+April	Tháng 4
+May	Tháng 5
+June	Tháng 6
+July	Tháng 7
+August	Tháng 8
+September	Tháng 9
+October	Tháng 10
+November	Tháng 11
+December	Tháng 12
+MON	T2
+TUE	T3
+WED	T4
+THU	T5
+FRI	T6
+SAT	T7
+SUN	CN
+JANUARY	THÁNG 1
+FEBRUARY	THÁNG 2
+MARCH	THÁNG 3
+APRIL	THÁNG 4
+MAY	THÁNG 5
+JUNE	THÁNG 6
+JULY	THÁNG 7
+AUGUST	THÁNG 8
+SEPTEMBER	THÁNG 9
+OCTOBER	THÁNG 10
+NOVEMBER	THÁNG 11
+DECEMBER	THÁNG 12
+JAN	TH1
+FEB	TH2
+MAR	TH3
+APR	TH4
+JUN	TH6
+JUL	TH7
+AUG	TH8
+SEP	TH9
+OCT	TH10
+NOV	TH11
+DEC	TH12
+Clear sky	Trời quang
+Partly cloudy	Có mây rải rác
+Cloudy	Nhiều mây
+Fog	Sương mù
+Drizzle	Mưa phùn
+Rain	Mưa
+Snow	Tuyết
+Showers	Mưa rào
+Thunderstorm	Dông
+Nothing set. Type what and when, then Enter.	Chưa đặt gì. Gõ việc gì và khi nào, rồi Enter.
+In 10 min	Sau 10 phút
+In an hour	Sau một giờ
+Tomorrow 9:00	Mai 9:00
+Double-click to reset	Nhấp đúp để đặt lại
+Break	Nghỉ
+Pick a place	Chọn địa điểm
+Needs you	Cần bạn
+On a call	Đang gọi
+Snooze	Báo lại
+Remind me again in 10 minutes	Nhắc lại sau 10 phút
+Battery low	Pin yếu
+Couldn't read the screen	Không đọc được màn hình
+Screenshot saved	Đã lưu ảnh chụp màn hình
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	BẬT
+OFF	TẮT
+Focus session done	Xong phiên tập trung
+Break's over	Hết giờ nghỉ
+Ready for another round	Sẵn sàng cho vòng mới
+Reminder	Lời nhắc
+Recording saved	Đã lưu bản ghi
+Sent to your phone	Đã gửi tới điện thoại
+{} chars	{} ký tự
+{} and {} more	{} và {} mục khác
+Picture {}×{}	Ảnh {}×{}
+{} asks to join	{} xin tham gia
+and {} more	và {} mục khác
+Downloaded {}×	Đã tải {}×
+Stop  {}	Dừng  {}
+peak {} ms	đỉnh {} ms
+Down · {}	Lỗi · {}
+Answers {}	Phản hồi {}
+{}h {}m of daylight	{} giờ {} phút ban ngày
+Today {}° to {}°	Hôm nay {}° đến {}°
+{}h {}m left	Còn {} giờ {} phút
+{} min left	Còn {} phút
+{}: drop outside to pin	{}: thả ra ngoài để ghim
+{} h {} min	{} giờ {} phút
+{} min	{} phút
+Next: {}, in {}	Tiếp theo: {}, sau {}
+in {} h {} min	sau {} giờ {} phút
+in {} min	sau {} phút
+{} min, then back to it	{} phút, rồi quay lại
+{} + {} min	{} + {} phút
+Week {}	Tuần {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Không dùng được camera: {}. Hãy xem Cài đặt Windows > Quyền riêng tư & bảo mật > Camera.
+Can't reach Twitch: {}	Không kết nối được Twitch: {}
+Port {} is busy: {}	Cổng {} đang bận: {}
+Windows wouldn't start counting (error {}).	Windows không bắt đầu đếm (lỗi {}).
+{} copied	Đã sao chép {}
+Power mode: {}	Chế độ nguồn: {}
+{} needs you	{} cần bạn
+{} is done	{} đã xong
+Night light is on: colours in {} look warmer than they are	Đèn ngủ đang bật: màu trong {} trông ấm hơn thực tế
+{} connected · {}%	{} đã kết nối · {}%
+{} disconnected	{} đã ngắt kết nối
+Downloaded {}	Đã tải {}
+Finished {}	Đã xong {}
+{} minute break	Nghỉ {} phút
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows từ chối quyền đọc thông báo cho ứng dụng này ({}). Windows chỉ chia sẻ thông báo với ứng dụng đóng gói (MSIX).
+OBS didn't answer: {}	OBS không trả lời: {}
+OBS closed the connection: {}	OBS đã đóng kết nối: {}
+No rate for {}	Không có tỷ giá cho {}
+The feed answered {}	Nguồn dữ liệu trả về {}
+No price for {}	Không có giá cho {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Các tên cách nhau bằng dấu phẩy. Đang phát: {}.
+{}. Restart Brim once it's free.	{}. Khởi động lại Brim khi cổng trống.
+Connected{}.	Đã kết nối{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	Đã chọn {} trên 4. Bấm một số để bỏ, + để thêm; ô hiện theo thứ tự bạn thêm. Màn hình ghim ô lên màn hình nền, dưới các cửa sổ; kéo ra đó để di chuyển.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Dự báo lấy từ Open-Meteo; chỉ địa điểm rời khỏi máy này.
+Version {}	Phiên bản {}
+Can't play this video: {}	Không phát được video này: {}
+Location unavailable: {}	Không có vị trí: {}
+Performance	Hiệu năng
+Every screen	Mọi màn hình
+Screen {} · {} × {}	Màn hình {} · {} × {}
+Taskbar	Thanh tác vụ
+System tray	Khay hệ thống
+Choose which icons show	Chọn biểu tượng hiển thị
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Windows chọn các biểu tượng cạnh đồng hồ: bật hoặc tắt chúng ở Biểu tượng khay hệ thống khác trong cài đặt thanh tác vụ.
+Open Windows settings	Mở cài đặt Windows
+Windows' taskbar	Thanh tác vụ của Windows
+Hide the taskbar	Ẩn thanh tác vụ
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Gỡ thanh tác vụ của Windows khỏi mọi màn hình để cửa sổ có trọn chiều cao. Phím Windows vẫn mở Start, và bánh răng trên thanh đảo đang mở sẽ mở phần cài đặt này. Thanh tác vụ trở lại như cũ khi bạn tắt mục này hoặc thoát Brim.
+Auto-hide it while the island is on a side	Tự ẩn khi thanh đảo ở một bên
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Khi thanh đảo ở bên trái hoặc phải, thanh tác vụ thu lại cho tới khi bạn đẩy con trỏ xuống mép dưới.
+Brim's taskbar	Thanh tác vụ của Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Một khe dọc mép dưới màn hình chính thay cho thanh tác vụ của Windows, cùng kiểu với thanh đảo: Start, ứng dụng đã ghim và đang mở, và đồng hồ. Bấm chuột phải vào ứng dụng để ghim. Thanh tác vụ của Windows trở lại như cũ khi bạn tắt mục này hoặc thoát Brim.
+Bar style	Kiểu thanh
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Khe treo từ mép dưới, như thanh đảo treo từ mép trên. Viên thuốc nổi ngay trên mép, bo tròn như thanh đảo khi nghỉ.
+Pill	Viên thuốc
+Start	Start
+Play	Phát
+Pause	Tạm dừng
+Quick settings	Cài đặt nhanh
+Brim's Start	Start của Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Nút Start và phím Windows mở Start riêng của Brim, cùng kiểu với thanh đảo: ứng dụng đã ghim, mọi ứng dụng, tìm kiếm và nguồn. Bấm chuột phải vào ứng dụng để ghim. Khi tắt, Start của Windows mở như thường.
+Search apps	Tìm ứng dụng
+All apps	Mọi ứng dụng
+Right-click an app to pin it.	Bấm chuột phải vào ứng dụng để ghim.
+No apps found	Không tìm thấy ứng dụng
+Loading…	Đang tải…
+Lock	Khóa
+Sleep	Ngủ
+Restart	Khởi động lại
+Shut down	Tắt máy
+Dock effect	Hiệu ứng dock
+Icons grow as the pointer passes over them and push their neighbours aside.	Biểu tượng phóng to khi con trỏ lướt qua và đẩy các biểu tượng bên cạnh sang hai bên.
+Dock size	Cỡ dock
+How big the icon right under the pointer gets.	Biểu tượng ngay dưới con trỏ lớn đến mức nào.
+Windows key + number	Phím Windows + số
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 đến Win+9, và Win+0, đưa ứng dụng ở vị trí đó trên thanh tác vụ của Brim lên trước, như trên thanh của Windows. Tắt mục này nếu chương trình khác dùng các phím đó; khi ấy phím sẽ đến Windows hoặc chương trình đó.
+Hide over maximized windows	Ẩn khi có cửa sổ phóng to
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Cửa sổ phóng to và toàn màn hình được dùng cả màn hình, thanh tác vụ của Brim tránh sang một bên khi cửa sổ đó ở phía trước. Đẩy con trỏ xuống mép dưới để gọi lại. Khi tắt, cửa sổ dừng phía trên thanh tác vụ.
+Pin to taskbar	Ghim vào thanh tác vụ
+Unpin from taskbar	Bỏ ghim khỏi thanh tác vụ
+Close window	Đóng cửa sổ
+Close all windows	Đóng mọi cửa sổ
+Window previews	Xem trước cửa sổ
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Đặt con trỏ lên ứng dụng để xem trực tiếp từng cửa sổ của nó, kèm tiêu đề. Bấm vào một cửa sổ để đưa lên trước, hoặc bấm X để đóng. Bấm vào ứng dụng có nhiều cửa sổ sẽ hiện chúng để bạn chọn. Khi tắt, một nhãn ghi tên ứng dụng và cú bấm chuyển sang cửa sổ kế tiếp.
+On every screen	Trên mọi màn hình
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Một thanh tác vụ dọc mép dưới mỗi màn hình, có Start, ứng dụng, bài hát, bộ hẹn giờ, cài đặt nhanh và đồng hồ.
+Each screen's own apps	Ứng dụng riêng của từng màn hình
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Mỗi thanh tác vụ chỉ hiện ứng dụng đang mở trên màn hình của nó, ứng dụng đã ghim có trên tất cả, và ứng dụng mở từ một thanh sẽ hiện trên màn hình đó. Khi tắt, mọi thanh đều hiện mọi ứng dụng.
+Bottom	Dưới
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Dọc mép dưới màn hình, hoặc dọc cạnh trái hay phải. Nếu cùng phía với đảo, đảo sẽ chuyển lên trên để hai thứ không chạm nhau.
+Show every tray icon	Hiện mọi biểu tượng khay
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Mọi biểu tượng khay đều nằm trên thanh tác vụ của Brim, không cái nào bị giấu sau mũi tên.
+Show hidden icons	Hiện biểu tượng ẩn

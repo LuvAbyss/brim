@@ -1,0 +1,769 @@
+Music	Muziek
+Web	Web
+Notifications	Meldingen
+Files	Bestanden
+Clipboard	Klembord
+Widgets	Widgets
+Controls	Bediening
+Launcher	Starter
+Phone	Telefoon
+Call	Gesprek
+A touchpad, media keys and a slide clicker.	Touchpad, mediatoetsen en een dia-klikker.
+Add a site	Site toevoegen
+Add a site: any page, signed in, one click away.	Site toevoegen: elke pagina, ingelogd, één klik verderop.
+Add files to the shelf	Bestanden op de plank zetten
+Add files	Bestanden toevoegen
+Add	Toevoegen
+All	Alles
+Allow	Toestaan
+Both need the same Wi-Fi.	Beide moeten op hetzelfde wifi zitten.
+Can't send right now	Versturen lukt nu niet
+Check camera	Camera controleren
+Check your mic and speaker before you join.	Controleer je microfoon en speaker voordat je deelneemt.
+Choose an app, file or folder	Kies een app, bestand of map
+Choose in Windows sound settings	Kiezen in de geluidsinstellingen van Windows
+Clear all but pinned	Alles wissen behalve vastgezet
+Clear	Wissen
+Click to mute	Klik om te dempen
+Click to open. Right-click to remove.	Klik om te openen. Rechtsklik om te verwijderen.
+Click to unmute	Klik om het geluid aan te zetten
+Copied	Gekopieerd
+Copy text, links, files or pictures and they line up here.	Kopieer tekst, links, bestanden of afbeeldingen en ze komen hier op een rij.
+Copy the colour under the pointer	Kleur onder de aanwijzer kopiëren
+Cycle the Windows power mode	Energiemodus van Windows wisselen
+Deny	Weigeren
+Done	Klaar
+Drop files here	Zet bestanden hier neer
+File	Bestand
+Focus	Focus
+Go live or end the stream in OBS	Livestream in OBS starten of stoppen
+Hide or show the island	Eiland verbergen of tonen
+Hide the island	Eiland verbergen
+Image	Afbeelding
+Images	Afbeeldingen
+Link	Link
+Links	Links
+Looking for lyrics…	Songtekst zoeken…
+Lyrics, fullscreen	Songtekst, volledig scherm
+Mic muted	Microfoon gedempt
+Mic on	Microfoon aan
+Mute or unmute the microphone	Microfoon dempen of aanzetten
+Mute	Dempen
+Muted	Gedempt
+New reminder	Nieuwe herinnering
+New snippet	Nieuw tekstfragment
+Night light	Nachtlampje
+No lyrics found for this song.	Geen songtekst gevonden voor dit nummer.
+No microphone	Geen microfoon
+No phones yet. Ones that open the page ask here.	Nog geen telefoons. Telefoons die de pagina openen, vragen het hier.
+No speaker	Geen speaker
+Not found	Niet gevonden
+Nothing copied yet	Nog niets gekopieerd
+Nothing of this kind	Niets van deze soort
+Nothing playing	Er speelt niets
+Nothing to install: your phone's browser opens it.	Niets te installeren: de browser van je telefoon opent het.
+Nothing yet	Nog niets
+Notifications and things Brim saves show up here.	Meldingen en wat Brim bewaart, verschijnen hier.
+Now	Nu
+Off until you turn it on. You allow each phone here.	Uit tot je het aanzet. Je staat elke telefoon hier toe.
+Off	Uit
+On battery	Op batterij
+On	Aan
+Open Brim	Brim openen
+Open or close the card	Kaart openen of sluiten
+PHONE REMOTE	TELEFOON ALS AFSTANDSBEDIENING
+Parked here until you need them	Hier geparkeerd tot je ze nodig hebt
+Pick another filter to see the rest.	Kies een ander filter om de rest te zien.
+Pinned	Vastgezet
+Play or pause	Afspelen of pauzeren
+Play something in any app and it shows up here.	Speel iets af in een app en het verschijnt hier.
+Plug one in to talk	Sluit er een aan om te praten
+Plugged in	Aan de stroom
+Point your phone's camera at the code to download it.	Richt de camera van je telefoon op de code om te downloaden.
+Power	Energie
+Put a file on the shelf first, then send it.	Zet eerst een bestand op de plank en stuur het dan.
+Quit Brim	Brim afsluiten
+Ready for calls	Klaar voor gesprekken
+Recent	Recent
+Record	Opnemen
+Remove	Verwijderen
+SEND TO PHONE	NAAR TELEFOON STUREN
+Scan with your phone's camera	Scan met de camera van je telefoon
+Screenshot of every screen, to Pictures and the shelf	Schermafbeelding van alle schermen, naar Afbeeldingen en de plank
+Screenshot	Schermafbeelding
+Send to phone	Naar telefoon sturen
+Settings…	Instellingen…
+Shelf	Plank
+Show as a list	Als lijst tonen
+Show as cards	Als kaarten tonen
+Snip	Knippen
+Snippets	Tekstfragmenten
+Sound on	Geluid aan
+Start or stop recording in OBS	Opname in OBS starten of stoppen
+Start or stop recording the screen	Schermopname starten of stoppen
+Start, pause or resume the focus timer	Focustimer starten, pauzeren of hervatten
+Starting the camera…	Camera starten…
+Stop sharing	Delen stoppen
+Stop	Stoppen
+Switch to the next sound output	Naar de volgende geluidsuitvoer
+Test	Testen
+Text	Tekst
+Turn off	Uitzetten
+Turn on	Aanzetten
+Type an address, like music.youtube.com	Typ een adres, zoals music.youtube.com
+Type the text to keep, then Enter	Typ de tekst om te bewaren, dan Enter
+Your phone, as a remote for this PC	Je telefoon als afstandsbediening voor deze pc
+General	Algemeen
+Appearance	Uiterlijk
+Island	Eiland
+Panels	Panelen
+Keys	Toetsen
+About	Over
+Search settings	Instellingen zoeken
+SETTINGS	INSTELLINGEN
+Results	Resultaten
+Language	Taal
+Same as Windows	Zoals Windows
+Startup	Opstarten
+Start with Windows	Starten met Windows
+Opening	Openen
+Open on	Openen op
+Last tab	Laatste tabblad
+Hover delay	Wachttijd bij aanwijzen
+Slim strip under full windows	Smalle strook onder volle vensters
+Hidden until hover	Verborgen tot aanwijzen
+Reverse scrolling	Omgekeerd scrollen
+Hide for full-screen apps	Verbergen bij apps op volledig scherm
+Draw with the processor	Tekenen met de processor
+Per-app rules	Regels per app
+New rule	Nieuwe regel
+Show	Tonen
+Slim	Smal
+Hide	Verbergen
+Add rule	Regel toevoegen
+Gamer overlay	Gamer-overlay
+Over every full-screen app	Boven elke app op volledig scherm
+Show it everywhere	Overal tonen
+FPS counter	FPS-teller
+Allow…	Toestaan…
+Download	Download
+Upload	Upload
+Clock	Klok
+Usage bars	Gebruiksbalkjes
+Strip background	Achtergrond strook
+Black	Zwart
+Glass	Glas
+None	Geen
+When nothing's on	Als er niets speelt
+Nothing	Niets
+Cat	Kat
+Dog	Hond
+Bunny	Konijn
+Data	Gegevens
+Clipboard history	Klembordgeschiedenis
+Data folder	Gegevensmap
+Open	Openen
+Surface	Oppervlak
+Glass blur	Glasvervaging
+Accent	Accent
+Font	Lettertype
+System	Systeem
+Music from	Muziek van
+Every app	Elke app
+Only these	Alleen deze
+All but these	Alle behalve deze
+Apps	Apps
+Visualizer	Visualisatie
+Pixels	Pixels
+Bars	Balken
+Progress bar	Voortgangsbalk
+Music background	Muziekachtergrond
+Cover	Hoes
+Plain	Effen
+Lyrics in the pill	Songtekst in de pil
+Song title in the pill	Titel in de pil
+Motion	Beweging
+Fluid	Vloeiend
+Balanced	Gebalanceerd
+Battery saver	Batterijbesparing
+Animation speed	Animatiesnelheid
+Relaxed	Rustig
+Normal	Normaal
+Quick	Snel
+Corners	Hoeken
+Size	Grootte
+Open size	Grootte open
+Accessibility	Toegankelijkheid
+Reduce motion	Minder beweging
+Higher contrast text	Tekst met meer contrast
+Keep notices longer	Meldingen langer tonen
+Place	Plaats
+Position	Positie
+Top	Boven
+Left	Links
+Right	Rechts
+Along the top	Langs de bovenkant
+Centre	Midden
+Height on the side	Hoogte aan de zijkant
+Notch	Notch
+Distance from the edge	Afstand tot de rand
+Screen	Scherm
+Main	Hoofd
+Pop-ups	Pop-ups
+Notification pop-up	Meldingspop-up
+Pop-up time	Pop-upduur
+Volume	Volume
+Hide the Windows volume pop-up	Volumepop-up van Windows verbergen
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock en Scroll Lock
+Brightness, battery and sound output	Helderheid, batterij en geluidsuitvoer
+Bluetooth devices	Bluetooth-apparaten
+Live activities	Live-activiteiten
+Calls	Gesprekken
+Downloads	Downloads
+Camera and microphone dots	Stippen voor camera en microfoon
+Ignore these apps	Deze apps negeren
+Tabs	Tabbladen
+Web extensions	Webextensies
+Add an extension	Extensie toevoegen
+Load an unpacked folder	Uitgepakte map laden
+Choose folder…	Map kiezen…
+Choose an unpacked extension	Uitgepakte extensie kiezen
+Keep	Bewaren
+Forget after	Vergeten na
+Layout	Indeling
+Cards	Kaarten
+List	Lijst
+Clock times	Kloktijden
+Mirror Windows notifications	Windows-meldingen spiegelen
+Notices from scripts	Meldingen uit scripts
+Port	Poort
+AI agents	AI-agents
+Show AI agents	AI-agents tonen
+Tell me when one finishes	Laat weten als er een klaar is
+Disconnect	Verbinding verbreken
+Connect	Verbinden
+Looking for OBS…	OBS zoeken…
+Connect to OBS	Verbinden met OBS
+Use OBS's own settings	Eigen instellingen van OBS gebruiken
+Password	Wachtwoord
+Stream chat	Streamchat
+Twitch channel	Twitch-kanaal
+Show new messages on the island	Nieuwe berichten op het eiland tonen
+Recording and screenshots	Opnemen en schermafbeeldingen
+Export folders	Exportmappen
+Night light warning	Waarschuwing nachtlampje
+Media info on drop	Media-info bij neerzetten
+Record the microphone	Microfoon opnemen
+Record PC sound	Pc-geluid opnemen
+Recordings	Opnamen
+Screenshots	Schermafbeeldingen
+Day clock	Dagklok
+Day clock on the desktop	Dagklok op het bureaublad
+Style	Stijl
+Classic	Klassiek
+Big date	Grote datum
+Stacked words	Gestapelde woorden
+Outline	Omtrek
+Mono time	Mono-tijd
+Colour	Kleur
+Live wallpaper	Live achtergrond
+Play a live wallpaper	Live achtergrond afspelen
+No video chosen	Geen video gekozen
+Video	Video
+Choose a video…	Video kiezen…
+Choose a video	Video kiezen
+Hue	Tint
+Saturation	Verzadiging
+Brightness	Helderheid
+Contrast	Contrast
+As made	Origineel
+Reset	Herstellen
+Widgets tab	Widgets-tabblad
+Four tiles	Vier tegels
+Remove one first: the tab holds four	Haal er eerst een weg: het tabblad houdt er vier
+On the Widgets tab	Op het Widgets-tabblad
+Desk	Desk
+On the desktop	Op het bureaublad
+Lock desktop widgets	Bureaubladwidgets vastzetten
+Take all widgets off the desktop	Alle widgets van het bureaublad halen
+Take all off	Alles weghalen
+Countdown	Aftellen
+Summer trip	Zomerreis
+Countdown date	Aftel-datum
+Sites to watch	Te bewaken sites
+Meeting clock	Vergaderklok
+Calendar address	Agenda-adres
+Ping	Ping
+Prices	Koersen
+Currencies	Valuta
+Photos folder	Fotomap
+Pictures	Afbeeldingen
+Time	Tijd
+Time format	Tijdnotatie
+World clock	Wereldklok
+Second city	Tweede stad
+Third city	Derde stad
+CPU and GPU temperature	CPU- en GPU-temperatuur
+Network speed	Netwerksnelheid
+Reminders	Herinneringen
+Remind me	Herinner me
+Reminder sound	Herinneringsgeluid
+Until answered	Tot beantwoord
+Once	Eén keer
+Weather	Weer
+Weather look	Weerweergave
+Minimal	Minimaal
+Colourful	Kleurrijk
+No place yet	Nog geen plaats
+Use my location	Mijn locatie gebruiken
+Fahrenheit	Fahrenheit
+Focus timer	Focustimer
+Focus length	Focusduur
+Break length	Pauzeduur
+Brim's Alt+Tab	Alt+Tab van Brim
+Ring	Ring
+Fan	Waaier
+Flip 3D	3D-bladeren
+Shortcuts	Sneltoetsen
+Not set	Niet ingesteld
+Reset shortcuts	Sneltoetsen herstellen
+Quit	Afsluiten
+Search for a city	Zoek een stad
+Searching…	Zoeken…
+Wave	Golf
+Comet	Komeet
+Song shape	Songvorm
+Simple	Eenvoudig
+Hearts	Hartjes
+Pure black	Puur zwart
+Pure white	Puur wit
+Rosé	Rosé
+Lavender	Lavendel
+Peach	Perzik
+Graphite	Grafiet
+Acrylic	Acryl
+Sakura	Sakura
+Candy glass	Snoepglas
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Het eiland, de pop-ups en dit venster. Verandert meteen. Sommige tekst is nog Engels terwijl vertalingen worden toegevoegd.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim start bij het aanmelden en zit rustig aan de rand van het scherm.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Laatste tabblad opent de kaart waar je gebleven was. Muziek opent altijd de muziekkaart, of de widgets als er niets speelt.
+How long the pointer rests on the island before it opens.	Hoe lang de aanwijzer op het eiland rust voordat het opengaat.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Als een gemaximaliseerd venster het scherm vult, krimpt het eiland tot een dunne lijn zodat het nooit tabbladen of werkbalken verbergt.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Niets op het scherm tot de aanwijzer rust waar het eiland zou zitten; dan opent de kaart zoals altijd. Pop-ups, gesprekken, opnamen en downloads verschijnen nog wel.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Draait het wiel om boven het eiland: lijsten, tabbladen en het volume (scrollen op het gesloten eiland). Voor als de app van je muis het al omdraait.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Games, video's en diavoorstellingen op volledig scherm krijgen het hele scherm; het eiland komt terug als ze klaar zijn.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Voor een zwart kader rond het eiland of flikkeren, meestal door het stuurprogramma van de videokaart. Kost iets meer processor. Geldt bij de volgende start van Brim: sluit het via het systeemvak en open het opnieuw.
+The program's name as Windows shows it in Task Manager, without .exe.	De programmanaam zoals Taakbeheer hem toont, zonder .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Wat het eiland doet als een app vooraan staat: normaal tonen, als dunne lijn rusten of verbergen.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	In games op volledig scherm een smalle strook met FPS, CPU, GPU, RAM, download en de tijd in plaats van verbergen. Zet de game op randloos of venster-volledig-scherm: over exclusief volledig scherm kan niets tekenen.
+Browsers and videos too, not only games.	Ook browsers en video's, niet alleen games.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	De strook altijd tonen, ook op het bureaublad. Wijs ernaar en de kaart opent zoals altijd.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Frames van een game tellen vraagt eenmalig toestemming: Toestaan voegt je toe aan de Windows-groep Performance Log Users, nadat Windows om akkoord van een beheerder vraagt.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Als je het hebt toegestaan, meld je af bij Windows en weer aan, sluit Brim en open het opnieuw. Tot dan toont FPS een streepje.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Telt. Games die met Direct3D tekenen tonen hun frames per seconde; andere een streepje.
+Frames per second of the game in front. Turn FPS on below.	Frames per seconde van de game vooraan. Zet FPS hieronder aan.
+A thin bar under CPU, GPU and RAM.	Een dun balkje onder CPU, GPU en RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Zwart is leesbaar boven elke game. Glas houdt het eigen oppervlak van het eiland. Geen laat alleen de tekst over.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Zonder muziek, timer of opname kan het eiland rusten als dunne lijn of een huisdier houden dat rondloopt, zit, knippert en een dutje doet.
+Remove every clip that isn't pinned.	Alles verwijderen wat niet is vastgezet.
+Settings, clipboard pictures and the island's log live here.	Instellingen, klembordafbeeldingen en het logboek van het eiland staan hier.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	De kleur van het eiland en dit venster. Glas, Acryl en Snoepglas vervagen wat achter het eiland zit; ze blijven buiten schermafbeeldingen en opnamen, zodat ze zichzelf nooit vervagen.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Hoe zacht de doorschijnende oppervlakken vervagen wat erachter zit. Lager is scherper.
+The dot under the open tab, the visualizer, progress and highlights.	De stip onder het open tabblad, de visualisatie, de voortgang en markeringen.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Welke spelers de muziekkaart volgt, zodat een video in de browser of een game hem niet overneemt.
+Names separated by commas, as Windows reports them.	Namen gescheiden door komma's, zoals Windows ze meldt.
+What moves on the resting pill while music plays.	Wat er beweegt op de rustende pil terwijl er muziek speelt.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Hoe de muziekkaart de voortgang toont. Golf rimpelt tijdens afspelen en wordt vlak bij pauze; Pixels glinsteren naar een heldere kop; Komeet trekt een vervagende staart en een kloppende kop; Songvorm tekent het nummer als rij balken; Eenvoudig is een gewone lijn; Hartjes vullen zich één voor één.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Zachte strepen in de kleuren van de hoes achter de muziekkaart, of het effen oppervlak.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Tijdens een nummer staat de regel die gezongen wordt in de pil. Songteksten komen van LRCLIB; alleen titel en artiest verlaten deze pc.
+Show the song's name between the cover and the visualizer.	De titel tonen tussen de hoes en de visualisatie.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Vloeiend veert open met een klein stuitertje op de volle beeldfrequentie van het scherm. Gebalanceerd stuitert minder en tekent 60 frames per seconde. Batterijbesparing stuitert niet, tekent 30 en vertraagt de sfeereffecten.
+How quickly the island grows open and shrinks back.	Hoe snel het eiland opengaat en weer krimpt.
+From square to fully round. The pill and the open card both follow it.	Van vierkant tot helemaal rond. De pil en de open kaart volgen allebei.
+The pill, the card, this window and all their text scale together.	De pil, de kaart, dit venster en al hun tekst schalen samen.
+How big the card is when the island opens. The resting pill keeps its size.	Hoe groot de kaart is als het eiland opent. De rustende pil houdt zijn maat.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Geen stuiteren bij openen of sluiten, en niets pulseert, drijft of glinstert. Ook aan als de animatie-effecten van Windows uit staan.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Secundaire tekst wordt helderder getekend op het eiland en hier. Ook aan als een Windows-contrastthema aan staat.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Pop-ups, meldingen en andere berichten blijven twee keer zo lang op het eiland, zodat je tijd hebt om ze te lezen.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Boven in het midden, of rechtop tegen de linker- of rechterkant van het scherm, waar het zijwaarts opent in dezelfde kaart.
+Where on the top edge the island sits.	Waar op de bovenrand het eiland zit.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Van boven tot onder op het scherm. Het midden blijft weg van Start, sluitknoppen en het vastklikken van vensters in de hoeken.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Bovenaan strak tegen de schermrand als een notch, recht van boven met ronde schouders, in plaats van een zwevende pil.
+Space between the screen's edge and the island.	Ruimte tussen de schermrand en het eiland.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Op welk scherm het eiland staat. Elk scherm zet op elk scherm een eiland; een app op volledig scherm ruimt alleen dat op zijn eigen scherm op. Een losgekoppeld scherm geeft het aan het hoofdscherm.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Nieuwe meldingen en wat Brim bewaart verschijnen even op het gesloten eiland. Rust erop om ze te openen.
+How long a pop-up stays.	Hoe lang een pop-up blijft.
+Show the volume on the island when it changes.	Het volume op het eiland tonen als het verandert.
+Brim takes the volume keys itself, so only the island shows the change.	Brim neemt de volumetoetsen zelf, zodat alleen het eiland de wijziging toont.
+Show when they turn on or off.	Tonen als ze aan of uit gaan.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	De helderheid tonen als die verandert, als de pc wordt aangesloten of losgekoppeld of de batterij bijna leeg is, en welke speakers of koptelefoon nu het geluid spelen.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Verbinden en loskoppelen, met de lading, voor apparaten die die aan Windows doorgeven.
+While another app uses the microphone, the island shows it with a call timer.	Terwijl een andere app de microfoon gebruikt, toont het eiland dat met een gesprekstimer.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Terwijl een browser in je map Downloads downloadt, toont het eiland het bestand en de grootte tot nu toe, en meldt het als het klaar is.
+A green dot while another app uses the camera, an orange one for the microphone.	Een groene stip als een andere app de camera gebruikt, een oranje voor de microfoon.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Apps die de microfoon of camera op de achtergrond openhouden, op naam en gescheiden door komma's, zodat alleen echt gebruik de stip laat oplichten.
+What's playing in any app, with controls.	Wat er in welke app ook speelt, met bediening.
+Your sites in a small browser under the island, signed in.	Je sites in een kleine browser onder het eiland, aangemeld.
+What the island has announced, newest first.	Wat het eiland heeft gemeld, nieuwste eerst.
+A shelf for files, and Send to phone.	Een plank voor bestanden, en Naar telefoon sturen.
+What you copied, ready to copy again.	Wat je hebt gekopieerd, klaar om opnieuw te kopiëren.
+Today, a focus timer, weather and system stats.	Vandaag, een focustimer, weer en systeemgegevens.
+Brightness, volume, radios and power mode.	Helderheid, volume, draadloos en energiemodus.
+Screenshot, snip, record, and six favourites.	Schermafbeelding, knipsel, opname en zes favorieten.
+Your phone as a touchpad and remote.	Je telefoon als touchpad en afstandsbediening.
+Mic mute, devices and a camera mirror.	Microfoon dempen, apparaten en een cameraspiegel.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Plak de link uit de Chrome Web Store of van Edge-invoegtoepassingen en druk op Toevoegen op de pagina die opent. Adblockers en Dark Reader passen het best: sitevensters hebben geen werkbalk.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Dat is geen link uit de Chrome Web Store of van Edge-invoegtoepassingen naar de pagina van een extensie.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Een map met een manifest.json, voor een extensie die in geen winkel staat of die je zelf maakt. Wordt geladen als het sitevenster weer opent.
+How many clips to keep. Pinned clips don't count and never expire.	Hoeveel items je bewaart. Vastgezette tellen niet mee en verlopen nooit.
+Clips older than this are dropped.	Oudere items worden verwijderd.
+Cards in a row, or a compact list.	Kaarten op een rij, of een compacte lijst.
+Copy Windows notifications into the island and its Notifications tab.	Windows-meldingen overnemen in het eiland en het tabblad Meldingen.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Meldingen tonen de tijd waarop ze binnenkwamen, zoals 14:05, in plaats van hoe lang geleden.
+Takes effect when Brim next starts.	Geldt bij de volgende start van Brim.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Codeeragents op het eiland: de pil toont er een aan het werk, en een melding zegt wanneer er een je nodig heeft. Claude Code verbindt hieronder; je eigen harness kan zijn hook-invoer naar /agent op de meldingspoort sturen, met zijn naam in een X-Agent-header.
+A notice when an agent ends its turn, not only when it needs you.	Een melding als een agent zijn beurt afrondt, niet alleen als hij je nodig heeft.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Verbonden: de hooks van Brim staan in de instellingen van Claude Code. Verbinding verbreken haalt alleen die weg.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Voegt hooks toe aan de instellingen van Claude Code die Brim vertellen wat het doet. Eerst wordt een kopie van het bestand bewaard.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC of LIVE met tijd en scène in de pil, en sneltoetsen (onder Toetsen) om te starten en te stoppen. Vink in OBS Extra → WebSocket-serverinstellingen → WebSocket-server inschakelen aan.
+On: the port and password are read from OBS on this PC. Off: type them below.	Aan: de poort en het wachtwoord worden uit OBS op deze pc gelezen. Uit: typ ze hieronder.
+OBS's WebSocket port, 4455 unless changed.	De WebSocket-poort van OBS, 4455 tenzij gewijzigd.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Leeg laten als verificatie in OBS uit staat. Bewaard op deze pc in de instellingen van Brim.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	De kanaalnaam of de twitch.tv-link. Alleen lezen, zonder aanmelden: er kan niets worden geplaatst.
+Each new message shows for a few seconds while the island is closed.	Elk nieuw bericht verschijnt een paar seconden terwijl het eiland gesloten is.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Waar je editor zijn renders wegschrijft, gescheiden door puntkomma's. Een bestand dat daar groeit verschijnt op het eiland als een download, en een pop-up meldt wanneer het klaar is.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Als Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita of Blender vooraan staat met Nachtlampje aan, meldt het eiland dat, met een knop om het uit te zetten.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Zet één foto of video op de plank en het eiland noemt de afmetingen, lengte en bestandsgrootte.
+Your voice goes into screen recordings.	Je stem gaat mee in schermopnamen.
+What the PC plays goes into screen recordings too.	Wat de pc afspeelt gaat ook mee in schermopnamen.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	De dag, datum en tijd in grote letters op je achtergrond, onder elk venster. Sleep om te verplaatsen; scroll erop om het formaat te wijzigen.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Klassiek zet de weekdag ruim in grote hoofdletters. Grote datum maakt het dagnummer groot met de rest ernaast. Gestapelde woorden geeft weekdag, datum en tijd elk een regel. Omtrek tekent de weekdag in holle letters. Mono-tijd toont de tijd in grote, gelijkmatige cijfers. Klik met rechts op de klok op het bureaublad om hier terug te komen.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Kies waar je wilt op het wiel: het midden is wit. De balk eronder loopt van zwart tot volle helderheid.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Een eigen video speelt achter de bureaubladpictogrammen, op het hoofdscherm. Hij pauzeert als een venster het bureaublad bedekt of een game vooraan staat, en geeft zijn geheugen terug na een minuut waarin niemand hem kon zien.
+Off.	Uit.
+Choose a video to start.	Kies een video om te beginnen.
+Turns every colour around the colour wheel: 180 makes blue orange.	Draait elke kleur rond het kleurenwiel: bij 180 wordt blauw oranje.
+Less colour to the left, more to the right. 100 is the video as made.	Minder kleur naar links, meer naar rechts. 100 is de video zoals gemaakt.
+Darker below 0, lighter above it.	Donkerder onder 0, lichter erboven.
+100 is the video as made.	100 is de video zoals gemaakt.
+All four back to the video's own colours.	Alle vier terug naar de eigen kleuren van de video.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Vastgezette tegels en de dagklok blijven waar ze zijn; slepen doet niets. Klik met rechts op een vastgezette tegel om hem van het bureaublad te halen.
+The tiles leave the desktop; they stay on the Widgets tab.	De tegels verlaten het bureaublad; op het Widgets-tabblad blijven ze.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Waar de Aftellen-widget naartoe telt: een reis, een examen, een lancering.
+The day it counts to, written year-month-day, like 2026-12-25.	De dag waarnaar hij telt, geschreven jaar-maand-dag, zoals 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Maximaal drie, gescheiden door komma's. De widget Sitecontrole vraagt elke minuut of elk ervan bereikbaar is; alleen het adres wordt gestuurd, zoals bij elk bezoek.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	In een gesprek dat samenvalt met een afspraak in die agenda, toont de pil hoe lang de vergadering nog duurt.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Voor de widget Hierna: het privé-.ics-adres dat je agenda geeft (Google: Instellingen → je agenda → Geheim adres in iCal-indeling). Het blijft op deze pc en wordt elke 15 minuten gelezen.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Wat de Ping-widget meet: een naam of adres, met :poort voor een gameserver. Leeg gebruikt Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Maximaal drie symbolen voor de Koersen-widget: aandelen (AAPL), munten (BTC), valutaparen (EURUSD) of indices (^GSPC). Voeg een prijs toe voor een melding als die gepasseerd wordt: BTC>70000 of AAPL<180. Gelezen van Yahoo Finance elke twee minuten terwijl de widget zichtbaar is, of altijd bij een alarm.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Waar de Foto's-widget afbeeldingen zoekt, submappen inbegrepen. Leeg gebruikt je map Afbeeldingen; niets verlaat deze pc.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Systeem volgt de regio-instellingen van Windows. Elke klok in Brim volgt dit: het eiland, widgets, de dagklok en herinneringen.
+A city the Clock widget shows under your own time.	Een stad die de Klok-widget onder je eigen tijd toont.
+With two or three cities the Clock widget lists them beside your time.	Met twee of drie steden zet de Klok-widget ze naast je tijd.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Getoond bij Systeemgegevens als de pc ze meldt: de CPU uit de thermische zones van Windows, de GPU uit het NVIDIA-stuurprogramma.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabytes per seconde, zoals downloads het tonen, of megabits, zoals snelheidstests en internetabonnementen.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Als er een afgaat, toont het eiland hem met Sluimeren en Klaar. Tot je antwoordt, klinkt hij elke 15 seconden, maximaal een minuut.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Minimaal zit op de tegel zoals de rest; Kleurrijk kleurt de tegel in de kleuren van de lucht.
+Show temperatures in °F instead of °C.	Temperaturen in °F tonen in plaats van °C.
+Minutes of work per round.	Minuten werk per ronde.
+Minutes of rest after each round.	Minuten pauze na elke ronde.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab toont je vensters in de stijl hieronder, het gekozen venster vooraan. Tab of de pijlen gaan verder, laat Alt los om te wisselen, Esc blijft waar je bent, of klik op een venster. Uit: de eigen wisselaar van Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Ring draait je vensters rond in een cirkel. Waaier spreidt ze als een hand kaarten. 3D-bladeren stapelt ze schuin en bladert erdoor.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Druk op de nieuwe toetsen, met Ctrl of Alt. Esc annuleert, Backspace wist hem.
+Not set. Click to give it a shortcut.	Niet ingesteld. Klik om een sneltoets te geven.
+Another app already uses this shortcut. Click it to pick another.	Een andere app gebruikt deze sneltoets al. Klik om een andere te kiezen.
+Click the keys to change them.	Klik op de toetsen om ze te wijzigen.
+Put every shortcut back to how Brim came.	Elke sneltoets terug zoals Brim geleverd werd.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Een eiland bij aanwijzen voor de rand van een Windows-scherm: muziek, het web, meldingen, bestanden, klembord, widgets, snelle bediening, een starter en gesprekscontrole. Geschreven in Rust.
+Close the island until you start Brim again.	Het eiland sluiten tot je Brim weer start.
+Preview. Changes apply to the island right away.	Voorbeeld. Wijzigingen gelden meteen voor het eiland.
+Today	Vandaag
+The date, the week number and this week.	De datum, het weeknummer en deze week.
+A Pomodoro timer you start on the island.	Een Pomodoro-timer die je op het eiland start.
+Now, and today's high and low.	Nu, en de hoogste en laagste van vandaag.
+System stats	Systeemstatus
+CPU, GPU and memory as they move.	CPU, GPU en geheugen terwijl ze bewegen.
+The time in big digits, with the day.	De tijd in grote cijfers, met de dag.
+Analog clock	Analoge klok
+A plain clock face with two hands.	Een eenvoudige wijzerplaat met twee wijzers.
+To do	Te doen
+A short list you tick off.	Een korte lijst om af te vinken.
+Note	Notitie
+A sticky note. Click it to write.	Een plakbriefje. Klik om te schrijven.
+Days left until a date you set.	Dagen tot een datum die je kiest.
+Progress	Voortgang
+How much of today, the week, the month and the year has gone.	Hoeveel van vandaag, de week, de maand en het jaar voorbij is.
+Battery	Accu
+This PC's charge and whether it's plugged in.	De lading van deze pc en of hij aan de stroom zit.
+Sun and moon	Zon en maan
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Zonsopkomst, zonsondergang, daglicht en de maan van vannacht, voor je weerplaats.
+Music cover	Muziekhoes
+The song playing as its cover, with play and skip.	Het nummer dat speelt als hoes, met afspelen en overslaan.
+Photos	Foto's
+Your pictures, a new one every half minute.	Je afbeeldingen, elke halve minuut een nieuwe.
+Plain weather	Weer in woorden
+The temperature, the sky and today's high and low, in words.	De temperatuur, de lucht en de hoogste en laagste van vandaag, in woorden.
+The weekday in spaced capitals, with the date and time.	De weekdag in gespatieerde hoofdletters, met datum en tijd.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Tot drie aandelen, munten of valutaparen, en hoe ze vandaag bewogen.
+Batteries	Accu's
+This PC, headphones, mouse and more: whatever reports its charge.	Deze pc, koptelefoon, muis en meer: alles wat zijn lading meldt.
+Play time	Speeltijd
+How long you've played full-screen games today, counted on your PC only.	Hoe lang je vandaag schermvullende games speelde, alleen op je pc geteld.
+Up next	Hierna
+What's left on today's calendar, from a calendar address you add.	Wat er vandaag nog in je agenda staat, van een agenda-adres dat je toevoegt.
+Screen time	Schermtijd
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Hoe lang je deze pc vandaag gebruikte, en de apps die je het meest gebruikte. Hier geteld, hier bewaard.
+Currency rates	Wisselkoersen
+Up to three exchange rates you pick, updated daily.	Tot drie wisselkoersen naar keuze, dagelijks bijgewerkt.
+Spinning record	Draaiende plaat
+The song playing as a record that turns while it plays.	Het nummer dat speelt als een plaat die draait tijdens het spelen.
+Calculator	Rekenmachine
+Type a sum; Enter keeps the answer to go on from.	Typ een som; Enter houdt het antwoord vast om verder te rekenen.
+How quickly the internet answers, and the last two minutes.	Hoe snel internet antwoordt, en de laatste twee minuten.
+Website check	Sitecheck
+Whether a site you set is up, and how fast it answers.	Of een site die je kiest bereikbaar is, en hoe snel hij antwoordt.
+Air quality	Luchtkwaliteit
+The European air quality index and fine dust, for your weather place.	De Europese luchtkwaliteitsindex en fijnstof, voor je weerplaats.
+Offline	Offline
+Nothing here reports a charge	Niets hier meldt een lading
+No games yet	Nog geen games
+Counting from now	Telt vanaf nu
+All day	Hele dag
+same time	zelfde tijd
+New moon	Nieuwe maan
+Waxing crescent	Wassende sikkel
+First quarter	Eerste kwartier
+Waxing gibbous	Wassende maan
+Full moon	Volle maan
+Waning gibbous	Afnemende maan
+Last quarter	Laatste kwartier
+Waning crescent	Afnemende sikkel
+Set sites in Settings → Widgets	Stel sites in via Instellingen → Widgets
+Checking…	Controleren…
+Down	Offline
+Pick a weather place first	Kies eerst een weerplaats
+Reading…	Lezen…
+Something to do, then Enter	Iets te doen, dan Enter
+Nothing yet. Press + to add.	Nog niets. Druk op + om toe te voegen.
+A note. Click to write.	Een notitie. Klik om te schrijven.
+Set what and when in Settings → Widgets.	Stel wat en wanneer in via Instellingen → Widgets.
+day to go	dag te gaan
+days to go	dagen te gaan
+days since	dagen sinds
+Set a weather place for sunrise and sunset.	Stel een weerplaats in voor zonsopkomst en zonsondergang.
+The sun doesn't set or rise today	De zon gaat vandaag niet onder of op
+Pick a weather place in Settings → Widgets	Kies een weerplaats via Instellingen → Widgets
+Getting the weather…	Weer ophalen…
+Add a calendar address in Settings → Widgets	Voeg een agenda-adres toe via Instellingen → Widgets
+Reading your calendar…	Je agenda lezen…
+Nothing else today	Verder niets vandaag
+Add symbols in Settings → Widgets	Voeg symbolen toe via Instellingen → Widgets
+Fetching…	Ophalen…
+Rates	Koersen
+Pick currencies in Settings → Widgets	Kies valuta via Instellingen → Widgets
+No pictures found yet	Nog geen afbeeldingen gevonden
+Day	Dag
+Week	Week
+Month	Maand
+Year	Jaar
+This PC	Deze pc
+No battery: this PC runs on mains power.	Geen accu: deze pc werkt op netstroom.
+Charging	Opladen
+MONDAY	MAANDAG
+TUESDAY	DINSDAG
+WEDNESDAY	WOENSDAG
+THURSDAY	DONDERDAG
+FRIDAY	VRIJDAG
+SATURDAY	ZATERDAG
+SUNDAY	ZONDAG
+Monday	Maandag
+Tuesday	Dinsdag
+Wednesday	Woensdag
+Thursday	Donderdag
+Friday	Vrijdag
+Saturday	Zaterdag
+Sunday	Zondag
+January	Januari
+February	Februari
+March	Maart
+April	April
+May	Mei
+June	Juni
+July	Juli
+August	Augustus
+September	September
+October	Oktober
+November	November
+December	December
+MON	MA
+TUE	DI
+WED	WO
+THU	DO
+FRI	VR
+SAT	ZA
+SUN	ZO
+JANUARY	JANUARI
+FEBRUARY	FEBRUARI
+MARCH	MAART
+APRIL	APRIL
+MAY	MEI
+JUNE	JUNI
+JULY	JULI
+AUGUST	AUGUSTUS
+SEPTEMBER	SEPTEMBER
+OCTOBER	OKTOBER
+NOVEMBER	NOVEMBER
+DECEMBER	DECEMBER
+JAN	JAN
+FEB	FEB
+MAR	MRT
+APR	APR
+JUN	JUN
+JUL	JUL
+AUG	AUG
+SEP	SEP
+OCT	OKT
+NOV	NOV
+DEC	DEC
+Clear sky	Onbewolkt
+Partly cloudy	Half bewolkt
+Cloudy	Bewolkt
+Fog	Mist
+Drizzle	Motregen
+Rain	Regen
+Snow	Sneeuw
+Showers	Buien
+Thunderstorm	Onweer
+Nothing set. Type what and when, then Enter.	Niets ingesteld. Typ wat en wanneer, dan Enter.
+In 10 min	Over 10 min
+In an hour	Over een uur
+Tomorrow 9:00	Morgen 9:00
+Double-click to reset	Dubbelklik om te resetten
+Break	Pauze
+Pick a place	Kies een plaats
+Needs you	Heeft je nodig
+On a call	In gesprek
+Snooze	Uitstellen
+Remind me again in 10 minutes	Over 10 minuten nog eens herinneren
+Battery low	Accu bijna leeg
+Couldn't read the screen	Kon het scherm niet lezen
+Screenshot saved	Schermafbeelding opgeslagen
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	AAN
+OFF	UIT
+Focus session done	Focussessie klaar
+Break's over	Pauze voorbij
+Ready for another round	Klaar voor nog een ronde
+Reminder	Herinnering
+Recording saved	Opname opgeslagen
+Sent to your phone	Naar je telefoon gestuurd
+{} chars	{} tekens
+{} and {} more	{} en nog {}
+Picture {}×{}	Afbeelding {}×{}
+{} asks to join	{} vraagt om mee te doen
+and {} more	en nog {}
+Downloaded {}×	{}× gedownload
+Stop  {}	Stop  {}
+peak {} ms	piek {} ms
+Down · {}	Offline · {}
+Answers {}	Antwoordt {}
+{}h {}m of daylight	{} u {} min daglicht
+Today {}° to {}°	Vandaag {}° tot {}°
+{}h {}m left	Nog {} u {} min
+{} min left	Nog {} min
+{}: drop outside to pin	{}: laat buiten los om vast te zetten
+{} h {} min	{} u {} min
+{} min	{} min
+Next: {}, in {}	Hierna: {}, over {}
+in {} h {} min	over {} u {} min
+in {} min	over {} min
+{} min, then back to it	{} min, dan weer verder
+{} + {} min	{} + {} min
+Week {}	Week {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Camera niet beschikbaar: {}. Kijk bij Windows-instellingen > Privacy en beveiliging > Camera.
+Can't reach Twitch: {}	Kan Twitch niet bereiken: {}
+Port {} is busy: {}	Poort {} is bezet: {}
+Windows wouldn't start counting (error {}).	Windows wilde niet beginnen met tellen (fout {}).
+{} copied	{} gekopieerd
+Power mode: {}	Energiemodus: {}
+{} needs you	{} heeft je nodig
+{} is done	{} is klaar
+Night light is on: colours in {} look warmer than they are	Nachtlampje staat aan: kleuren in {} lijken warmer dan ze zijn
+{} connected · {}%	{} verbonden · {}%
+{} disconnected	{} losgekoppeld
+Downloaded {}	{} gedownload
+Finished {}	{} klaar
+{} minute break	{} minuten pauze
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows weigerde deze app toegang tot meldingen ({}). Windows deelt meldingen alleen met verpakte (MSIX) apps.
+OBS didn't answer: {}	OBS antwoordt niet: {}
+OBS closed the connection: {}	OBS heeft de verbinding gesloten: {}
+No rate for {}	Geen koers voor {}
+The feed answered {}	De bron antwoordde {}
+No price for {}	Geen prijs voor {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Namen gescheiden door komma's. Nu bezig: {}.
+{}. Restart Brim once it's free.	{}. Start Brim opnieuw zodra hij vrij is.
+Connected{}.	Verbonden{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{} van 4 gekozen. Klik een nummer om te verwijderen, + om toe te voegen; ze staan in de volgorde waarin je ze toevoegt. Bureaublad zet een tegel op het bureaublad, onder je vensters; sleep hem daar om te verplaatsen.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Voorspellingen komen van Open-Meteo; alleen de plaats verlaat deze pc.
+Version {}	Versie {}
+Can't play this video: {}	Kan deze video niet afspelen: {}
+Location unavailable: {}	Locatie niet beschikbaar: {}
+Performance	Prestaties
+Every screen	Elk scherm
+Screen {} · {} × {}	Scherm {} · {} × {}
+Taskbar	Taakbalk
+System tray	Systeemvak
+Choose which icons show	Kiezen welke pictogrammen zichtbaar zijn
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Windows kiest de pictogrammen naast de klok: zet ze aan of uit onder Andere systeemvakpictogrammen in de taakbalkinstellingen.
+Open Windows settings	Windows-instellingen openen
+Windows' taskbar	Windows-taakbalk
+Hide the taskbar	Taakbalk verbergen
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Haalt de Windows-taakbalk van elk scherm, zodat vensters de volle hoogte krijgen. De Windows-toets opent nog steeds Start, en het tandwiel op het open eiland opent deze instellingen. Hij komt terug zoals hij was als je dit uitzet of Brim afsluit.
+Auto-hide it while the island is on a side	Automatisch verbergen als het eiland aan de zijkant zit
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Met het eiland links of rechts verdwijnt de taakbalk tot je de aanwijzer naar de onderrand duwt.
+Brim's taskbar	Brims taakbalk
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Een notch langs de onderrand van het hoofdscherm in plaats van de Windows-taakbalk, in de stijl van het eiland: Start, je vastgemaakte en open apps, en de klok. Klik met rechts op een app om hem vast te maken. De Windows-taakbalk komt terug zoals hij was als je dit uitzet of Brim afsluit.
+Bar style	Balkstijl
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Notch hangt aan de onderrand, zoals het eiland aan de bovenrand hangt. Pil zweeft net boven de rand, rond als het rustende eiland.
+Pill	Pil
+Start	Start
+Play	Afspelen
+Pause	Pauzeren
+Quick settings	Snelle instellingen
+Brim's Start	Brims Start
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	De Start-knop en de Windows-toets openen Brims eigen Start, in de stijl van het eiland: vastgemaakte apps, alle apps, zoeken en aan/uit. Klik met rechts op een app om hem vast te maken. Uit: het Windows-Start opent zoals gewoonlijk.
+Search apps	Apps zoeken
+All apps	Alle apps
+Right-click an app to pin it.	Klik met rechts op een app om hem vast te maken.
+No apps found	Geen apps gevonden
+Loading…	Laden…
+Lock	Vergrendelen
+Sleep	Slaapstand
+Restart	Opnieuw opstarten
+Shut down	Afsluiten
+Dock effect	Dock-effect
+Icons grow as the pointer passes over them and push their neighbours aside.	Pictogrammen groeien als de aanwijzer erover gaat en duwen hun buren opzij.
+Dock size	Dock-grootte
+How big the icon right under the pointer gets.	Hoe groot het pictogram vlak onder de aanwijzer wordt.
+Windows key + number	Windows-toets + cijfer
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 tot Win+9, en Win+0, halen de app op die plek op Brims taakbalk naar voren, zoals op die van Windows. Zet dit uit als een ander programma die toetsen gebruikt; ze gaan dan naar Windows of dat programma.
+Hide over maximized windows	Verbergen bij gemaximaliseerde vensters
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Gemaximaliseerde en schermvullende vensters krijgen het hele scherm, en Brims taakbalk gaat opzij zolang er een vooraan staat. Duw de aanwijzer tegen de onderrand om hem terug te halen. Uit: vensters stoppen boven de taakbalk.
+Pin to taskbar	Vastmaken aan taakbalk
+Unpin from taskbar	Losmaken van taakbalk
+Close window	Venster sluiten
+Close all windows	Alle vensters sluiten
+Window previews	Venstervoorbeelden
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Laat de aanwijzer op een app rusten om elk van zijn vensters live te zien, met de titel. Klik op een venster om het naar voren te halen, of op het X om het te sluiten. Klikken op een app met meerdere vensters toont ze om uit te kiezen. Uit: een label noemt de app en een klik gaat naar het volgende venster.
+On every screen	Op elk scherm
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Een taakbalk langs de onderrand van elk scherm, met Start, je apps, het nummer, de timer, snelle instellingen en de klok.
+Each screen's own apps	Eigen apps per scherm
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Elke taakbalk toont de apps die op zijn scherm open zijn, vastgemaakte op allemaal, en een app gestart vanaf een balk opent op zijn scherm. Uit: elke balk toont alle apps.
+Bottom	Onder
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Langs de onderrand van het scherm, of langs de linker- of rechterkant. Aan de kant van het eiland gaat het eiland naar boven, zodat ze elkaar nooit raken.
+Show every tray icon	Alle systeemvakpictogrammen tonen
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Alle systeemvakpictogrammen staan op de taakbalk van Brim, geen achter de pijl.
+Show hidden icons	Verborgen pictogrammen tonen

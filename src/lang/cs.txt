@@ -1,0 +1,769 @@
+Music	Hudba
+Web	Web
+Notifications	Oznámení
+Files	Soubory
+Clipboard	Schránka
+Widgets	Widgety
+Controls	Ovládání
+Launcher	Spouštěč
+Phone	Telefon
+Call	Hovor
+A touchpad, media keys and a slide clicker.	Touchpad, mediální klávesy a ovladač prezentace.
+Add a site	Přidat web
+Add a site: any page, signed in, one click away.	Přidat web: jakákoli stránka, přihlášená, na jedno kliknutí.
+Add files to the shelf	Přidat soubory na polici
+Add files	Přidat soubory
+Add	Přidat
+All	Vše
+Allow	Povolit
+Both need the same Wi-Fi.	Obě zařízení musí být na stejné Wi-Fi.
+Can't send right now	Teď nelze odeslat
+Check camera	Zkontrolovat kameru
+Check your mic and speaker before you join.	Před připojením zkontrolujte mikrofon a reproduktor.
+Choose an app, file or folder	Vyberte aplikaci, soubor nebo složku
+Choose in Windows sound settings	Vybrat v nastavení zvuku Windows
+Clear all but pinned	Vymazat vše kromě připnutého
+Clear	Vymazat
+Click to mute	Kliknutím ztlumíte
+Click to open. Right-click to remove.	Kliknutím otevřete. Pravým tlačítkem odeberete.
+Click to unmute	Kliknutím zapnete zvuk
+Copied	Zkopírováno
+Copy text, links, files or pictures and they line up here.	Kopírujte text, odkazy, soubory nebo obrázky a seřadí se tady.
+Copy the colour under the pointer	Kopírovat barvu pod ukazatelem
+Cycle the Windows power mode	Přepnout režim napájení Windows
+Deny	Odmítnout
+Done	Hotovo
+Drop files here	Přetáhněte soubory sem
+File	Soubor
+Focus	Soustředění
+Go live or end the stream in OBS	Spustit nebo ukončit vysílání v OBS
+Hide or show the island	Skrýt nebo zobrazit ostrov
+Hide the island	Skrýt ostrov
+Image	Obrázek
+Images	Obrázky
+Link	Odkaz
+Links	Odkazy
+Looking for lyrics…	Hledám text písně…
+Lyrics, fullscreen	Text písně, celá obrazovka
+Mic muted	Mikrofon ztlumen
+Mic on	Mikrofon zapnut
+Mute or unmute the microphone	Ztlumit nebo zapnout mikrofon
+Mute	Ztlumit
+Muted	Ztlumeno
+New reminder	Nová připomínka
+New snippet	Nový úryvek
+Night light	Noční světlo
+No lyrics found for this song.	Text této písně se nenašel.
+No microphone	Žádný mikrofon
+No phones yet. Ones that open the page ask here.	Zatím žádné telefony. Ty, které otevřou stránku, požádají tady.
+No speaker	Žádný reproduktor
+Not found	Nenalezeno
+Nothing copied yet	Zatím nic zkopírováno
+Nothing of this kind	Nic tohoto druhu
+Nothing playing	Nic nehraje
+Nothing to install: your phone's browser opens it.	Nic k instalaci: otevře to prohlížeč v telefonu.
+Nothing yet	Zatím nic
+Notifications and things Brim saves show up here.	Oznámení a to, co Brim uloží, se zobrazí tady.
+Now	Teď
+Off until you turn it on. You allow each phone here.	Vypnuto, dokud to nezapnete. Každý telefon povolujete tady.
+Off	Vyp.
+On battery	Na baterii
+On	Zap.
+Open Brim	Otevřít Brim
+Open or close the card	Otevřít nebo zavřít kartu
+PHONE REMOTE	DÁLKOVÉ OVLÁDÁNÍ TELEFONEM
+Parked here until you need them	Odložené tady, dokud je nebudete potřebovat
+Pick another filter to see the rest.	Vyberte jiný filtr a uvidíte zbytek.
+Pinned	Připnuto
+Play or pause	Přehrát nebo pozastavit
+Play something in any app and it shows up here.	Pusťte něco v jakékoli aplikaci a zobrazí se to tady.
+Plug one in to talk	Připojte jedno a můžete mluvit
+Plugged in	Na síti
+Point your phone's camera at the code to download it.	Namiřte fotoaparát telefonu na kód a stáhněte ho.
+Power	Napájení
+Put a file on the shelf first, then send it.	Nejdřív dejte soubor na polici, pak ho odešlete.
+Quit Brim	Ukončit Brim
+Ready for calls	Připraveno na hovory
+Recent	Nedávné
+Record	Nahrávat
+Remove	Odebrat
+SEND TO PHONE	ODESLAT DO TELEFONU
+Scan with your phone's camera	Naskenujte fotoaparátem telefonu
+Screenshot of every screen, to Pictures and the shelf	Snímek všech obrazovek do Obrázků a na polici
+Screenshot	Snímek obrazovky
+Send to phone	Odeslat do telefonu
+Settings…	Nastavení…
+Shelf	Police
+Show as a list	Zobrazit jako seznam
+Show as cards	Zobrazit jako karty
+Snip	Výstřižek
+Snippets	Úryvky
+Sound on	Zvuk zapnut
+Start or stop recording in OBS	Spustit nebo zastavit nahrávání v OBS
+Start or stop recording the screen	Spustit nebo zastavit nahrávání obrazovky
+Start, pause or resume the focus timer	Spustit, pozastavit nebo obnovit časovač soustředění
+Starting the camera…	Spouštím kameru…
+Stop sharing	Přestat sdílet
+Stop	Zastavit
+Switch to the next sound output	Přepnout na další zvukový výstup
+Test	Vyzkoušet
+Text	Text
+Turn off	Vypnout
+Turn on	Zapnout
+Type an address, like music.youtube.com	Zadejte adresu, třeba music.youtube.com
+Type the text to keep, then Enter	Napište text k uložení a stiskněte Enter
+Your phone, as a remote for this PC	Váš telefon jako dálkové ovládání tohoto PC
+General	Obecné
+Appearance	Vzhled
+Island	Ostrov
+Panels	Panely
+Keys	Klávesy
+About	O aplikaci
+Search settings	Hledat v nastavení
+SETTINGS	NASTAVENÍ
+Results	Výsledky
+Language	Jazyk
+Same as Windows	Jako Windows
+Startup	Spuštění
+Start with Windows	Spouštět s Windows
+Opening	Otevírání
+Open on	Otevřít na
+Last tab	Poslední karta
+Hover delay	Prodleva při najetí
+Slim strip under full windows	Tenký proužek pod okny přes celou obrazovku
+Hidden until hover	Skrytý do najetí
+Reverse scrolling	Obrácené posouvání
+Hide for full-screen apps	Skrýt u aplikací na celou obrazovku
+Draw with the processor	Kreslit procesorem
+Per-app rules	Pravidla pro aplikace
+New rule	Nové pravidlo
+Show	Zobrazit
+Slim	Tenký
+Hide	Skrýt
+Add rule	Přidat pravidlo
+Gamer overlay	Herní překryv
+Over every full-screen app	Nad každou aplikací na celou obrazovku
+Show it everywhere	Zobrazovat všude
+FPS counter	Počítadlo FPS
+Allow…	Povolit…
+Download	Stahování
+Upload	Odesílání
+Clock	Hodiny
+Usage bars	Pruhy využití
+Strip background	Pozadí proužku
+Black	Černé
+Glass	Sklo
+None	Žádné
+When nothing's on	Když nic nehraje
+Nothing	Nic
+Cat	Kočka
+Dog	Pes
+Bunny	Králík
+Data	Data
+Clipboard history	Historie schránky
+Data folder	Složka dat
+Open	Otevřít
+Surface	Povrch
+Glass blur	Rozmazání skla
+Accent	Zvýraznění
+Font	Písmo
+System	Systém
+Music from	Hudba z
+Every app	Každé aplikace
+Only these	Jen těchto
+All but these	Všech kromě těchto
+Apps	Aplikace
+Visualizer	Vizualizace
+Pixels	Pixely
+Bars	Sloupce
+Progress bar	Ukazatel průběhu
+Music background	Pozadí hudby
+Cover	Obal
+Plain	Jednolité
+Lyrics in the pill	Text v pilulce
+Song title in the pill	Název v pilulce
+Motion	Pohyb
+Fluid	Plynulý
+Balanced	Vyvážený
+Battery saver	Úspora baterie
+Animation speed	Rychlost animace
+Relaxed	Pomalá
+Normal	Normální
+Quick	Rychlá
+Corners	Rohy
+Size	Velikost
+Open size	Velikost otevřeného
+Accessibility	Přístupnost
+Reduce motion	Omezit pohyb
+Higher contrast text	Text s vyšším kontrastem
+Keep notices longer	Zobrazovat oznámení déle
+Place	Umístění
+Position	Poloha
+Top	Nahoře
+Left	Vlevo
+Right	Vpravo
+Along the top	Podél horní hrany
+Centre	Uprostřed
+Height on the side	Výška na boku
+Notch	Výřez
+Distance from the edge	Vzdálenost od okraje
+Screen	Obrazovka
+Main	Hlavní
+Pop-ups	Vyskakovací okna
+Notification pop-up	Vyskakovací oznámení
+Pop-up time	Doba zobrazení
+Volume	Hlasitost
+Hide the Windows volume pop-up	Skrýt okno hlasitosti Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock a Scroll Lock
+Brightness, battery and sound output	Jas, baterie a výstup zvuku
+Bluetooth devices	Zařízení Bluetooth
+Live activities	Živé aktivity
+Calls	Hovory
+Downloads	Stahování
+Camera and microphone dots	Tečky kamery a mikrofonu
+Ignore these apps	Ignorovat tyto aplikace
+Tabs	Karty
+Web extensions	Webová rozšíření
+Add an extension	Přidat rozšíření
+Load an unpacked folder	Načíst rozbalenou složku
+Choose folder…	Vybrat složku…
+Choose an unpacked extension	Vybrat rozbalené rozšíření
+Keep	Uchovat
+Forget after	Zapomenout po
+Layout	Rozložení
+Cards	Karty
+List	Seznam
+Clock times	Časy
+Mirror Windows notifications	Zrcadlit oznámení Windows
+Notices from scripts	Oznámení ze skriptů
+Port	Port
+AI agents	AI agenti
+Show AI agents	Zobrazit AI agenty
+Tell me when one finishes	Dát vědět, když skončí
+Disconnect	Odpojit
+Connect	Připojit
+Looking for OBS…	Hledám OBS…
+Connect to OBS	Připojit k OBS
+Use OBS's own settings	Použít nastavení OBS
+Password	Heslo
+Stream chat	Chat streamu
+Twitch channel	Kanál Twitch
+Show new messages on the island	Zobrazovat nové zprávy na ostrově
+Recording and screenshots	Nahrávání a snímky obrazovky
+Export folders	Složky exportu
+Night light warning	Upozornění na noční světlo
+Media info on drop	Info o médiu po upuštění
+Record the microphone	Nahrávat mikrofon
+Record PC sound	Nahrávat zvuk PC
+Recordings	Nahrávky
+Screenshots	Snímky obrazovky
+Day clock	Denní hodiny
+Day clock on the desktop	Denní hodiny na ploše
+Style	Styl
+Classic	Klasický
+Big date	Velké datum
+Stacked words	Skládaná slova
+Outline	Obrys
+Mono time	Mono čas
+Colour	Barva
+Live wallpaper	Živá tapeta
+Play a live wallpaper	Přehrávat živou tapetu
+No video chosen	Není vybráno video
+Video	Video
+Choose a video…	Vybrat video…
+Choose a video	Vybrat video
+Hue	Odstín
+Saturation	Sytost
+Brightness	Jas
+Contrast	Kontrast
+As made	Původní
+Reset	Obnovit
+Widgets tab	Karta Widgety
+Four tiles	Čtyři dlaždice
+Remove one first: the tab holds four	Nejdřív jednu odeberte: karta pojme čtyři
+On the Widgets tab	Na kartě Widgety
+Desk	Plocha
+On the desktop	Na ploše
+Lock desktop widgets	Zamknout widgety na ploše
+Take all widgets off the desktop	Sundat všechny widgety z plochy
+Take all off	Sundat vše
+Countdown	Odpočet
+Summer trip	Letní výlet
+Countdown date	Datum odpočtu
+Sites to watch	Hlídané weby
+Meeting clock	Hodiny schůzky
+Calendar address	Adresa kalendáře
+Ping	Ping
+Prices	Kurzy
+Currencies	Měny
+Photos folder	Složka fotek
+Pictures	Obrázky
+Time	Čas
+Time format	Formát času
+World clock	Světový čas
+Second city	Druhé město
+Third city	Třetí město
+CPU and GPU temperature	Teplota CPU a GPU
+Network speed	Rychlost sítě
+Reminders	Připomínky
+Remind me	Připomeň mi
+Reminder sound	Zvuk připomínky
+Until answered	Do odpovědi
+Once	Jednou
+Weather	Počasí
+Weather look	Vzhled počasí
+Minimal	Minimální
+Colourful	Barevný
+No place yet	Zatím bez místa
+Use my location	Použít mou polohu
+Fahrenheit	Fahrenheit
+Focus timer	Časovač soustředění
+Focus length	Délka soustředění
+Break length	Délka přestávky
+Brim's Alt+Tab	Alt+Tab od Brimu
+Ring	Kruh
+Fan	Vějíř
+Flip 3D	3D listování
+Shortcuts	Zkratky
+Not set	Nenastaveno
+Reset shortcuts	Obnovit zkratky
+Quit	Ukončit
+Search for a city	Hledat město
+Searching…	Hledám…
+Wave	Vlna
+Comet	Kometa
+Song shape	Tvar skladby
+Simple	Jednoduchý
+Hearts	Srdce
+Pure black	Čistě černá
+Pure white	Čistě bílá
+Rosé	Rosé
+Lavender	Levandule
+Peach	Broskev
+Graphite	Grafit
+Acrylic	Akryl
+Sakura	Sakura
+Candy glass	Bonbonové sklo
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Ostrov, jeho vyskakovací okna a toto okno. Změní se hned. Část textu je zatím anglicky, než přibudou překlady.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim se spustí po přihlášení a tiše sedí u okraje obrazovky.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Poslední karta znovu otevře kartu, kde jste skončili. Hudba vždy otevře kartu hudby, nebo widgety, když nic nehraje.
+How long the pointer rests on the island before it opens.	Jak dlouho musí ukazatel zůstat na ostrově, než se otevře.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Když maximalizované okno zakryje obrazovku, ostrov se zmenší na tenkou čáru, aby nikdy nezakryl karty ani panely nástrojů.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Nic na obrazovce, dokud se ukazatel nezastaví tam, kde by byl ostrov; pak se karta otevře jako obvykle. Vyskakovací okna, hovory, nahrávání a stahování se zobrazují dál.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Obrátí kolečko nad ostrovem: seznamy, karty a hlasitost (posouvání na zavřeném ostrově). Pro případ, že ho už obrací aplikace myši.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Hry, videa a prezentace na celou obrazovku dostanou celou obrazovku; ostrov se vrátí, až skončí.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Na černý rámeček kolem ostrova nebo blikání, které obvykle způsobuje ovladač grafické karty. Stojí trochu víc procesoru. Platí od příštího spuštění Brimu: ukončete ho z oznamovací oblasti a otevřete znovu.
+The program's name as Windows shows it in Task Manager, without .exe.	Název programu, jak ho ukazuje Správce úloh, bez .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Co ostrov dělá, když je aplikace v popředí: zobrazí se jako obvykle, čeká jako tenká čára, nebo se skryje.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Ve hrách na celou obrazovku tenký proužek s FPS, CPU, GPU, RAM, stahováním a časem místo skrytí. Nastavte hru na celou obrazovku bez okrajů nebo v okně: přes výhradní celou obrazovku nelze nic kreslit.
+Browsers and videos too, not only games.	Také prohlížeče a videa, nejen hry.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Proužek zobrazovat pořád, i na ploše. Najeďte na něj a karta se otevře jako obvykle.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Počítání snímků hry potřebuje jednorázové svolení: Povolit vás přidá do skupiny Performance Log Users ve Windows, až Windows požádá o souhlas správce.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Pokud jste povolili, odhlaste se z Windows a znovu přihlaste, pak Brim ukončete a znovu otevřete. Do té doby FPS ukazuje pomlčku.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Počítám. Hry kreslené přes Direct3D ukazují snímky za sekundu; ostatní pomlčku.
+Frames per second of the game in front. Turn FPS on below.	Snímky za sekundu hry v popředí. Zapněte FPS níže.
+A thin bar under CPU, GPU and RAM.	Tenký pruh pod CPU, GPU a RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Černé je čitelné nad každou hrou. Sklo zachová povrch ostrova. Žádné nechá jen text.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Bez hudby, časovače nebo nahrávání může ostrov čekat jako tenká čára, nebo mít mazlíčka, který se prochází, sedí, mrká a podřimuje.
+Remove every clip that isn't pinned.	Odebrat vše, co není připnuté.
+Settings, clipboard pictures and the island's log live here.	Tady jsou nastavení, obrázky ze schránky a protokol ostrova.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Barva ostrova a tohoto okna. Sklo, Akryl a Bonbonové sklo rozmazávají to, co je za ostrovem; nedostanou se do snímků obrazovky ani nahrávek, takže nikdy nerozmazávají samy sebe.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Jak jemně průsvitné povrchy rozmazávají to, co je za ostrovem. Níž je ostřejší.
+The dot under the open tab, the visualizer, progress and highlights.	Tečka pod otevřenou kartou, vizualizace, průběh a zvýraznění.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Které přehrávače karta hudby sleduje, aby si ji nevzalo video v prohlížeči nebo hra.
+Names separated by commas, as Windows reports them.	Názvy oddělené čárkami, jak je hlásí Windows.
+What moves on the resting pill while music plays.	Co se hýbe na odpočívající pilulce, když hraje hudba.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Jak karta hudby ukazuje průběh skladby. Vlna se vlní při přehrávání a při pauze se srovná; Pixely se třpytí až k jasné hlavě; Kometa táhne mizící ohon a tepající hlavu; Tvar skladby kreslí skladbu jako řadu sloupců; Jednoduchý je obyčejná čára; Srdce se plní jedno po druhém.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Jemné pruhy v barvách obalu za kartou hudby, nebo jednolitý povrch.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Při přehrávání se v pilulce ukazuje právě zpívaný řádek. Texty jsou z LRCLIB; počítač opouští jen název skladby a interpret.
+Show the song's name between the cover and the visualizer.	Zobrazit název skladby mezi obalem a vizualizací.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Plynulý se otevře s lehkým odpružením při plné obnovovací frekvenci. Vyvážený pruží méně a kreslí 60 snímků za sekundu. Úspora baterie nepruží, kreslí 30 a zpomalí okolní efekty.
+How quickly the island grows open and shrinks back.	Jak rychle se ostrov otevírá a zase zmenšuje.
+From square to fully round. The pill and the open card both follow it.	Od hranatého po úplně kulatý. Pilulka i otevřená karta se řídí tímto.
+The pill, the card, this window and all their text scale together.	Pilulka, karta, toto okno a všechen jejich text se škálují spolu.
+How big the card is when the island opens. The resting pill keeps its size.	Jak velká je karta po otevření ostrova. Odpočívající pilulka si drží velikost.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Žádné odpružení při otevírání a zavírání ostrova a nic nepulzuje, neplyne ani netřpytí. Zapnuto také, když jsou animační efekty Windows vypnuté.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Vedlejší text je na ostrově a tady jasnější. Zapnuto také s kontrastním motivem Windows.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Vyskakovací okna, oznámení a další zprávy zůstanou na ostrově dvakrát déle, aby byl čas je přečíst.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Nahoře uprostřed, nebo svisle u levého či pravého okraje obrazovky, odkud se otevírá do strany do stejné karty.
+Where on the top edge the island sits.	Kde na horní hraně ostrov sedí.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Od horního okraje obrazovky po dolní. Střed nepřekáží Startu, tlačítkům zavřít ani přichytávání oken v rozích.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Nahoře přiléhá k okraji obrazovky jako výřez, rovný nahoře se zaoblenými rameny, místo plovoucí pilulky.
+Space between the screen's edge and the island.	Mezera mezi okrajem obrazovky a ostrovem.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Obrazovka, na které ostrov je. Každá obrazovka dá ostrov na každou z nich; aplikace přes celou obrazovku schová jen ten na své obrazovce. Odpojená obrazovka ho předá hlavní.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Nová oznámení a to, co Brim uloží, se na chvíli ukážou na zavřeném ostrově. Zastavte na něm ukazatel a otevřou se.
+How long a pop-up stays.	Jak dlouho vyskakovací okno zůstane.
+Show the volume on the island when it changes.	Ukázat hlasitost na ostrově, když se změní.
+Brim takes the volume keys itself, so only the island shows the change.	Brim si klávesy hlasitosti bere sám, takže změnu ukazuje jen ostrov.
+Show when they turn on or off.	Ukázat, když se zapnou nebo vypnou.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Ukázat jas, když se změní, když se počítač připojí či odpojí od napájení nebo dochází baterie, a které reproduktory či sluchátka teď hrají.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Připojení a odpojení, s nabitím, u zařízení, která ho hlásí Windows.
+While another app uses the microphone, the island shows it with a call timer.	Když jiná aplikace používá mikrofon, ostrov to ukáže s časovačem hovoru.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Když prohlížeč stahuje do složky Stažené soubory, ostrov ukáže soubor a dosavadní velikost, a pak řekne, kdy je hotovo.
+A green dot while another app uses the camera, an orange one for the microphone.	Zelená tečka, když jiná aplikace používá kameru, oranžová pro mikrofon.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Aplikace, které drží mikrofon nebo kameru otevřené na pozadí, podle názvu a oddělené čárkami, aby tečku rozsvítilo jen skutečné použití.
+What's playing in any app, with controls.	Co hraje v kterékoli aplikaci, s ovládáním.
+Your sites in a small browser under the island, signed in.	Vaše weby v malém prohlížeči pod ostrovem, přihlášené.
+What the island has announced, newest first.	Co ostrov oznámil, nejnovější první.
+A shelf for files, and Send to phone.	Police na soubory a Poslat do telefonu.
+What you copied, ready to copy again.	Co jste zkopírovali, připravené ke zkopírování znovu.
+Today, a focus timer, weather and system stats.	Dnešek, časovač soustředění, počasí a stav systému.
+Brightness, volume, radios and power mode.	Jas, hlasitost, bezdrátová připojení a režim napájení.
+Screenshot, snip, record, and six favourites.	Snímek obrazovky, výřez, nahrávání a šest oblíbených.
+Your phone as a touchpad and remote.	Váš telefon jako touchpad a dálkové ovládání.
+Mic mute, devices and a camera mirror.	Ztlumení mikrofonu, zařízení a zrcadlo kamery.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Vložte jeho odkaz z Chrome Web Store nebo doplňků Edge a na stránce, která se otevře, stiskněte Přidat. Nejlépe se hodí blokátory reklam a Dark Reader: okna webů nemají panel nástrojů.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	To není odkaz z Chrome Web Store ani doplňků Edge na stránku rozšíření.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Složka s manifest.json, pro rozšíření, které není v obchodě, nebo které vytváříte. Načte se při dalším otevření okna webu.
+How many clips to keep. Pinned clips don't count and never expire.	Kolik položek uchovat. Připnuté se nepočítají a nikdy nevyprší.
+Clips older than this are dropped.	Starší položky se zahodí.
+Cards in a row, or a compact list.	Karty v řadě, nebo kompaktní seznam.
+Copy Windows notifications into the island and its Notifications tab.	Kopírovat oznámení Windows na ostrov a do jeho karty Oznámení.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Oznámení ukazují čas příchodu, např. 14:05, místo toho, jak je to dávno.
+Takes effect when Brim next starts.	Platí od příštího spuštění Brimu.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Programovací agenti na ostrově: pilulka ukazuje jednoho při práci a oznámení řekne, když vás někdo potřebuje. Claude Code se připojí níže; váš vlastní nástroj může posílat vstup hooku na /agent na portu oznámení a představit se v hlavičce X-Agent.
+A notice when an agent ends its turn, not only when it needs you.	Oznámení, když agent dokončí tah, nejen když vás potřebuje.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Připojeno: hooky Brimu jsou v nastavení Claude Code. Odpojit odebere jen je.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Přidá do nastavení Claude Code hooky, které Brimu říkají, co dělá. Nejdřív se uloží kopie souboru.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC nebo LIVE s časem a scénou v pilulce a zkratky (v Klávesách) pro start a stop. V OBS zaškrtněte Nástroje → Nastavení serveru WebSocket → Povolit server WebSocket.
+On: the port and password are read from OBS on this PC. Off: type them below.	Zapnuto: port a heslo se načtou z OBS na tomto počítači. Vypnuto: zadejte je níže.
+OBS's WebSocket port, 4455 unless changed.	Port WebSocket v OBS, 4455, pokud nebyl změněn.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Nechte prázdné, pokud je v OBS ověřování vypnuté. Uloženo na tomto počítači v nastavení Brimu.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Název kanálu nebo jeho odkaz twitch.tv. Jen ke čtení, bez přihlášení: nic nelze odeslat.
+Each new message shows for a few seconds while the island is closed.	Každá nová zpráva se na pár sekund ukáže, když je ostrov zavřený.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Kam váš editor zapisuje rendery, oddělené středníky. Soubor, který tam roste, se na ostrově ukáže jako stahování a vyskakovací okno řekne, kdy je hotový.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Když je v popředí Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita nebo Blender a noční světlo je zapnuté, ostrov to řekne, s tlačítkem, které ho vypne.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Upusťte na polici jednu fotku nebo video a ostrov řekne rozměry, délku a velikost souboru.
+Your voice goes into screen recordings.	Váš hlas jde do nahrávek obrazovky.
+What the PC plays goes into screen recordings too.	Co počítač hraje, jde také do nahrávek obrazovky.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	Den, datum a čas velkými písmeny na tapetě, pod všemi okny. Přetažením přesunete; posouváním na nich změníte velikost.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Klasický proloží den v týdnu velkými písmeny. Velké datum zvětší číslo dne a zbytek dá vedle. Skládaná slova dají dni, datu a času každému řádek. Obrys kreslí den dutými písmeny. Mono čas ukazuje čas velkými stejnoměrnými číslicemi. Kliknutím pravým tlačítkem na hodiny na ploše se sem vrátíte.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Vyberte kdekoli na kole: střed je bílý. Pruh pod ním vede od černé po plný jas.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Vaše vlastní video hraje za ikonami plochy na hlavní obrazovce. Pozastaví se, když okno zakryje plochu nebo je v popředí hra, a vrátí paměť po minutě, kdy ho nikdo nemohl vidět.
+Off.	Vypnuto.
+Choose a video to start.	Vyberte video a začněte.
+Turns every colour around the colour wheel: 180 makes blue orange.	Otočí každou barvu po barevném kole: 180 udělá z modré oranžovou.
+Less colour to the left, more to the right. 100 is the video as made.	Méně barvy vlevo, víc vpravo. 100 je video jako v originále.
+Darker below 0, lighter above it.	Tmavší pod 0, světlejší nad ní.
+100 is the video as made.	100 je video jako v originále.
+All four back to the video's own colours.	Všechny čtyři zpět na vlastní barvy videa.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Připnuté dlaždice a denní hodiny zůstanou na místě; přetahování nic nedělá. Pravým kliknutím na připnutou dlaždici ji sundáte z plochy.
+The tiles leave the desktop; they stay on the Widgets tab.	Dlaždice opustí plochu; na kartě Widgety zůstanou.
+What the Countdown widget counts down to: a trip, an exam, a launch.	K čemu odpočítává widget Odpočet: výlet, zkouška, spuštění.
+The day it counts to, written year-month-day, like 2026-12-25.	Den, ke kterému počítá, zapsaný rok-měsíc-den, např. 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Až tři, oddělené čárkami. Widget Kontrola webu se každou minutu ptá, jestli běží; posílá se jen adresa, jako při každé návštěvě.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	V hovoru, který se překrývá s událostí v tom kalendáři, pilulka ukazuje, kolik schůzce zbývá.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Pro widget Další na řadě: soukromá adresa .ics, kterou dává váš kalendář (Google: Nastavení → váš kalendář → Tajná adresa ve formátu iCal). Zůstává na tomto počítači a čte se každých 15 minut.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Co měří widget Ping: název nebo adresu, s :portem pro herní server. Prázdné použije Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Až tři symboly pro widget Kurzy: akcie (AAPL), mince (BTC), měnové páry (EURUSD) nebo indexy (^GSPC). Přidejte cenu a dozvíte se, když ji kurz překročí: BTC>70000 nebo AAPL<180. Čte se z Yahoo Finance každé dvě minuty, když je widget vidět, nebo stále, je-li nastaven alarm.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Kde widget Fotky hledá obrázky, včetně podsložek. Prázdné použije složku Obrázky; nic neopustí tento počítač.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Systém se řídí místním nastavením Windows. Řídí se tím všechny hodiny v Brimu: ostrov, widgety, denní hodiny a připomínky.
+A city the Clock widget shows under your own time.	Město, které widget Hodiny ukazuje pod vaším časem.
+With two or three cities the Clock widget lists them beside your time.	Se dvěma nebo třemi městy je widget Hodiny vypíše vedle vašeho času.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Ukazuje se ve Stavu systému, když ji počítač hlásí: CPU z tepelných zón Windows, GPU z ovladače NVIDIA.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabajty za sekundu, jak je ukazuje stahování, nebo megabity, jak je používají testy rychlosti a tarify.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Když se ozve, ostrov ji ukáže s Odložit a Hotovo. Dokud neodpovíte, zvoní každých 15 sekund nejvýš minutu.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Minimální sedí na dlaždici jako ostatní; Barevný vybarví dlaždici barvami oblohy.
+Show temperatures in °F instead of °C.	Zobrazovat teploty ve °F místo °C.
+Minutes of work per round.	Minuty práce za kolo.
+Minutes of rest after each round.	Minuty odpočinku po každém kole.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab ukazuje vaše okna ve stylu níže, vybrané vpředu. Tab nebo šipky jdou dál, puštěním Alt přepnete, Esc zůstane, kde jste, nebo klikněte na okno. Vypnuto: přepínač Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Kruh otáčí okna dokola. Vějíř je rozloží jako karty v ruce. 3D listování je naskládá nakloněná a listuje jimi.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Stiskněte nové klávesy, s Ctrl nebo Alt. Esc zruší, Backspace ji smaže.
+Not set. Click to give it a shortcut.	Nenastaveno. Kliknutím přiřadíte zkratku.
+Another app already uses this shortcut. Click it to pick another.	Tuto zkratku už používá jiná aplikace. Klikněte a vyberte jinou.
+Click the keys to change them.	Kliknutím na klávesy je změníte.
+Put every shortcut back to how Brim came.	Vrátit všechny zkratky, jak přišly s Brimem.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Ostrov po najetí pro okraj obrazovky Windows: hudba, web, oznámení, soubory, schránka, widgety, rychlé ovládání, spouštěč a kontrola před hovorem. Napsáno v Rustu.
+Close the island until you start Brim again.	Zavřít ostrov, dokud znovu nespustíte Brim.
+Preview. Changes apply to the island right away.	Náhled. Změny platí pro ostrov hned.
+Today	Dnes
+The date, the week number and this week.	Datum, číslo týdne a tento týden.
+A Pomodoro timer you start on the island.	Časovač Pomodoro, který spustíte na ostrově.
+Now, and today's high and low.	Teď a dnešní maximum a minimum.
+System stats	Stav systému
+CPU, GPU and memory as they move.	CPU, GPU a paměť v pohybu.
+The time in big digits, with the day.	Čas velkými číslicemi, se dnem.
+Analog clock	Ručičkové hodiny
+A plain clock face with two hands.	Prostý ciferník se dvěma ručičkami.
+To do	Úkoly
+A short list you tick off.	Krátký seznam k odškrtávání.
+Note	Poznámka
+A sticky note. Click it to write.	Lepicí lístek. Klikněte a pište.
+Days left until a date you set.	Dny zbývající do zvoleného data.
+Progress	Průběh
+How much of today, the week, the month and the year has gone.	Kolik uplynulo z dneška, týdne, měsíce a roku.
+Battery	Baterie
+This PC's charge and whether it's plugged in.	Nabití tohoto PC a zda je v zásuvce.
+Sun and moon	Slunce a měsíc
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Východ, západ, délka dne a dnešní měsíc, pro vaše místo počasí.
+Music cover	Obal hudby
+The song playing as its cover, with play and skip.	Hraná skladba jako obal, s přehráním a přeskočením.
+Photos	Fotky
+Your pictures, a new one every half minute.	Vaše obrázky, nový každou půlminutu.
+Plain weather	Počasí slovy
+The temperature, the sky and today's high and low, in words.	Teplota, obloha a dnešní maximum a minimum, slovy.
+The weekday in spaced capitals, with the date and time.	Den v týdnu proloženými verzálkami, s datem a časem.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Až tři akcie, mince nebo měnové páry a jejich dnešní pohyb.
+Batteries	Baterie zařízení
+This PC, headphones, mouse and more: whatever reports its charge.	Toto PC, sluchátka, myš a další: vše, co hlásí nabití.
+Play time	Herní čas
+How long you've played full-screen games today, counted on your PC only.	Jak dlouho jste dnes hráli hry na celou obrazovku, počítáno jen na vašem PC.
+Up next	Další
+What's left on today's calendar, from a calendar address you add.	Co zbývá v dnešním kalendáři, z adresy kalendáře, kterou přidáte.
+Screen time	Čas u obrazovky
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Jak dlouho jste dnes používali toto PC a nejpoužívanější aplikace. Počítáno zde, uloženo zde.
+Currency rates	Směnné kurzy
+Up to three exchange rates you pick, updated daily.	Až tři vybrané směnné kurzy, aktualizované denně.
+Spinning record	Točící se deska
+The song playing as a record that turns while it plays.	Hraná skladba jako deska, která se točí, dokud hraje.
+Calculator	Kalkulačka
+Type a sum; Enter keeps the answer to go on from.	Napište příklad; Enter ponechá výsledek pro další počítání.
+How quickly the internet answers, and the last two minutes.	Jak rychle internet odpovídá a poslední dvě minuty.
+Website check	Kontrola webu
+Whether a site you set is up, and how fast it answers.	Zda zvolený web běží a jak rychle odpovídá.
+Air quality	Kvalita ovzduší
+The European air quality index and fine dust, for your weather place.	Evropský index kvality ovzduší a jemný prach, pro vaše místo počasí.
+Offline	Offline
+Nothing here reports a charge	Nic tu nehlásí nabití
+No games yet	Zatím žádné hry
+Counting from now	Počítá se od teď
+All day	Celý den
+same time	stejný čas
+New moon	Nov
+Waxing crescent	Dorůstající srpek
+First quarter	První čtvrť
+Waxing gibbous	Dorůstající měsíc
+Full moon	Úplněk
+Waning gibbous	Couvající měsíc
+Last quarter	Poslední čtvrť
+Waning crescent	Couvající srpek
+Set sites in Settings → Widgets	Nastavte weby v Nastavení → Widgety
+Checking…	Kontroluji…
+Down	Nedostupné
+Pick a weather place first	Nejprve zvolte místo počasí
+Reading…	Čtu…
+Something to do, then Enter	Něco na práci, pak Enter
+Nothing yet. Press + to add.	Zatím nic. Stiskněte + pro přidání.
+A note. Click to write.	Poznámka. Klikněte a pište.
+Set what and when in Settings → Widgets.	Nastavte co a kdy v Nastavení → Widgety.
+day to go	den zbývá
+days to go	dní zbývá
+days since	dní od
+Set a weather place for sunrise and sunset.	Nastavte místo počasí pro východ a západ slunce.
+The sun doesn't set or rise today	Slunce dnes nezapadá nebo nevychází
+Pick a weather place in Settings → Widgets	Zvolte místo počasí v Nastavení → Widgety
+Getting the weather…	Načítám počasí…
+Add a calendar address in Settings → Widgets	Přidejte adresu kalendáře v Nastavení → Widgety
+Reading your calendar…	Čtu váš kalendář…
+Nothing else today	Dnes už nic
+Add symbols in Settings → Widgets	Přidejte symboly v Nastavení → Widgety
+Fetching…	Načítám…
+Rates	Kurzy
+Pick currencies in Settings → Widgets	Zvolte měny v Nastavení → Widgety
+No pictures found yet	Zatím nenalezeny žádné obrázky
+Day	Den
+Week	Týden
+Month	Měsíc
+Year	Rok
+This PC	Toto PC
+No battery: this PC runs on mains power.	Bez baterie: toto PC běží ze sítě.
+Charging	Nabíjí se
+MONDAY	PONDĚLÍ
+TUESDAY	ÚTERÝ
+WEDNESDAY	STŘEDA
+THURSDAY	ČTVRTEK
+FRIDAY	PÁTEK
+SATURDAY	SOBOTA
+SUNDAY	NEDĚLE
+Monday	Pondělí
+Tuesday	Úterý
+Wednesday	Středa
+Thursday	Čtvrtek
+Friday	Pátek
+Saturday	Sobota
+Sunday	Neděle
+January	Leden
+February	Únor
+March	Březen
+April	Duben
+May	Květen
+June	Červen
+July	Červenec
+August	Srpen
+September	Září
+October	Říjen
+November	Listopad
+December	Prosinec
+MON	PO
+TUE	ÚT
+WED	ST
+THU	ČT
+FRI	PÁ
+SAT	SO
+SUN	NE
+JANUARY	LEDEN
+FEBRUARY	ÚNOR
+MARCH	BŘEZEN
+APRIL	DUBEN
+MAY	KVĚTEN
+JUNE	ČERVEN
+JULY	ČERVENEC
+AUGUST	SRPEN
+SEPTEMBER	ZÁŘÍ
+OCTOBER	ŘÍJEN
+NOVEMBER	LISTOPAD
+DECEMBER	PROSINEC
+JAN	LED
+FEB	ÚNO
+MAR	BŘE
+APR	DUB
+JUN	ČVN
+JUL	ČVC
+AUG	SRP
+SEP	ZÁŘ
+OCT	ŘÍJ
+NOV	LIS
+DEC	PRO
+Clear sky	Jasno
+Partly cloudy	Polojasno
+Cloudy	Oblačno
+Fog	Mlha
+Drizzle	Mrholení
+Rain	Déšť
+Snow	Sníh
+Showers	Přeháňky
+Thunderstorm	Bouřka
+Nothing set. Type what and when, then Enter.	Nic nenastaveno. Napište co a kdy, pak Enter.
+In 10 min	Za 10 min
+In an hour	Za hodinu
+Tomorrow 9:00	Zítra 9:00
+Double-click to reset	Poklepáním vynulujete
+Break	Přestávka
+Pick a place	Zvolte místo
+Needs you	Potřebuje vás
+On a call	Probíhá hovor
+Snooze	Odložit
+Remind me again in 10 minutes	Připomenout za 10 minut
+Battery low	Slabá baterie
+Couldn't read the screen	Obrazovku nelze přečíst
+Screenshot saved	Snímek obrazovky uložen
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	ZAP
+OFF	VYP
+Focus session done	Soustředění dokončeno
+Break's over	Přestávka skončila
+Ready for another round	Připraveno na další kolo
+Reminder	Připomínka
+Recording saved	Nahrávka uložena
+Sent to your phone	Odesláno do telefonu
+{} chars	{} znaků
+{} and {} more	{} a {} další
+Picture {}×{}	Obrázek {}×{}
+{} asks to join	{} žádá o připojení
+and {} more	a {} další
+Downloaded {}×	Staženo {}×
+Stop  {}	Zastavit  {}
+peak {} ms	špička {} ms
+Down · {}	Nedostupné · {}
+Answers {}	Odpovídá {}
+{}h {}m of daylight	{} h {} min světla
+Today {}° to {}°	Dnes {}° až {}°
+{}h {}m left	Zbývá {} h {} min
+{} min left	Zbývá {} min
+{}: drop outside to pin	{}: pusťte venku pro připnutí
+{} h {} min	{} h {} min
+{} min	{} min
+Next: {}, in {}	Další: {}, za {}
+in {} h {} min	za {} h {} min
+in {} min	za {} min
+{} min, then back to it	{} min, pak zpět do práce
+{} + {} min	{} + {} min
+Week {}	Týden {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Kamera není k dispozici: {}. Zkontrolujte Nastavení Windows > Ochrana osobních údajů a zabezpečení > Kamera.
+Can't reach Twitch: {}	Nelze se spojit s Twitchem: {}
+Port {} is busy: {}	Port {} je obsazený: {}
+Windows wouldn't start counting (error {}).	Windows nezačal počítat (chyba {}).
+{} copied	{} zkopírováno
+Power mode: {}	Režim napájení: {}
+{} needs you	{} vás potřebuje
+{} is done	{} je hotovo
+Night light is on: colours in {} look warmer than they are	Noční osvětlení je zapnuté: barvy v {} vypadají teplejší, než jsou
+{} connected · {}%	{} připojeno · {} %
+{} disconnected	{} odpojeno
+Downloaded {}	Staženo {}
+Finished {}	Dokončeno {}
+{} minute break	{} min přestávka
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows této aplikaci odepřel přístup k oznámením ({}). Windows sdílí oznámení jen s balenými (MSIX) aplikacemi.
+OBS didn't answer: {}	OBS neodpovídá: {}
+OBS closed the connection: {}	OBS zavřel spojení: {}
+No rate for {}	Žádný kurz pro {}
+The feed answered {}	Zdroj odpověděl {}
+No price for {}	Žádná cena pro {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Názvy oddělené čárkami. Právě hraje: {}.
+{}. Restart Brim once it's free.	{}. Až bude volný, spusťte Brim znovu.
+Connected{}.	Připojeno{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	Vybráno {} ze 4. Kliknutím na číslo odeberete, + přidá; zobrazí se v pořadí přidání. Plocha připne dlaždici na plochu pod okna; přetažením ji tam přesunete.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Předpovědi jsou z Open-Meteo; tento počítač opouští jen místo.
+Version {}	Verze {}
+Can't play this video: {}	Toto video nelze přehrát: {}
+Location unavailable: {}	Poloha není k dispozici: {}
+Performance	Výkon
+Every screen	Každá obrazovka
+Screen {} · {} × {}	Obrazovka {} · {} × {}
+Taskbar	Hlavní panel
+System tray	Oznamovací oblast
+Choose which icons show	Vybrat zobrazené ikony
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Ikony u hodin vybírá Windows: zapněte či vypněte je v části Další ikony na hlavním panelu v jeho nastavení.
+Open Windows settings	Otevřít nastavení Windows
+Windows' taskbar	Hlavní panel Windows
+Hide the taskbar	Skrýt hlavní panel
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Odstraní hlavní panel Windows ze všech obrazovek, aby okna měla plnou výšku. Klávesa Windows dál otevírá Start a ozubené kolo na otevřeném ostrově otevře toto nastavení. Vrátí se, jak byl, když tuto volbu vypnete nebo ukončíte Brim.
+Auto-hide it while the island is on a side	Automaticky skrývat, když je ostrov na boku
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	S ostrovem vlevo nebo vpravo se hlavní panel schová, dokud nedotlačíte ukazatel k dolnímu okraji.
+Brim's taskbar	Hlavní panel Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Výřez podél dolního okraje hlavní obrazovky místo hlavního panelu Windows, ve vzhledu ostrova: Start, připnuté a otevřené aplikace a hodiny. Pravým kliknutím aplikaci připnete. Hlavní panel Windows se vrátí, jak byl, když tuto volbu vypnete nebo ukončíte Brim.
+Bar style	Styl panelu
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Výřez visí z dolního okraje, jako ostrov visí z horního. Pilulka se vznáší těsně nad okrajem, zaoblená jako odpočívající ostrov.
+Pill	Pilulka
+Start	Start
+Play	Přehrát
+Pause	Pozastavit
+Quick settings	Rychlé nastavení
+Brim's Start	Start Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Tlačítko Start a klávesa Windows otevřou vlastní Start Brim ve vzhledu ostrova: připnuté aplikace, všechny aplikace, hledání a napájení. Pravým kliknutím aplikaci připnete. Vypnuto: Start Windows se otevře jako obvykle.
+Search apps	Hledat aplikace
+All apps	Všechny aplikace
+Right-click an app to pin it.	Pravým kliknutím aplikaci připnete.
+No apps found	Žádné aplikace nenalezeny
+Loading…	Načítání…
+Lock	Zamknout
+Sleep	Režim spánku
+Restart	Restartovat
+Shut down	Vypnout
+Dock effect	Efekt Docku
+Icons grow as the pointer passes over them and push their neighbours aside.	Ikony se pod ukazatelem zvětšují a odsouvají sousední ikony.
+Dock size	Velikost Docku
+How big the icon right under the pointer gets.	Jak velká bude ikona přímo pod ukazatelem.
+Windows key + number	Klávesa Windows + číslo
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 až Win+9 a Win+0 přenesou do popředí aplikaci na tom místě hlavního panelu Brim, jako u panelu Windows. Vypněte, pokud tyto klávesy používá jiný program; pak půjdou do Windows nebo do toho programu.
+Hide over maximized windows	Skrýt u maximalizovaných oken
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Maximalizovaná okna a okna na celou obrazovku dostanou celou obrazovku a hlavní panel Brim ustoupí, dokud je takové okno vpředu. Dotlačte ukazatel k dolnímu okraji a panel se vrátí. Vypnuto: okna končí nad panelem.
+Pin to taskbar	Připnout na hlavní panel
+Unpin from taskbar	Odepnout z hlavního panelu
+Close window	Zavřít okno
+Close all windows	Zavřít všechna okna
+Window previews	Náhledy oken
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Podržte ukazatel na aplikaci a uvidíte živě každé její okno s názvem. Kliknutím okno přenesete do popředí, jeho X ho zavře. Kliknutí na aplikaci s více okny je ukáže k výběru. Vypnuto: popisek uvede název aplikace a kliknutí přejde na její další okno.
+On every screen	Na každé obrazovce
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Hlavní panel u dolního okraje každé obrazovky se Startem, aplikacemi, skladbou, časovačem, rychlým nastavením a hodinami.
+Each screen's own apps	Vlastní aplikace každé obrazovky
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Každý panel ukazuje aplikace otevřené na své obrazovce, připnuté na všech, a aplikace spuštěná z panelu se otevře na jeho obrazovce. Vypnuto: každý panel ukazuje všechny aplikace.
+Bottom	Dole
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Podél dolního okraje obrazovky, nebo jejího levého či pravého okraje. Na straně ostrova se ostrov přesune nahoru, aby se nepotkaly.
+Show every tray icon	Zobrazit všechny ikony oznamovací oblasti
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Všechny ikony oznamovací oblasti jsou na panelu Brim, žádná za šipkou.
+Show hidden icons	Zobrazit skryté ikony

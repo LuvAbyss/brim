@@ -1,0 +1,769 @@
+Music	Música
+Web	Web
+Notifications	Notificações
+Files	Arquivos
+Clipboard	Área de transferência
+Widgets	Widgets
+Controls	Controles
+Launcher	Inicializador
+Phone	Celular
+Call	Chamada
+A touchpad, media keys and a slide clicker.	Touchpad, teclas de mídia e passador de slides.
+Add a site	Adicionar site
+Add a site: any page, signed in, one click away.	Adicionar site: qualquer página, já conectado, a um clique.
+Add files to the shelf	Colocar arquivos na prateleira
+Add files	Adicionar arquivos
+Add	Adicionar
+All	Todos
+Allow	Permitir
+Both need the same Wi-Fi.	Os dois precisam estar na mesma Wi-Fi.
+Can't send right now	Não dá para enviar agora
+Check camera	Testar câmera
+Check your mic and speaker before you join.	Confira o microfone e o alto-falante antes de entrar.
+Choose an app, file or folder	Escolha um app, arquivo ou pasta
+Choose in Windows sound settings	Escolher nas configurações de som do Windows
+Clear all but pinned	Limpar tudo menos os fixados
+Clear	Limpar
+Click to mute	Clique para silenciar
+Click to open. Right-click to remove.	Clique para abrir. Clique com o botão direito para remover.
+Click to unmute	Clique para ativar o som
+Copied	Copiado
+Copy text, links, files or pictures and they line up here.	Copie textos, links, arquivos ou imagens e eles se alinham aqui.
+Copy the colour under the pointer	Copiar a cor sob o ponteiro
+Cycle the Windows power mode	Alternar o modo de energia do Windows
+Deny	Recusar
+Done	Pronto
+Drop files here	Solte arquivos aqui
+File	Arquivo
+Focus	Foco
+Go live or end the stream in OBS	Iniciar ou encerrar a transmissão no OBS
+Hide or show the island	Ocultar ou mostrar a ilha
+Hide the island	Ocultar a ilha
+Image	Imagem
+Images	Imagens
+Link	Link
+Links	Links
+Looking for lyrics…	Procurando a letra…
+Lyrics, fullscreen	Letra, tela cheia
+Mic muted	Microfone mudo
+Mic on	Microfone ligado
+Mute or unmute the microphone	Silenciar ou ativar o microfone
+Mute	Silenciar
+Muted	Silenciado
+New reminder	Novo lembrete
+New snippet	Novo trecho
+Night light	Luz noturna
+No lyrics found for this song.	Nenhuma letra encontrada para esta música.
+No microphone	Sem microfone
+No phones yet. Ones that open the page ask here.	Nenhum celular ainda. Os que abrirem a página pedem aqui.
+No speaker	Sem alto-falante
+Not found	Não encontrado
+Nothing copied yet	Nada copiado ainda
+Nothing of this kind	Nada deste tipo
+Nothing playing	Nada tocando
+Nothing to install: your phone's browser opens it.	Nada para instalar: o navegador do celular abre.
+Nothing yet	Nada ainda
+Notifications and things Brim saves show up here.	Notificações e o que o Brim guarda aparecem aqui.
+Now	Agora
+Off until you turn it on. You allow each phone here.	Desligado até você ligar. Você permite cada celular aqui.
+Off	Desligado
+On battery	Na bateria
+On	Ligado
+Open Brim	Abrir o Brim
+Open or close the card	Abrir ou fechar o cartão
+PHONE REMOTE	CONTROLE PELO CELULAR
+Parked here until you need them	Guardados aqui até você precisar
+Pick another filter to see the rest.	Escolha outro filtro para ver o resto.
+Pinned	Fixado
+Play or pause	Tocar ou pausar
+Play something in any app and it shows up here.	Toque algo em qualquer app e aparece aqui.
+Plug one in to talk	Conecte um para falar
+Plugged in	Na tomada
+Point your phone's camera at the code to download it.	Aponte a câmera do celular para o código para baixar.
+Power	Energia
+Put a file on the shelf first, then send it.	Coloque um arquivo na prateleira primeiro e depois envie.
+Quit Brim	Sair do Brim
+Ready for calls	Pronto para chamadas
+Recent	Recentes
+Record	Gravar
+Remove	Remover
+SEND TO PHONE	ENVIAR PARA O CELULAR
+Scan with your phone's camera	Escaneie com a câmera do celular
+Screenshot of every screen, to Pictures and the shelf	Captura de todas as telas, em Imagens e na prateleira
+Screenshot	Captura de tela
+Send to phone	Enviar para o celular
+Settings…	Configurações…
+Shelf	Prateleira
+Show as a list	Mostrar como lista
+Show as cards	Mostrar como cartões
+Snip	Recorte
+Snippets	Trechos
+Sound on	Som ligado
+Start or stop recording in OBS	Iniciar ou parar a gravação no OBS
+Start or stop recording the screen	Iniciar ou parar a gravação da tela
+Start, pause or resume the focus timer	Iniciar, pausar ou retomar o timer de foco
+Starting the camera…	Ligando a câmera…
+Stop sharing	Parar de compartilhar
+Stop	Parar
+Switch to the next sound output	Mudar para a próxima saída de som
+Test	Testar
+Text	Texto
+Turn off	Desligar
+Turn on	Ligar
+Type an address, like music.youtube.com	Digite um endereço, como music.youtube.com
+Type the text to keep, then Enter	Digite o texto a guardar e tecle Enter
+Your phone, as a remote for this PC	Seu celular, como controle deste PC
+General	Geral
+Appearance	Aparência
+Island	Ilha
+Panels	Painéis
+Keys	Teclas
+About	Sobre
+Search settings	Pesquisar configurações
+SETTINGS	CONFIGURAÇÕES
+Results	Resultados
+Language	Idioma
+Same as Windows	Igual ao Windows
+Startup	Inicialização
+Start with Windows	Iniciar com o Windows
+Opening	Ao abrir
+Open on	Abrir em
+Last tab	Última aba
+Hover delay	Atraso ao passar o mouse
+Slim strip under full windows	Faixa fina sob janelas cheias
+Hidden until hover	Oculta até passar o mouse
+Reverse scrolling	Rolagem invertida
+Hide for full-screen apps	Ocultar em apps de tela cheia
+Draw with the processor	Desenhar com o processador
+Per-app rules	Regras por app
+New rule	Nova regra
+Show	Mostrar
+Slim	Fina
+Hide	Ocultar
+Add rule	Adicionar regra
+Gamer overlay	Overlay de jogos
+Over every full-screen app	Sobre qualquer app em tela cheia
+Show it everywhere	Mostrar em todo lugar
+FPS counter	Contador de FPS
+Allow…	Permitir…
+Download	Download
+Upload	Upload
+Clock	Relógio
+Usage bars	Barras de uso
+Strip background	Fundo da faixa
+Black	Preto
+Glass	Vidro
+None	Nenhum
+When nothing's on	Quando nada está ativo
+Nothing	Nada
+Cat	Gato
+Dog	Cachorro
+Bunny	Coelho
+Data	Dados
+Clipboard history	Histórico da área de transferência
+Data folder	Pasta de dados
+Open	Abrir
+Surface	Superfície
+Glass blur	Desfoque do vidro
+Accent	Destaque
+Font	Fonte
+System	Sistema
+Music from	Música de
+Every app	Todos os apps
+Only these	Só estes
+All but these	Todos menos estes
+Apps	Apps
+Visualizer	Visualizador
+Pixels	Pixels
+Bars	Barras
+Progress bar	Barra de progresso
+Music background	Fundo da música
+Cover	Capa
+Plain	Liso
+Lyrics in the pill	Letra na pílula
+Song title in the pill	Título na pílula
+Motion	Movimento
+Fluid	Fluido
+Balanced	Equilibrado
+Battery saver	Economia de bateria
+Animation speed	Velocidade da animação
+Relaxed	Tranquila
+Normal	Normal
+Quick	Rápida
+Corners	Cantos
+Size	Tamanho
+Open size	Tamanho aberto
+Accessibility	Acessibilidade
+Reduce motion	Reduzir movimento
+Higher contrast text	Texto com mais contraste
+Keep notices longer	Manter avisos por mais tempo
+Place	Local
+Position	Posição
+Top	Topo
+Left	Esquerda
+Right	Direita
+Along the top	Ao longo do topo
+Centre	Centro
+Height on the side	Altura na lateral
+Notch	Entalhe
+Distance from the edge	Distância da borda
+Screen	Tela
+Main	Principal
+Pop-ups	Pop-ups
+Notification pop-up	Pop-up de notificação
+Pop-up time	Duração do pop-up
+Volume	Volume
+Hide the Windows volume pop-up	Ocultar o pop-up de volume do Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock e Scroll Lock
+Brightness, battery and sound output	Brilho, bateria e saída de som
+Bluetooth devices	Dispositivos Bluetooth
+Live activities	Atividades ao vivo
+Calls	Chamadas
+Downloads	Downloads
+Camera and microphone dots	Pontos de câmera e microfone
+Ignore these apps	Ignorar estes apps
+Tabs	Abas
+Web extensions	Extensões da web
+Add an extension	Adicionar uma extensão
+Load an unpacked folder	Carregar uma pasta descompactada
+Choose folder…	Escolher pasta…
+Choose an unpacked extension	Escolher uma extensão descompactada
+Keep	Manter
+Forget after	Esquecer após
+Layout	Layout
+Cards	Cartões
+List	Lista
+Clock times	Horários exatos
+Mirror Windows notifications	Espelhar notificações do Windows
+Notices from scripts	Avisos de scripts
+Port	Porta
+AI agents	Agentes de IA
+Show AI agents	Mostrar agentes de IA
+Tell me when one finishes	Avisar quando um terminar
+Disconnect	Desconectar
+Connect	Conectar
+Looking for OBS…	Procurando o OBS…
+Connect to OBS	Conectar ao OBS
+Use OBS's own settings	Usar as configurações do OBS
+Password	Senha
+Stream chat	Chat da live
+Twitch channel	Canal da Twitch
+Show new messages on the island	Mostrar novas mensagens na ilha
+Recording and screenshots	Gravação e capturas
+Export folders	Pastas de exportação
+Night light warning	Aviso de luz noturna
+Media info on drop	Info de mídia ao soltar
+Record the microphone	Gravar o microfone
+Record PC sound	Gravar o som do PC
+Recordings	Gravações
+Screenshots	Capturas de tela
+Day clock	Relógio do dia
+Day clock on the desktop	Relógio do dia na área de trabalho
+Style	Estilo
+Classic	Clássico
+Big date	Data grande
+Stacked words	Palavras empilhadas
+Outline	Contorno
+Mono time	Hora mono
+Colour	Cor
+Live wallpaper	Papel de parede animado
+Play a live wallpaper	Tocar um papel de parede animado
+No video chosen	Nenhum vídeo escolhido
+Video	Vídeo
+Choose a video…	Escolher um vídeo…
+Choose a video	Escolher um vídeo
+Hue	Matiz
+Saturation	Saturação
+Brightness	Brilho
+Contrast	Contraste
+As made	Como original
+Reset	Redefinir
+Widgets tab	Aba Widgets
+Four tiles	Quatro blocos
+Remove one first: the tab holds four	Remova um antes: a aba comporta quatro
+On the Widgets tab	Na aba Widgets
+Desk	Mesa
+On the desktop	Na área de trabalho
+Lock desktop widgets	Travar widgets da área de trabalho
+Take all widgets off the desktop	Tirar todos os widgets da área de trabalho
+Take all off	Tirar todos
+Countdown	Contagem regressiva
+Summer trip	Viagem de verão
+Countdown date	Data da contagem
+Sites to watch	Sites para vigiar
+Meeting clock	Relógio de reunião
+Calendar address	Endereço do calendário
+Ping	Ping
+Prices	Cotações
+Currencies	Moedas
+Photos folder	Pasta de fotos
+Pictures	Imagens
+Time	Hora
+Time format	Formato da hora
+World clock	Relógio mundial
+Second city	Segunda cidade
+Third city	Terceira cidade
+CPU and GPU temperature	Temperatura da CPU e GPU
+Network speed	Velocidade da rede
+Reminders	Lembretes
+Remind me	Lembre-me
+Reminder sound	Som do lembrete
+Until answered	Até responder
+Once	Uma vez
+Weather	Clima
+Weather look	Visual do clima
+Minimal	Mínimo
+Colourful	Colorido
+No place yet	Ainda sem local
+Use my location	Usar minha localização
+Fahrenheit	Fahrenheit
+Focus timer	Timer de foco
+Focus length	Duração do foco
+Break length	Duração da pausa
+Brim's Alt+Tab	Alt+Tab do Brim
+Ring	Anel
+Fan	Leque
+Flip 3D	Virar 3D
+Shortcuts	Atalhos
+Not set	Não definido
+Reset shortcuts	Redefinir atalhos
+Quit	Sair
+Search for a city	Buscar uma cidade
+Searching…	Buscando…
+Wave	Onda
+Comet	Cometa
+Song shape	Forma da música
+Simple	Simples
+Hearts	Corações
+Pure black	Preto puro
+Pure white	Branco puro
+Rosé	Rosé
+Lavender	Lavanda
+Peach	Pêssego
+Graphite	Grafite
+Acrylic	Acrílico
+Sakura	Sakura
+Candy glass	Vidro doce
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	A ilha, seus pop-ups e esta janela. Muda na hora. Parte do texto ainda está em inglês enquanto as traduções são adicionadas.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	O Brim inicia quando você entra no Windows e fica quieto na borda da tela.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Última aba reabre o cartão onde você parou. Música sempre abre o cartão de música, ou os widgets quando nada toca.
+How long the pointer rests on the island before it opens.	Quanto tempo o ponteiro fica sobre a ilha antes de ela abrir.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Quando uma janela maximizada cobre a tela, a ilha encolhe para uma linha fina e nunca esconde abas nem barras de ferramentas.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Nada na tela até o ponteiro parar onde a ilha estaria; aí o cartão abre normalmente. Pop-ups, chamadas, gravações e downloads continuam aparecendo.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Inverte a rolagem sobre a ilha: listas, abas e o volume (rolando na ilha fechada). Para quando o app do seu mouse já inverte.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Jogos, vídeos e apresentações em tela cheia ficam com a tela toda; a ilha volta quando terminam.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Para uma caixa preta em volta da ilha ou cintilação, que costumam vir do driver da placa de vídeo. Usa um pouco mais de processador. Vale na próxima vez que o Brim iniciar: feche pela bandeja e abra de novo.
+The program's name as Windows shows it in Task Manager, without .exe.	O nome do programa como o Gerenciador de Tarefas mostra, sem .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	O que a ilha faz enquanto um app está na frente: aparece normalmente, fica como linha fina ou se esconde.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Em jogos de tela cheia, uma faixa fina com FPS, CPU, GPU, RAM, download e a hora em vez de se esconder. Deixe o jogo em tela cheia sem bordas ou em janela: nada consegue desenhar sobre tela cheia exclusiva.
+Browsers and videos too, not only games.	Navegadores e vídeos também, não só jogos.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Manter a faixa sempre visível, na área de trabalho também. Aponte para ela e o cartão abre normalmente.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Contar os quadros de um jogo precisa de uma permissão única: Permitir adiciona você ao grupo Performance Log Users do Windows, depois que o Windows pede a aprovação de um administrador.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Se você permitiu, saia do Windows e entre de novo, depois feche e reabra o Brim. Até lá, FPS mostra um traço.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Contando. Jogos desenhados com Direct3D mostram seus quadros por segundo; os outros, um traço.
+Frames per second of the game in front. Turn FPS on below.	Quadros por segundo do jogo em primeiro plano. Ative FPS abaixo.
+A thin bar under CPU, GPU and RAM.	Uma barra fina sob CPU, GPU e RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Preto fica legível sobre qualquer jogo. Vidro mantém a superfície da ilha. Nenhum deixa só o texto.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Sem música, timer ou gravação, a ilha pode ficar como linha fina ou ter um bichinho que passeia, senta, pisca e cochila.
+Remove every clip that isn't pinned.	Remover tudo o que não estiver fixado.
+Settings, clipboard pictures and the island's log live here.	Configurações, imagens da área de transferência e o log da ilha ficam aqui.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	A cor da ilha e desta janela. Vidro, Acrílico e Vidro doce desfocam o que está atrás da ilha; ficam fora de capturas e gravações, então nunca desfocam a si mesmas.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Quão suave as superfícies translúcidas desfocam o que está atrás. Menor é mais nítido.
+The dot under the open tab, the visualizer, progress and highlights.	O ponto sob a aba aberta, o visualizador, o progresso e os destaques.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Quais players o cartão de música segue, para que um vídeo no navegador ou um jogo não o tome.
+Names separated by commas, as Windows reports them.	Nomes separados por vírgulas, como o Windows informa.
+What moves on the resting pill while music plays.	O que se move na pílula em repouso enquanto a música toca.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Como o cartão de música mostra o progresso. Onda ondula ao tocar e fica plana na pausa; Pixels cintilam até uma ponta brilhante; Cometa arrasta uma cauda que some e uma cabeça que pulsa; Forma da música desenha a música como uma fileira de barras; Simples é uma linha lisa; Corações se enchem um de cada vez.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Faixas suaves nas cores da capa atrás do cartão de música, ou a superfície lisa.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Enquanto uma música toca, a linha cantada aparece na pílula. As letras vêm do LRCLIB; só o nome da música e o artista saem deste PC.
+Show the song's name between the cover and the visualizer.	Mostrar o nome da música entre a capa e o visualizador.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Fluido abre com um pequeno quique na taxa máxima da tela. Equilibrado quica menos e desenha a 60 quadros por segundo. Economia de bateria não quica, desenha a 30 e desacelera os efeitos de ambiente.
+How quickly the island grows open and shrinks back.	Quão rápido a ilha abre e encolhe de volta.
+From square to fully round. The pill and the open card both follow it.	De quadrado a totalmente redondo. A pílula e o cartão aberto seguem.
+The pill, the card, this window and all their text scale together.	A pílula, o cartão, esta janela e todo o texto mudam de escala juntos.
+How big the card is when the island opens. The resting pill keeps its size.	O tamanho do cartão quando a ilha abre. A pílula em repouso mantém o tamanho.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Sem quique ao abrir ou fechar a ilha, e nada pulsa, flutua ou brilha. Também ativo quando os efeitos de animação do Windows estão desligados.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	O texto secundário fica mais claro na ilha e aqui. Também ativo com um tema de contraste do Windows.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Pop-ups, notificações e outros avisos ficam na ilha o dobro do tempo, para dar tempo de ler.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	No topo ao centro, ou em pé contra a lateral esquerda ou direita da tela, de onde abre de lado no mesmo cartão.
+Where on the top edge the island sits.	Onde na borda de cima a ilha fica.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Do topo da tela até embaixo. O meio não atrapalha o Iniciar, os botões de fechar nem o encaixe de janelas nos cantos.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	No topo, colada na borda da tela como um entalhe, reta em cima com ombros curvos, em vez de uma pílula flutuante.
+Space between the screen's edge and the island.	Espaço entre a borda da tela e a ilha.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	A tela onde a ilha fica. Toda tela põe uma ilha em cada uma; um app em tela cheia guarda só a da sua tela. Uma tela desconectada a passa para a principal.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Novas notificações e o que o Brim salva aparecem por um momento na ilha fechada. Pare em cima para abri-las.
+How long a pop-up stays.	Quanto tempo um pop-up fica.
+Show the volume on the island when it changes.	Mostrar o volume na ilha quando ele muda.
+Brim takes the volume keys itself, so only the island shows the change.	O Brim assume as teclas de volume, então só a ilha mostra a mudança.
+Show when they turn on or off.	Mostrar quando ligam ou desligam.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Mostrar o brilho quando muda, quando o PC é ligado ou desligado da tomada ou a bateria fica fraca, e quais alto-falantes ou fones tocam o som agora.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Conexão e desconexão, com a carga, para dispositivos que a informam ao Windows.
+While another app uses the microphone, the island shows it with a call timer.	Enquanto outro app usa o microfone, a ilha mostra isso com um timer de chamada.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Enquanto um navegador baixa para sua pasta Downloads, a ilha mostra o arquivo e o tamanho até agora, e avisa quando termina.
+A green dot while another app uses the camera, an orange one for the microphone.	Um ponto verde enquanto outro app usa a câmera, um laranja para o microfone.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Apps que deixam o microfone ou a câmera abertos em segundo plano, por nome e separados por vírgulas, para que só o uso real acenda o ponto.
+What's playing in any app, with controls.	O que está tocando em qualquer app, com controles.
+Your sites in a small browser under the island, signed in.	Seus sites num navegador pequeno sob a ilha, já conectados.
+What the island has announced, newest first.	O que a ilha anunciou, o mais novo primeiro.
+A shelf for files, and Send to phone.	Uma prateleira para arquivos, e Enviar para o celular.
+What you copied, ready to copy again.	O que você copiou, pronto para copiar de novo.
+Today, a focus timer, weather and system stats.	Hoje, um timer de foco, clima e dados do sistema.
+Brightness, volume, radios and power mode.	Brilho, volume, rádios e modo de energia.
+Screenshot, snip, record, and six favourites.	Captura, recorte, gravação e seis favoritos.
+Your phone as a touchpad and remote.	Seu celular como touchpad e controle.
+Mic mute, devices and a camera mirror.	Mudo do microfone, dispositivos e um espelho de câmera.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Cole o link dela na Chrome Web Store ou nos complementos do Edge e toque em Adicionar na página que abrir. Bloqueadores de anúncios e Dark Reader combinam melhor: as janelas de site não têm barra de ferramentas.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Esse não é um link da Chrome Web Store ou dos complementos do Edge para a página de uma extensão.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Uma pasta com um manifest.json, para uma extensão que não está em loja ou que você está criando. Carrega na próxima vez que a janela do site abrir.
+How many clips to keep. Pinned clips don't count and never expire.	Quantos itens manter. Os fixados não contam e nunca expiram.
+Clips older than this are dropped.	Itens mais antigos que isso são descartados.
+Cards in a row, or a compact list.	Cartões em fileira ou uma lista compacta.
+Copy Windows notifications into the island and its Notifications tab.	Copiar as notificações do Windows para a ilha e sua aba Notificações.
+Notifications show the time they came in, like 14:05, instead of how long ago.	As notificações mostram a hora em que chegaram, como 14:05, em vez de há quanto tempo.
+Takes effect when Brim next starts.	Vale na próxima vez que o Brim iniciar.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Agentes de código na ilha: a pílula mostra um trabalhando, e um aviso diz quando um precisa de você. O Claude Code conecta abaixo; seu próprio harness pode enviar a entrada do hook para /agent na porta de avisos, se identificando num cabeçalho X-Agent.
+A notice when an agent ends its turn, not only when it needs you.	Um aviso quando um agente termina a vez, não só quando precisa de você.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Conectado: os hooks do Brim estão nas configurações do Claude Code. Desconectar tira só esses.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Adiciona às configurações do Claude Code hooks que contam ao Brim o que ele está fazendo. Uma cópia do arquivo é guardada antes.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC ou LIVE com o tempo e a cena na pílula, e atalhos (em Teclas) para iniciar e parar. No OBS, marque Ferramentas → Configurações do servidor WebSocket → Ativar servidor WebSocket.
+On: the port and password are read from OBS on this PC. Off: type them below.	Ligado: a porta e a senha são lidas do OBS neste PC. Desligado: digite abaixo.
+OBS's WebSocket port, 4455 unless changed.	A porta WebSocket do OBS, 4455 se não foi alterada.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Deixe vazio se a autenticação estiver desligada no OBS. Fica neste PC nas configurações do Brim.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	O nome do canal ou seu link twitch.tv. Só leitura, sem login: nada pode ser postado.
+Each new message shows for a few seconds while the island is closed.	Cada mensagem nova aparece por alguns segundos enquanto a ilha está fechada.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Onde seu editor grava os renders, separados por ponto e vírgula. Um arquivo crescendo ali aparece na ilha como um download, e um pop-up avisa quando termina.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Quando Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita ou Blender está na frente com a Luz noturna ligada, a ilha avisa, com um botão que a desliga.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Solte uma foto ou vídeo na prateleira e a ilha diz suas dimensões, duração e tamanho do arquivo.
+Your voice goes into screen recordings.	Sua voz entra nas gravações de tela.
+What the PC plays goes into screen recordings too.	O que o PC toca também entra nas gravações de tela.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	O dia, a data e a hora em letras grandes no papel de parede, sob todas as janelas. Arraste para mover; role sobre ele para redimensionar.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Clássico espaça o dia da semana em maiúsculas grandes. Data grande põe o número do dia em destaque com o resto ao lado. Palavras empilhadas dá uma linha a dia, data e hora. Contorno desenha o dia em letras vazadas. Hora mono mostra a hora em dígitos grandes e regulares. Clique com o botão direito no relógio da área de trabalho para voltar aqui.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Escolha qualquer ponto da roda: o centro é branco. A barra abaixo vai do preto ao brilho total.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Um vídeo seu toca atrás dos ícones da área de trabalho, na tela principal. Pausa enquanto uma janela cobre a área de trabalho ou um jogo está na frente, e devolve a memória depois de um minuto sem ninguém poder vê-lo.
+Off.	Desligado.
+Choose a video to start.	Escolha um vídeo para começar.
+Turns every colour around the colour wheel: 180 makes blue orange.	Gira cada cor pela roda de cores: 180 deixa o azul laranja.
+Less colour to the left, more to the right. 100 is the video as made.	Menos cor à esquerda, mais à direita. 100 é o vídeo original.
+Darker below 0, lighter above it.	Mais escuro abaixo de 0, mais claro acima.
+100 is the video as made.	100 é o vídeo original.
+All four back to the video's own colours.	Os quatro voltam às cores do próprio vídeo.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Blocos fixados e o relógio do dia ficam onde estão; arrastar não faz nada. Clique com o botão direito num bloco fixado para tirá-lo da área de trabalho.
+The tiles leave the desktop; they stay on the Widgets tab.	Os blocos saem da área de trabalho; continuam na aba Widgets.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Para o que o widget Contagem regressiva conta: uma viagem, uma prova, um lançamento.
+The day it counts to, written year-month-day, like 2026-12-25.	O dia até o qual conta, escrito ano-mês-dia, como 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Até três, separados por vírgulas. O widget Checar site pergunta a cada minuto se cada um está no ar; só o endereço é enviado, como em qualquer visita.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	Numa chamada que coincide com um evento daquela agenda, a pílula mostra quanto falta para a reunião acabar.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Para o widget A seguir: o endereço .ics privado que sua agenda fornece (Google: Configurações → sua agenda → Endereço secreto no formato iCal). Fica neste PC e é lido a cada 15 minutos.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	O que o widget Ping mede: um nome ou endereço, com :porta para servidor de jogo. Vazio usa Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Até três símbolos para o widget Cotações: ações (AAPL), moedas cripto (BTC), pares de moedas (EURUSD) ou índices (^GSPC). Adicione um preço para ser avisado quando for cruzado: BTC>70000 ou AAPL<180. Lido do Yahoo Finance a cada dois minutos enquanto o widget aparece, ou sempre que houver alerta.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Onde o widget Fotos procura imagens, subpastas incluídas. Vazio usa sua pasta Imagens; nada sai deste PC.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Sistema segue as configurações regionais do Windows. Todo relógio do Brim segue isso: a ilha, os widgets, o relógio do dia e os lembretes.
+A city the Clock widget shows under your own time.	Uma cidade que o widget Relógio mostra abaixo da sua hora.
+With two or three cities the Clock widget lists them beside your time.	Com duas ou três cidades, o widget Relógio as lista ao lado da sua hora.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Mostrada em Dados do sistema quando o PC informa: a CPU pelas zonas térmicas do Windows, a GPU pelo driver da NVIDIA.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabytes por segundo, como os downloads mostram, ou megabits, como testes de velocidade e planos de internet.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Quando dispara, a ilha mostra com Soneca e Feito. Até ser respondido, toca a cada 15 segundos por até um minuto.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Mínimo fica no bloco como os outros; Colorido pinta o bloco com as cores do céu.
+Show temperatures in °F instead of °C.	Mostrar temperaturas em °F em vez de °C.
+Minutes of work per round.	Minutos de trabalho por rodada.
+Minutes of rest after each round.	Minutos de descanso depois de cada rodada.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab mostra suas janelas no estilo abaixo, com a escolhida na frente. Tab ou as setas avançam, solte Alt para trocar, Esc fica onde está, ou clique numa janela. Desligado, o alternador do Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Anel gira suas janelas em círculo. Leque as abre como cartas na mão. Virar 3D as empilha inclinadas e vai virando.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Pressione as novas teclas, com Ctrl ou Alt. Esc cancela, Backspace limpa.
+Not set. Click to give it a shortcut.	Não definido. Clique para dar um atalho.
+Another app already uses this shortcut. Click it to pick another.	Outro app já usa este atalho. Clique para escolher outro.
+Click the keys to change them.	Clique nas teclas para mudá-las.
+Put every shortcut back to how Brim came.	Voltar todos os atalhos ao padrão do Brim.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Uma ilha ao passar o mouse para a borda da tela do Windows: música, web, notificações, arquivos, área de transferência, widgets, controles rápidos, um lançador e checagem de chamadas. Escrita em Rust.
+Close the island until you start Brim again.	Fechar a ilha até você abrir o Brim de novo.
+Preview. Changes apply to the island right away.	Prévia. As mudanças valem na ilha na hora.
+Today	Hoje
+The date, the week number and this week.	A data, o número da semana e esta semana.
+A Pomodoro timer you start on the island.	Um timer Pomodoro que você inicia na ilha.
+Now, and today's high and low.	Agora, e a máxima e mínima de hoje.
+System stats	Status do sistema
+CPU, GPU and memory as they move.	CPU, GPU e memória em movimento.
+The time in big digits, with the day.	A hora em dígitos grandes, com o dia.
+Analog clock	Relógio analógico
+A plain clock face with two hands.	Um mostrador simples com dois ponteiros.
+To do	Tarefas
+A short list you tick off.	Uma lista curta para marcar.
+Note	Nota
+A sticky note. Click it to write.	Um lembrete adesivo. Clique para escrever.
+Days left until a date you set.	Os dias que faltam até uma data que você define.
+Progress	Progresso
+How much of today, the week, the month and the year has gone.	Quanto já passou de hoje, da semana, do mês e do ano.
+Battery	Bateria
+This PC's charge and whether it's plugged in.	A carga deste PC e se está na tomada.
+Sun and moon	Sol e lua
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Nascer e pôr do sol, horas de luz e a lua de hoje à noite, para seu local do clima.
+Music cover	Capa da música
+The song playing as its cover, with play and skip.	A música tocando como capa, com tocar e pular.
+Photos	Fotos
+Your pictures, a new one every half minute.	Suas imagens, uma nova a cada meio minuto.
+Plain weather	Clima em palavras
+The temperature, the sky and today's high and low, in words.	A temperatura, o céu e a máxima e mínima de hoje, em palavras.
+The weekday in spaced capitals, with the date and time.	O dia da semana em maiúsculas espaçadas, com a data e a hora.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Até três ações, moedas ou pares de câmbio, e como se moveram hoje.
+Batteries	Baterias
+This PC, headphones, mouse and more: whatever reports its charge.	Este PC, fones, mouse e mais: tudo que informa sua carga.
+Play time	Tempo de jogo
+How long you've played full-screen games today, counted on your PC only.	Quanto você jogou em tela cheia hoje, contado só no seu PC.
+Up next	A seguir
+What's left on today's calendar, from a calendar address you add.	O que resta na agenda de hoje, de um endereço de calendário que você adiciona.
+Screen time	Tempo de tela
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Quanto você usou este PC hoje e os apps mais usados. Contado aqui, guardado aqui.
+Currency rates	Câmbio
+Up to three exchange rates you pick, updated daily.	Até três taxas de câmbio que você escolhe, atualizadas diariamente.
+Spinning record	Disco girando
+The song playing as a record that turns while it plays.	A música tocando como um disco que gira enquanto toca.
+Calculator	Calculadora
+Type a sum; Enter keeps the answer to go on from.	Digite uma conta; Enter guarda a resposta para continuar.
+How quickly the internet answers, and the last two minutes.	Quão rápido a internet responde, e os últimos dois minutos.
+Website check	Verificar site
+Whether a site you set is up, and how fast it answers.	Se um site que você define está no ar, e quão rápido responde.
+Air quality	Qualidade do ar
+The European air quality index and fine dust, for your weather place.	O índice europeu de qualidade do ar e a poeira fina, para seu local do clima.
+Offline	Offline
+Nothing here reports a charge	Nada aqui informa uma carga
+No games yet	Nenhum jogo ainda
+Counting from now	Contando a partir de agora
+All day	Dia todo
+same time	mesmo horário
+New moon	Lua nova
+Waxing crescent	Lua crescente
+First quarter	Quarto crescente
+Waxing gibbous	Crescente gibosa
+Full moon	Lua cheia
+Waning gibbous	Minguante gibosa
+Last quarter	Quarto minguante
+Waning crescent	Lua minguante
+Set sites in Settings → Widgets	Defina sites em Configurações → Widgets
+Checking…	Verificando…
+Down	Fora do ar
+Pick a weather place first	Escolha um local do clima primeiro
+Reading…	Lendo…
+Something to do, then Enter	Algo para fazer, depois Enter
+Nothing yet. Press + to add.	Nada ainda. Pressione + para adicionar.
+A note. Click to write.	Uma nota. Clique para escrever.
+Set what and when in Settings → Widgets.	Defina o quê e quando em Configurações → Widgets.
+day to go	dia restante
+days to go	dias restantes
+days since	dias desde
+Set a weather place for sunrise and sunset.	Defina um local do clima para o nascer e o pôr do sol.
+The sun doesn't set or rise today	O sol não se põe ou não nasce hoje
+Pick a weather place in Settings → Widgets	Escolha um local do clima em Configurações → Widgets
+Getting the weather…	Buscando o clima…
+Add a calendar address in Settings → Widgets	Adicione um endereço de calendário em Configurações → Widgets
+Reading your calendar…	Lendo sua agenda…
+Nothing else today	Nada mais hoje
+Add symbols in Settings → Widgets	Adicione símbolos em Configurações → Widgets
+Fetching…	Buscando…
+Rates	Câmbio
+Pick currencies in Settings → Widgets	Escolha moedas em Configurações → Widgets
+No pictures found yet	Nenhuma imagem encontrada ainda
+Day	Dia
+Week	Semana
+Month	Mês
+Year	Ano
+This PC	Este PC
+No battery: this PC runs on mains power.	Sem bateria: este PC funciona na tomada.
+Charging	Carregando
+MONDAY	SEGUNDA
+TUESDAY	TERÇA
+WEDNESDAY	QUARTA
+THURSDAY	QUINTA
+FRIDAY	SEXTA
+SATURDAY	SÁBADO
+SUNDAY	DOMINGO
+Monday	Segunda-feira
+Tuesday	Terça-feira
+Wednesday	Quarta-feira
+Thursday	Quinta-feira
+Friday	Sexta-feira
+Saturday	Sábado
+Sunday	Domingo
+January	Janeiro
+February	Fevereiro
+March	Março
+April	Abril
+May	Maio
+June	Junho
+July	Julho
+August	Agosto
+September	Setembro
+October	Outubro
+November	Novembro
+December	Dezembro
+MON	SEG
+TUE	TER
+WED	QUA
+THU	QUI
+FRI	SEX
+SAT	SÁB
+SUN	DOM
+JANUARY	JANEIRO
+FEBRUARY	FEVEREIRO
+MARCH	MARÇO
+APRIL	ABRIL
+MAY	MAIO
+JUNE	JUNHO
+JULY	JULHO
+AUGUST	AGOSTO
+SEPTEMBER	SETEMBRO
+OCTOBER	OUTUBRO
+NOVEMBER	NOVEMBRO
+DECEMBER	DEZEMBRO
+JAN	JAN
+FEB	FEV
+MAR	MAR
+APR	ABR
+JUN	JUN
+JUL	JUL
+AUG	AGO
+SEP	SET
+OCT	OUT
+NOV	NOV
+DEC	DEZ
+Clear sky	Céu limpo
+Partly cloudy	Parcialmente nublado
+Cloudy	Nublado
+Fog	Neblina
+Drizzle	Garoa
+Rain	Chuva
+Snow	Neve
+Showers	Pancadas de chuva
+Thunderstorm	Trovoada
+Nothing set. Type what and when, then Enter.	Nada definido. Digite o quê e quando, depois Enter.
+In 10 min	Em 10 min
+In an hour	Em uma hora
+Tomorrow 9:00	Amanhã 9:00
+Double-click to reset	Clique duas vezes para zerar
+Break	Pausa
+Pick a place	Escolha um local
+Needs you	Precisa de você
+On a call	Em uma chamada
+Snooze	Adiar
+Remind me again in 10 minutes	Lembrar de novo em 10 minutos
+Battery low	Bateria fraca
+Couldn't read the screen	Não foi possível ler a tela
+Screenshot saved	Captura salva
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	LIG
+OFF	DESL
+Focus session done	Sessão de foco concluída
+Break's over	Fim da pausa
+Ready for another round	Pronto para outra rodada
+Reminder	Lembrete
+Recording saved	Gravação salva
+Sent to your phone	Enviado para seu celular
+{} chars	{} caracteres
+{} and {} more	{} e mais {}
+Picture {}×{}	Imagem {}×{}
+{} asks to join	{} pede para entrar
+and {} more	e mais {}
+Downloaded {}×	Baixado {}×
+Stop  {}	Parar  {}
+peak {} ms	pico {} ms
+Down · {}	Fora do ar · {}
+Answers {}	Responde {}
+{}h {}m of daylight	{} h {} min de luz
+Today {}° to {}°	Hoje de {}° a {}°
+{}h {}m left	Faltam {} h {} min
+{} min left	Faltam {} min
+{}: drop outside to pin	{}: solte fora para fixar
+{} h {} min	{} h {} min
+{} min	{} min
+Next: {}, in {}	A seguir: {}, em {}
+in {} h {} min	em {} h {} min
+in {} min	em {} min
+{} min, then back to it	{} min, depois de volta
+{} + {} min	{} + {} min
+Week {}	Semana {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Câmera indisponível: {}. Verifique Configurações do Windows > Privacidade e segurança > Câmera.
+Can't reach Twitch: {}	Não foi possível acessar a Twitch: {}
+Port {} is busy: {}	A porta {} está ocupada: {}
+Windows wouldn't start counting (error {}).	O Windows não começou a contar (erro {}).
+{} copied	{} copiado
+Power mode: {}	Modo de energia: {}
+{} needs you	{} precisa de você
+{} is done	{} terminou
+Night light is on: colours in {} look warmer than they are	A luz noturna está ativa: as cores em {} parecem mais quentes do que são
+{} connected · {}%	{} conectado · {}%
+{} disconnected	{} desconectado
+Downloaded {}	Baixado {}
+Finished {}	Concluído {}
+{} minute break	Pausa de {} minutos
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	O Windows recusou o acesso às notificações para este app ({}). O Windows só compartilha notificações com apps empacotados (MSIX).
+OBS didn't answer: {}	O OBS não respondeu: {}
+OBS closed the connection: {}	O OBS fechou a conexão: {}
+No rate for {}	Sem cotação para {}
+The feed answered {}	A fonte respondeu {}
+No price for {}	Sem preço para {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Nomes separados por vírgulas. Tocando agora: {}.
+{}. Restart Brim once it's free.	{}. Reinicie o Brim quando ela estiver livre.
+Connected{}.	Conectado{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{} de 4 escolhidos. Clique em um número para remover, + para adicionar; aparecem na ordem em que você adiciona. Área de trabalho fixa um bloco na área de trabalho, sob as janelas; arraste-o até lá para mover.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. As previsões vêm do Open-Meteo; só o local sai deste PC.
+Version {}	Versão {}
+Can't play this video: {}	Não foi possível reproduzir este vídeo: {}
+Location unavailable: {}	Local indisponível: {}
+Performance	Desempenho
+Every screen	Todas as telas
+Screen {} · {} × {}	Tela {} · {} × {}
+Taskbar	Barra de tarefas
+System tray	Bandeja do sistema
+Choose which icons show	Escolher quais ícones aparecem
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	O Windows escolhe os ícones ao lado do relógio: ative ou desative em Outros ícones da bandeja do sistema, nas configurações da barra de tarefas.
+Open Windows settings	Abrir configurações do Windows
+Windows' taskbar	Barra de tarefas do Windows
+Hide the taskbar	Ocultar a barra de tarefas
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Tira a barra de tarefas do Windows de todas as telas, para as janelas terem toda a altura. A tecla Windows ainda abre o Iniciar, e a engrenagem na ilha aberta abre estas configurações. Ela volta como estava ao desativar isto ou sair do Brim.
+Auto-hide it while the island is on a side	Ocultar sozinha com a ilha de lado
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Com a ilha à esquerda ou à direita, a barra de tarefas se recolhe até você levar o ponteiro à borda inferior.
+Brim's taskbar	Barra de tarefas do Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Um entalhe ao longo da borda inferior da tela principal no lugar da barra de tarefas do Windows, no visual da ilha: Iniciar, seus apps fixados e abertos, e o relógio. Clique com o botão direito em um app para fixá-lo. A barra de tarefas do Windows volta como estava ao desativar isto ou sair do Brim.
+Bar style	Estilo da barra
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Entalhe pende da borda inferior, como a ilha pende da superior. Pílula flutua logo acima da borda, arredondada como a ilha em repouso.
+Pill	Pílula
+Start	Iniciar
+Play	Reproduzir
+Pause	Pausar
+Quick settings	Configurações rápidas
+Brim's Start	Iniciar do Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	O botão Iniciar e a tecla Windows abrem o Iniciar próprio do Brim, no visual da ilha: apps fixados, todos os apps, pesquisa e energia. Clique com o botão direito em um app para fixá-lo. Desativado, o Iniciar do Windows abre como de costume.
+Search apps	Pesquisar apps
+All apps	Todos os apps
+Right-click an app to pin it.	Clique com o botão direito em um app para fixá-lo.
+No apps found	Nenhum app encontrado
+Loading…	Carregando…
+Lock	Bloquear
+Sleep	Suspender
+Restart	Reiniciar
+Shut down	Desligar
+Dock effect	Efeito Dock
+Icons grow as the pointer passes over them and push their neighbours aside.	Os ícones crescem quando o ponteiro passa e afastam os vizinhos.
+Dock size	Tamanho do Dock
+How big the icon right under the pointer gets.	O quanto cresce o ícone logo abaixo do ponteiro.
+Windows key + number	Tecla Windows + número
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 a Win+9, e Win+0, trazem para a frente o app naquela posição na barra de tarefas do Brim, como na do Windows. Desative se outro programa usar essas teclas; elas irão então para o Windows ou para esse programa.
+Hide over maximized windows	Ocultar com janelas maximizadas
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Janelas maximizadas e em tela cheia ocupam a tela inteira, e a barra de tarefas do Brim sai do caminho enquanto uma estiver na frente. Leve o ponteiro até a borda inferior para trazê-la de volta. Desativado, as janelas param acima da barra.
+Pin to taskbar	Fixar na barra de tarefas
+Unpin from taskbar	Desafixar da barra de tarefas
+Close window	Fechar janela
+Close all windows	Fechar todas as janelas
+Window previews	Prévias das janelas
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Deixe o ponteiro sobre um app para ver cada janela dele ao vivo, com o título. Clique em uma para trazê-la para a frente, ou no X para fechá-la. Clicar em um app com várias janelas as mostra para você escolher. Desativado, um rótulo nomeia o app e um clique vai para a próxima janela.
+On every screen	Em todas as telas
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Uma barra de tarefas na borda inferior de cada tela, com Iniciar, seus apps, a música, o timer, as configurações rápidas e o relógio.
+Each screen's own apps	Apps de cada tela
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Cada barra mostra os apps abertos na sua tela, os fixados em todas, e um app aberto por uma barra abre na tela dela. Desativado, todas as barras mostram todos os apps.
+Bottom	Embaixo
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Na borda inferior da tela, ou na lateral esquerda ou direita. No lado da ilha, a ilha vai para o topo para que os dois nunca se encontrem.
+Show every tray icon	Mostrar todos os ícones da bandeja
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Todos os ícones da bandeja ficam na barra do Brim, nenhum atrás da seta.
+Show hidden icons	Mostrar ícones ocultos

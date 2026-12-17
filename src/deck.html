@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<meta name="theme-color" content="#1c1b1f">
+<title>Brim remote</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: #1c1b1f; color: #efede8;
+    font: 15px system-ui, -apple-system, "Segoe UI", sans-serif; }
+  body { display: flex; flex-direction: column; padding: 14px; gap: 12px; user-select: none; }
+  #wait { margin: auto; text-align: center; max-width: 280px; line-height: 1.45; color: #c9c4c6; }
+  #wait b { display: block; color: #efede8; font-size: 18px; margin-bottom: 6px; }
+  #remote { display: none; flex: 1; flex-direction: column; gap: 12px; }
+  #pad { flex: 1; border-radius: 22px; background: #2a2830; touch-action: none;
+    display: flex; align-items: flex-end; justify-content: center; padding: 14px;
+    color: #77737a; font-size: 13px; }
+  .row { display: flex; gap: 10px; }
+  button { flex: 1; height: 54px; border: 0; border-radius: 16px; background: #2a2830;
+    color: #efede8; font: inherit; font-size: 20px; }
+  button:active { background: #3a3842; }
+  button small { font-size: 13px; color: #a9a4a8; }
+  #modes { display: flex; gap: 6px; background: #2a2830; border-radius: 14px; padding: 4px; }
+  #modes button { height: 36px; border-radius: 11px; font-size: 14px; background: transparent; color: #a9a4a8; }
+  #modes button.on { background: #efede8; color: #1c1b1f; }
+  .view { display: none; flex: 1; flex-direction: column; gap: 12px; }
+  .view.on { display: flex; }
+  #apps { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: start; }
+  #apps button { height: 72px; font-size: 15px; padding: 0 10px; overflow: hidden; }
+  #apps p { grid-column: 1 / -1; color: #a9a4a8; text-align: center; line-height: 1.45; }
+  #game { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: repeat(3, 1fr);
+    gap: 10px; touch-action: none; }
+  #game button { height: auto; }
+</style>
+</head>
+<body>
+<div id="wait"><b>Almost there</b>Open the Phone tab in Brim on your PC and allow this phone.</div>
+<div id="remote">
+  <div id="modes">
+    <button data-v="pad" class="on">Pad</button>
+    <button data-v="apps">Apps</button>
+    <button data-v="game">Game</button>
+  </div>
+  <div class="view on" id="v-pad">
+  <div id="pad">Slide to move · tap to click · two fingers to scroll or right-click</div>
+  <div class="row">
+    <button data-k="prev" aria-label="Previous">⏮</button>
+    <button data-k="play" aria-label="Play or pause">⏯</button>
+    <button data-k="next" aria-label="Next">⏭</button>
+  </div>
+  <div class="row">
+    <button data-k="quieter" aria-label="Quieter">−</button>
+    <button data-k="mute" aria-label="Mute"><small>mute</small></button>
+    <button data-k="louder" aria-label="Louder">+</button>
+  </div>
+  <div class="row">
+    <button data-k="left" aria-label="Previous slide">◀ <small>slide</small></button>
+    <button data-k="right" aria-label="Next slide"><small>slide</small> ▶</button>
+  </div>
+  </div>
+  <div class="view" id="v-apps"><div id="apps"></div></div>
+  <div class="view" id="v-game">
+    <div id="game">
+      <button data-h="up" style="grid-area: 1 / 2" aria-label="Up">▲</button>
+      <button data-h="left" style="grid-area: 2 / 1" aria-label="Left">◀</button>
+      <button data-h="right" style="grid-area: 2 / 3" aria-label="Right">▶</button>
+      <button data-h="down" style="grid-area: 3 / 2" aria-label="Down">▼</button>
+      <button data-h="escape" style="grid-area: 1 / 6" aria-label="Escape"><small>esc</small></button>
+      <button data-h="enter" style="grid-area: 2 / 5" aria-label="Enter"><small>enter</small></button>
+      <button data-h="space" style="grid-area: 3 / 4 / 4 / 7" aria-label="Space"><small>space</small></button>
+    </div>
+  </div>
+</div>
+<script>
+let id = localStorage.getItem("brim-id");
+if (!id || id.length !== 32) {
+  const b = crypto.getRandomValues(new Uint8Array(16));
+  id = Array.from(b, x => x.toString(16).padStart(2, "0")).join("");
+  localStorage.setItem("brim-id", id);
+}
+const ua = navigator.userAgent;
+const name = /iPhone/.test(ua) ? "iPhone" : /iPad/.test(ua) ? "iPad"
+  : (ua.match(/Android[^;]*;\s*([^;)]+?)(?:\s+Build|\))/) || [])[1] || "A phone";
+
+const post = (path, text) =>
+  fetch(path, { method: "POST", body: id + "\n" + text, cache: "no-store" });
+const send = cmd => post("/do", cmd).then(r => { if (r.status === 403) hello(); }).catch(() => {});
+
+function hello() {
+  document.getElementById("remote").style.display = "none";
+  document.getElementById("wait").style.display = "";
+  post("/hello", name).then(r => r.text()).then(t => {
+    if (t === "ok") {
+      document.getElementById("wait").style.display = "none";
+      document.getElementById("remote").style.display = "flex";
+    } else setTimeout(hello, 2000);
+  }).catch(() => setTimeout(hello, 3000));
+}
+hello();
+
+// Modes.
+document.querySelectorAll("#modes button").forEach(b => b.addEventListener("click", () => {
+  document.querySelectorAll("#modes button").forEach(x => x.classList.toggle("on", x === b));
+  document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === "v-" + b.dataset.v));
+  if (b.dataset.v === "apps") loadApps();
+}));
+
+// Apps: the Launcher's six slots on the PC.
+function loadApps() {
+  post("/apps", "").then(r => r.ok ? r.text() : "").then(t => {
+    const box = document.getElementById("apps");
+    box.textContent = "";
+    t.split("\n").forEach((n, i) => {
+      if (!n) return;
+      const b = document.createElement("button");
+      b.textContent = n;
+      b.addEventListener("click", () => send("open " + i));
+      box.appendChild(b);
+    });
+    if (!box.children.length) {
+      const p = document.createElement("p");
+      p.textContent = "Put apps in the six slots of Brim's Launcher tab and they show here.";
+      box.appendChild(p);
+    }
+  }).catch(() => {});
+}
+
+// Game: keys stay down while a finger does; the PC lets go if the repeats stop.
+document.querySelectorAll("#game button").forEach(b => {
+  let timer = null;
+  const down = e => {
+    e.preventDefault();
+    if (timer) return;
+    send("hold " + b.dataset.h);
+    timer = setInterval(() => send("hold " + b.dataset.h), 200);
+  };
+  const up = e => {
+    e.preventDefault();
+    if (!timer) return;
+    clearInterval(timer); timer = null;
+    send("lift " + b.dataset.h);
+  };
+  b.addEventListener("pointerdown", down);
+  b.addEventListener("pointerup", up);
+  b.addEventListener("pointercancel", up);
+  b.addEventListener("pointerleave", up);
+});
+
+document.querySelectorAll("button[data-k]").forEach(b =>
+  b.addEventListener("click", () => send("key " + b.dataset.k)));
+
+// Touchpad: moves are summed and sent every 25 ms; quick touches are clicks.
+const pad = document.getElementById("pad");
+let last = null, start = 0, moved = 0, fingers = 0, dx = 0, dy = 0, wheel = 0;
+pad.addEventListener("touchstart", e => {
+  e.preventDefault();
+  fingers = Math.max(fingers, e.touches.length);
+  if (e.touches.length === 1) { start = Date.now(); moved = 0; }
+  last = e.touches[0];
+}, { passive: false });
+pad.addEventListener("touchmove", e => {
+  e.preventDefault();
+  const t = e.touches[0];
+  const mx = t.clientX - last.clientX, my = t.clientY - last.clientY;
+  last = t;
+  moved += Math.abs(mx) + Math.abs(my);
+  if (e.touches.length >= 2) { wheel -= my / 24; return; }
+  const speed = 1.4 + Math.min(Math.hypot(mx, my) / 12, 1.6); // faster flicks go further
+  dx += mx * speed; dy += my * speed;
+}, { passive: false });
+pad.addEventListener("touchend", e => {
+  e.preventDefault();
+  if (e.touches.length > 0) return;
+  if (moved < 8 && Date.now() - start < 250) send(fingers >= 2 ? "click right" : "click left");
+  fingers = 0;
+}, { passive: false });
+setInterval(() => {
+  const x = Math.trunc(dx), y = Math.trunc(dy);
+  if (x || y) { dx -= x; dy -= y; send("move " + x + " " + y); }
+  const w = Math.trunc(wheel);
+  if (w) { wheel -= w; send("scroll " + w); }
+}, 25);
+</script>
+</body>
+</html>

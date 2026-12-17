@@ -2,22 +2,24 @@
 //! microphone and the PC's own sound mixed in when asked. Video comes from Windows Graphics
 //! Capture via the `windows-capture` crate; audio from `cpal`.
 
+use std::collections::VecDeque;
 use std::path::PathBuf;
 use std::sync::atomic::{AtomicBool, Ordering};
-use std::collections::VecDeque;
 use std::sync::mpsc::{Receiver, channel};
 use std::sync::{Arc, Mutex};
 use std::time::{Duration, Instant};
 
 use cpal::traits::{DeviceTrait, HostTrait, StreamTrait};
 use windows_capture::capture::{CaptureControl, Context, GraphicsCaptureApiHandler};
-use windows_capture::encoder::{AudioSettingsBuilder, ContainerSettingsBuilder, VideoEncoder, VideoSettingsBuilder};
+use windows_capture::encoder::{
+    AudioSettingsBuilder, ContainerSettingsBuilder, VideoEncoder, VideoSettingsBuilder,
+};
 use windows_capture::frame::Frame;
 use windows_capture::graphics_capture_api::InternalCaptureControl;
 use windows_capture::monitor::Monitor;
 use windows_capture::settings::{
-    ColorFormat, CursorCaptureSettings, DirtyRegionSettings, DrawBorderSettings, MinimumUpdateIntervalSettings,
-    SecondaryWindowSettings, Settings,
+    ColorFormat, CursorCaptureSettings, DirtyRegionSettings, DrawBorderSettings,
+    MinimumUpdateIntervalSettings, SecondaryWindowSettings, Settings,
 };
 
 type BoxError = Box<dyn std::error::Error + Send + Sync>;
@@ -45,7 +47,10 @@ impl GraphicsCaptureApiHandler for Handler {
     fn new(ctx: Context<Self::Flags>) -> Result<Self, Self::Error> {
         let f = ctx.flags;
         let audio = match f.sample_rate {
-            Some(rate) => AudioSettingsBuilder::new().sample_rate(rate).channel_count(2).bit_per_sample(16),
+            Some(rate) => AudioSettingsBuilder::new()
+                .sample_rate(rate)
+                .channel_count(2)
+                .bit_per_sample(16),
             None => AudioSettingsBuilder::new().disabled(true),
         };
         let encoder = VideoEncoder::new(
@@ -54,11 +59,20 @@ impl GraphicsCaptureApiHandler for Handler {
             ContainerSettingsBuilder::default(),
             &f.path,
         )?;
-        Ok(Self { encoder: Some(encoder), audio: f.audio.lock().unwrap().take() })
+        Ok(Self {
+            encoder: Some(encoder),
+            audio: f.audio.lock().unwrap().take(),
+        })
     }
 
-    fn on_frame_arrived(&mut self, frame: &mut Frame, _: InternalCaptureControl) -> Result<(), Self::Error> {
-        let Some(enc) = self.encoder.as_mut() else { return Ok(()) };
+    fn on_frame_arrived(
+        &mut self,
+        frame: &mut Frame,
+        _: InternalCaptureControl,
+    ) -> Result<(), Self::Error> {
+        let Some(enc) = self.encoder.as_mut() else {
+            return Ok(());
+        };
         if let Some(rx) = &self.audio {
             let pcm: Vec<u8> = rx.try_iter().flatten().collect();
             if !pcm.is_empty() {
@@ -105,7 +119,13 @@ pub fn start(with_mic: bool, with_pc_sound: bool) -> Result<Recording, String> {
     // Mix only sources that share the first one's rate (almost always 48 kHz).
     let rate = sources.first().map(|s| s.1);
     sources.retain(|s| Some(s.1) == rate);
-    let audio: AudioRx = Arc::new(Mutex::new(rate.map(|r| mixer(sources.into_iter().map(|s| s.0).collect(), r, audio_stop.clone()))));
+    let audio: AudioRx = Arc::new(Mutex::new(rate.map(|r| {
+        mixer(
+            sources.into_iter().map(|s| s.0).collect(),
+            r,
+            audio_stop.clone(),
+        )
+    })));
 
     let settings = Settings::new(
         monitor,
@@ -115,10 +135,21 @@ pub fn start(with_mic: bool, with_pc_sound: bool) -> Result<Recording, String> {
         MinimumUpdateIntervalSettings::Default,
         DirtyRegionSettings::Default,
         ColorFormat::Bgra8,
-        Flags { width, height, sample_rate: rate, path: path.clone(), audio },
+        Flags {
+            width,
+            height,
+            sample_rate: rate,
+            path: path.clone(),
+            audio,
+        },
     );
     let control = Handler::start_free_threaded(settings).map_err(|e| e.to_string())?;
-    Ok(Recording { path, started: Instant::now(), control: Some(control), audio_stop })
+    Ok(Recording {
+        path,
+        started: Instant::now(),
+        control: Some(control),
+        audio_stop,
+    })
 }
 
 impl Recording {
@@ -178,13 +209,27 @@ fn start_source(src: Source, stop: Arc<AtomicBool>) -> Option<(Receiver<Vec<i16>
         let stream = match format {
             cpal::SampleFormat::I16 => {
                 let tx = tx.clone();
-                device.build_input_stream(config.config(), move |d: &[i16], _: &cpal::InputCallbackInfo| {
-                    let _ = tx.send(to_stereo(&mut d.iter().copied()));
-                }, |_| {}, None)
+                device.build_input_stream(
+                    config.config(),
+                    move |d: &[i16], _: &cpal::InputCallbackInfo| {
+                        let _ = tx.send(to_stereo(&mut d.iter().copied()));
+                    },
+                    |_| {},
+                    None,
+                )
             }
-            _ => device.build_input_stream(config.config(), move |d: &[f32], _: &cpal::InputCallbackInfo| {
-                let _ = tx.send(to_stereo(&mut d.iter().map(|&s| (s.clamp(-1.0, 1.0) * i16::MAX as f32) as i16)));
-            }, |_| {}, None),
+            _ => device.build_input_stream(
+                config.config(),
+                move |d: &[f32], _: &cpal::InputCallbackInfo| {
+                    let _ = tx.send(to_stereo(
+                        &mut d
+                            .iter()
+                            .map(|&s| (s.clamp(-1.0, 1.0) * i16::MAX as f32) as i16),
+                    ));
+                },
+                |_| {},
+                None,
+            ),
         };
         let Ok(stream) = stream else {
             let _ = ok_tx.send(false);
@@ -228,8 +273,13 @@ fn mixer(sources: Vec<Receiver<Vec<i16>>>, rate: u32, stop: Arc<AtomicBool>) -> 
             produced += frames as u64;
             let mut out = Vec::with_capacity(frames * 4);
             for _ in 0..frames * 2 {
-                let sum: i32 = queues.iter_mut().map(|q| q.pop_front().unwrap_or(0) as i32).sum();
-                out.extend_from_slice(&(sum.clamp(i16::MIN as i32, i16::MAX as i32) as i16).to_le_bytes());
+                let sum: i32 = queues
+                    .iter_mut()
+                    .map(|q| q.pop_front().unwrap_or(0) as i32)
+                    .sum();
+                out.extend_from_slice(
+                    &(sum.clamp(i16::MIN as i32, i16::MAX as i32) as i16).to_le_bytes(),
+                );
             }
             if tx.send(out).is_err() {
                 return;

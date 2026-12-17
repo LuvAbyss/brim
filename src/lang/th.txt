@@ -1,0 +1,769 @@
+Music	เพลง
+Web	เว็บ
+Notifications	การแจ้งเตือน
+Files	ไฟล์
+Clipboard	คลิปบอร์ด
+Widgets	วิดเจ็ต
+Controls	ควบคุม
+Launcher	ตัวเปิดแอป
+Phone	โทรศัพท์
+Call	การโทร
+A touchpad, media keys and a slide clicker.	ทัชแพด ปุ่มสื่อ และตัวเลื่อนสไลด์
+Add a site	เพิ่มเว็บไซต์
+Add a site: any page, signed in, one click away.	เพิ่มเว็บไซต์: หน้าไหนก็ได้ ล็อกอินค้างไว้ คลิกเดียวถึง
+Add files to the shelf	เพิ่มไฟล์ลงชั้นวาง
+Add files	เพิ่มไฟล์
+Add	เพิ่ม
+All	ทั้งหมด
+Allow	อนุญาต
+Both need the same Wi-Fi.	ทั้งสองต้องใช้ Wi-Fi เดียวกัน
+Can't send right now	ส่งไม่ได้ในตอนนี้
+Check camera	ตรวจกล้อง
+Check your mic and speaker before you join.	ตรวจไมค์และลำโพงก่อนเข้าร่วม
+Choose an app, file or folder	เลือกแอป ไฟล์ หรือโฟลเดอร์
+Choose in Windows sound settings	เลือกในการตั้งค่าเสียงของ Windows
+Clear all but pinned	ล้างทั้งหมดยกเว้นที่ปักหมุด
+Clear	ล้าง
+Click to mute	คลิกเพื่อปิดเสียง
+Click to open. Right-click to remove.	คลิกเพื่อเปิด คลิกขวาเพื่อนำออก
+Click to unmute	คลิกเพื่อเปิดเสียง
+Copied	คัดลอกแล้ว
+Copy text, links, files or pictures and they line up here.	คัดลอกข้อความ ลิงก์ ไฟล์ หรือรูปภาพ แล้วจะเรียงอยู่ที่นี่
+Copy the colour under the pointer	คัดลอกสีใต้ตัวชี้
+Cycle the Windows power mode	สลับโหมดพลังงานของ Windows
+Deny	ปฏิเสธ
+Done	เสร็จ
+Drop files here	วางไฟล์ที่นี่
+File	ไฟล์
+Focus	โฟกัส
+Go live or end the stream in OBS	เริ่มหรือจบการถ่ายทอดสดใน OBS
+Hide or show the island	ซ่อนหรือแสดงเกาะ
+Hide the island	ซ่อนเกาะ
+Image	รูปภาพ
+Images	รูปภาพ
+Link	ลิงก์
+Links	ลิงก์
+Looking for lyrics…	กำลังหาเนื้อเพลง…
+Lyrics, fullscreen	เนื้อเพลง เต็มจอ
+Mic muted	ปิดไมค์อยู่
+Mic on	เปิดไมค์อยู่
+Mute or unmute the microphone	ปิดหรือเปิดเสียงไมโครโฟน
+Mute	ปิดเสียง
+Muted	ปิดเสียงอยู่
+New reminder	การเตือนใหม่
+New snippet	ข้อความสั้นใหม่
+Night light	แสงกลางคืน
+No lyrics found for this song.	ไม่พบเนื้อเพลงของเพลงนี้
+No microphone	ไม่มีไมโครโฟน
+No phones yet. Ones that open the page ask here.	ยังไม่มีโทรศัพท์ เครื่องที่เปิดหน้าเว็บจะขอเข้าร่วมที่นี่
+No speaker	ไม่มีลำโพง
+Not found	ไม่พบ
+Nothing copied yet	ยังไม่ได้คัดลอกอะไร
+Nothing of this kind	ไม่มีรายการประเภทนี้
+Nothing playing	ไม่มีอะไรเล่นอยู่
+Nothing to install: your phone's browser opens it.	ไม่ต้องติดตั้ง: เบราว์เซอร์ในโทรศัพท์เปิดได้เลย
+Nothing yet	ยังไม่มีอะไร
+Notifications and things Brim saves show up here.	การแจ้งเตือนและสิ่งที่ Brim บันทึกไว้จะแสดงที่นี่
+Now	ตอนนี้
+Off until you turn it on. You allow each phone here.	ปิดอยู่จนกว่าคุณจะเปิด คุณอนุญาตโทรศัพท์ทีละเครื่องที่นี่
+Off	ปิด
+On battery	ใช้แบตเตอรี่
+On	เปิด
+Open Brim	เปิด Brim
+Open or close the card	เปิดหรือปิดการ์ด
+PHONE REMOTE	รีโมตจากโทรศัพท์
+Parked here until you need them	พักไว้ที่นี่จนกว่าจะต้องใช้
+Pick another filter to see the rest.	เลือกตัวกรองอื่นเพื่อดูที่เหลือ
+Pinned	ปักหมุดแล้ว
+Play or pause	เล่นหรือหยุดชั่วคราว
+Play something in any app and it shows up here.	เล่นอะไรก็ได้ในแอปใดก็ได้ แล้วจะแสดงที่นี่
+Plug one in to talk	เสียบอุปกรณ์เพื่อพูดคุย
+Plugged in	เสียบปลั๊กอยู่
+Point your phone's camera at the code to download it.	ส่องกล้องโทรศัพท์ไปที่โค้ดเพื่อดาวน์โหลด
+Power	พลังงาน
+Put a file on the shelf first, then send it.	วางไฟล์บนชั้นวางก่อน แล้วค่อยส่ง
+Quit Brim	ออกจาก Brim
+Ready for calls	พร้อมรับสาย
+Recent	ล่าสุด
+Record	บันทึก
+Remove	นำออก
+SEND TO PHONE	ส่งไปยังโทรศัพท์
+Scan with your phone's camera	สแกนด้วยกล้องโทรศัพท์
+Screenshot of every screen, to Pictures and the shelf	จับภาพทุกหน้าจอ เก็บใน Pictures และชั้นวาง
+Screenshot	ภาพหน้าจอ
+Send to phone	ส่งไปยังโทรศัพท์
+Settings…	การตั้งค่า…
+Shelf	ชั้นวาง
+Show as a list	แสดงเป็นรายการ
+Show as cards	แสดงเป็นการ์ด
+Snip	ตัดภาพ
+Snippets	ข้อความสั้น
+Sound on	เปิดเสียงอยู่
+Start or stop recording in OBS	เริ่มหรือหยุดบันทึกใน OBS
+Start or stop recording the screen	เริ่มหรือหยุดบันทึกหน้าจอ
+Start, pause or resume the focus timer	เริ่ม หยุดชั่วคราว หรือทำต่อตัวจับเวลาโฟกัส
+Starting the camera…	กำลังเปิดกล้อง…
+Stop sharing	หยุดแชร์
+Stop	หยุด
+Switch to the next sound output	สลับไปยังอุปกรณ์เสียงถัดไป
+Test	ทดสอบ
+Text	ข้อความ
+Turn off	ปิด
+Turn on	เปิด
+Type an address, like music.youtube.com	พิมพ์ที่อยู่ เช่น music.youtube.com
+Type the text to keep, then Enter	พิมพ์ข้อความที่จะเก็บ แล้วกด Enter
+Your phone, as a remote for this PC	โทรศัพท์ของคุณ เป็นรีโมตของพีซีเครื่องนี้
+General	ทั่วไป
+Appearance	รูปลักษณ์
+Island	ไอแลนด์
+Panels	แผง
+Keys	ปุ่ม
+About	เกี่ยวกับ
+Search settings	ค้นหาการตั้งค่า
+SETTINGS	การตั้งค่า
+Results	ผลลัพธ์
+Language	ภาษา
+Same as Windows	ตาม Windows
+Startup	เริ่มต้น
+Start with Windows	เริ่มพร้อม Windows
+Opening	เมื่อเปิด
+Open on	เปิดที่
+Last tab	แท็บล่าสุด
+Hover delay	หน่วงเวลาเมื่อชี้
+Slim strip under full windows	แถบบางใต้หน้าต่างเต็มจอ
+Hidden until hover	ซ่อนจนกว่าจะชี้
+Reverse scrolling	เลื่อนกลับทิศ
+Hide for full-screen apps	ซ่อนเมื่อแอปเต็มจอ
+Draw with the processor	วาดด้วยหน่วยประมวลผล
+Per-app rules	กฎตามแอป
+New rule	กฎใหม่
+Show	แสดง
+Slim	บาง
+Hide	ซ่อน
+Add rule	เพิ่มกฎ
+Gamer overlay	โอเวอร์เลย์เกม
+Over every full-screen app	บนทุกแอปเต็มจอ
+Show it everywhere	แสดงทุกที่
+FPS counter	ตัวนับ FPS
+Allow…	อนุญาต…
+Download	ดาวน์โหลด
+Upload	อัปโหลด
+Clock	นาฬิกา
+Usage bars	แถบการใช้งาน
+Strip background	พื้นหลังแถบ
+Black	ดำ
+Glass	กระจก
+None	ไม่มี
+When nothing's on	เมื่อไม่มีอะไร
+Nothing	ไม่แสดงอะไร
+Cat	แมว
+Dog	หมา
+Bunny	กระต่าย
+Data	ข้อมูล
+Clipboard history	ประวัติคลิปบอร์ด
+Data folder	โฟลเดอร์ข้อมูล
+Open	เปิด
+Surface	พื้นผิว
+Glass blur	ความเบลอของกระจก
+Accent	สีเน้น
+Font	แบบอักษร
+System	ระบบ
+Music from	เพลงจาก
+Every app	ทุกแอป
+Only these	เฉพาะแอปเหล่านี้
+All but these	ยกเว้นแอปเหล่านี้
+Apps	แอป
+Visualizer	ภาพประกอบเพลง
+Pixels	พิกเซล
+Bars	แท่ง
+Progress bar	แถบความคืบหน้า
+Music background	พื้นหลังเพลง
+Cover	ปก
+Plain	เรียบ
+Lyrics in the pill	เนื้อเพลงในแคปซูล
+Song title in the pill	ชื่อเพลงในแคปซูล
+Motion	การเคลื่อนไหว
+Fluid	ลื่นไหล
+Balanced	สมดุล
+Battery saver	ประหยัดแบตเตอรี่
+Animation speed	ความเร็วแอนิเมชัน
+Relaxed	ผ่อนคลาย
+Normal	ปกติ
+Quick	เร็ว
+Corners	มุม
+Size	ขนาด
+Open size	ขนาดเมื่อเปิด
+Accessibility	การช่วยการเข้าถึง
+Reduce motion	ลดการเคลื่อนไหว
+Higher contrast text	ข้อความคอนทราสต์สูงขึ้น
+Keep notices longer	แสดงประกาศนานขึ้น
+Place	ตำแหน่งวาง
+Position	ตำแหน่ง
+Top	บน
+Left	ซ้าย
+Right	ขวา
+Along the top	ตามขอบบน
+Centre	กลาง
+Height on the side	ความสูงด้านข้าง
+Notch	รอยบาก
+Distance from the edge	ระยะห่างจากขอบ
+Screen	หน้าจอ
+Main	หลัก
+Pop-ups	ป๊อปอัป
+Notification pop-up	ป๊อปอัปการแจ้งเตือน
+Pop-up time	เวลาป๊อปอัป
+Volume	ระดับเสียง
+Hide the Windows volume pop-up	ซ่อนป๊อปอัประดับเสียงของ Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock และ Scroll Lock
+Brightness, battery and sound output	ความสว่าง แบตเตอรี่ และเอาต์พุตเสียง
+Bluetooth devices	อุปกรณ์ Bluetooth
+Live activities	กิจกรรมสด
+Calls	การโทร
+Downloads	ดาวน์โหลด
+Camera and microphone dots	จุดกล้องและไมโครโฟน
+Ignore these apps	ละเว้นแอปเหล่านี้
+Tabs	แท็บ
+Web extensions	ส่วนขยายเว็บ
+Add an extension	เพิ่มส่วนขยาย
+Load an unpacked folder	โหลดโฟลเดอร์ที่ไม่ได้แพ็ก
+Choose folder…	เลือกโฟลเดอร์…
+Choose an unpacked extension	เลือกส่วนขยายที่ไม่ได้แพ็ก
+Keep	เก็บไว้
+Forget after	ลืมหลังจาก
+Layout	เค้าโครง
+Cards	การ์ด
+List	รายการ
+Clock times	แสดงเวลา
+Mirror Windows notifications	ดึงการแจ้งเตือนของ Windows
+Notices from scripts	ประกาศจากสคริปต์
+Port	พอร์ต
+AI agents	เอเจนต์ AI
+Show AI agents	แสดงเอเจนต์ AI
+Tell me when one finishes	บอกเมื่อทำเสร็จ
+Disconnect	ตัดการเชื่อมต่อ
+Connect	เชื่อมต่อ
+Looking for OBS…	กำลังหา OBS…
+Connect to OBS	เชื่อมต่อกับ OBS
+Use OBS's own settings	ใช้การตั้งค่าของ OBS เอง
+Password	รหัสผ่าน
+Stream chat	แชตสตรีม
+Twitch channel	ช่อง Twitch
+Show new messages on the island	แสดงข้อความใหม่บนไอแลนด์
+Recording and screenshots	การบันทึกและภาพหน้าจอ
+Export folders	โฟลเดอร์ส่งออก
+Night light warning	เตือนไฟกลางคืน
+Media info on drop	ข้อมูลสื่อเมื่อวาง
+Record the microphone	บันทึกไมโครโฟน
+Record PC sound	บันทึกเสียง PC
+Recordings	ไฟล์บันทึก
+Screenshots	ภาพหน้าจอ
+Day clock	นาฬิกาวัน
+Day clock on the desktop	นาฬิกาวันบนเดสก์ท็อป
+Style	สไตล์
+Classic	คลาสสิก
+Big date	วันที่ใหญ่
+Stacked words	คำซ้อน
+Outline	เส้นขอบ
+Mono time	เวลาแบบโมโน
+Colour	สี
+Live wallpaper	วอลเปเปอร์เคลื่อนไหว
+Play a live wallpaper	เล่นวอลเปเปอร์เคลื่อนไหว
+No video chosen	ยังไม่ได้เลือกวิดีโอ
+Video	วิดีโอ
+Choose a video…	เลือกวิดีโอ…
+Choose a video	เลือกวิดีโอ
+Hue	เฉดสี
+Saturation	ความอิ่มตัว
+Brightness	ความสว่าง
+Contrast	คอนทราสต์
+As made	ตามต้นฉบับ
+Reset	รีเซ็ต
+Widgets tab	แท็บวิดเจ็ต
+Four tiles	สี่ไทล์
+Remove one first: the tab holds four	เอาออกหนึ่งอันก่อน: แท็บใส่ได้สี่อัน
+On the Widgets tab	บนแท็บวิดเจ็ต
+Desk	เดสก์
+On the desktop	บนเดสก์ท็อป
+Lock desktop widgets	ล็อกวิดเจ็ตบนเดสก์ท็อป
+Take all widgets off the desktop	เอาวิดเจ็ตทั้งหมดออกจากเดสก์ท็อป
+Take all off	เอาออกทั้งหมด
+Countdown	นับถอยหลัง
+Summer trip	ทริปหน้าร้อน
+Countdown date	วันนับถอยหลัง
+Sites to watch	เว็บไซต์ที่เฝ้าดู
+Meeting clock	นาฬิกาประชุม
+Calendar address	ที่อยู่ปฏิทิน
+Ping	Ping
+Prices	ราคา
+Currencies	สกุลเงิน
+Photos folder	โฟลเดอร์รูปภาพ
+Pictures	รูปภาพ
+Time	เวลา
+Time format	รูปแบบเวลา
+World clock	นาฬิกาโลก
+Second city	เมืองที่สอง
+Third city	เมืองที่สาม
+CPU and GPU temperature	อุณหภูมิ CPU และ GPU
+Network speed	ความเร็วเครือข่าย
+Reminders	การเตือน
+Remind me	เตือนฉัน
+Reminder sound	เสียงเตือน
+Until answered	จนกว่าจะตอบ
+Once	ครั้งเดียว
+Weather	สภาพอากาศ
+Weather look	รูปแบบสภาพอากาศ
+Minimal	มินิมอล
+Colourful	สีสัน
+No place yet	ยังไม่มีสถานที่
+Use my location	ใช้ตำแหน่งของฉัน
+Fahrenheit	ฟาเรนไฮต์
+Focus timer	ตัวจับเวลาโฟกัส
+Focus length	ระยะเวลาโฟกัส
+Break length	ระยะเวลาพัก
+Brim's Alt+Tab	Alt+Tab ของ Brim
+Ring	วงแหวน
+Fan	พัด
+Flip 3D	พลิก 3D
+Shortcuts	ทางลัด
+Not set	ยังไม่ได้ตั้ง
+Reset shortcuts	รีเซ็ตทางลัด
+Quit	ออก
+Search for a city	ค้นหาเมือง
+Searching…	กำลังค้นหา…
+Wave	คลื่น
+Comet	ดาวหาง
+Song shape	รูปทรงเพลง
+Simple	เรียบง่าย
+Hearts	หัวใจ
+Pure black	ดำสนิท
+Pure white	ขาวล้วน
+Rosé	โรเซ่
+Lavender	ลาเวนเดอร์
+Peach	พีช
+Graphite	กราไฟต์
+Acrylic	อะคริลิก
+Sakura	ซากุระ
+Candy glass	กระจกลูกกวาด
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	ไอแลนด์ ป๊อปอัปของมัน และหน้าต่างนี้ เปลี่ยนทันที ข้อความบางส่วนยังเป็นภาษาอังกฤษระหว่างที่เพิ่มคำแปล
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim เริ่มเมื่อคุณลงชื่อเข้าใช้ และอยู่เงียบ ๆ ที่ขอบจอ
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	แท็บล่าสุดเปิดการ์ดที่คุณค้างไว้ เพลงจะเปิดการ์ดเพลงเสมอ หรือวิดเจ็ตเมื่อไม่มีอะไรเล่น
+How long the pointer rests on the island before it opens.	ระยะเวลาที่ตัวชี้ค้างบนไอแลนด์ก่อนจะเปิด
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	เมื่อหน้าต่างขยายเต็มจอ ไอแลนด์จะหดเป็นเส้นบางเพื่อไม่บังแท็บหรือแถบเครื่องมือ
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	ไม่มีอะไรบนจอจนกว่าตัวชี้จะค้างตรงที่ไอแลนด์อยู่ แล้วการ์ดจะเปิดตามปกติ ป๊อปอัป การโทร การบันทึก และการดาวน์โหลดยังแสดงอยู่
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	กลับทิศล้อเมาส์บนไอแลนด์: รายการ แท็บ และระดับเสียง (เลื่อนบนไอแลนด์ที่ปิดอยู่) สำหรับเมื่อแอปของเมาส์กลับทิศไว้แล้ว
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	เกม วิดีโอ และสไลด์โชว์ที่เปิดเต็มจอได้จอทั้งหมด ไอแลนด์จะกลับมาเมื่อจบ
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	สำหรับกรอบดำรอบไอแลนด์หรือภาพกะพริบ ซึ่งมักมาจากไดรเวอร์การ์ดจอ ใช้หน่วยประมวลผลมากขึ้นเล็กน้อย มีผลเมื่อเริ่ม Brim ครั้งถัดไป: ออกจากถาดระบบแล้วเปิดใหม่
+The program's name as Windows shows it in Task Manager, without .exe.	ชื่อโปรแกรมตามที่ Windows แสดงในตัวจัดการงาน ไม่ต้องมี .exe
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	สิ่งที่ไอแลนด์ทำเมื่อแอปอยู่ด้านหน้า: แสดงตามปกติ พักเป็นเส้นบาง หรือซ่อน
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	ในเกมเต็มจอ แสดงแถบบางของ FPS, CPU, GPU, RAM, ดาวน์โหลด และเวลา แทนการซ่อน ตั้งเกมเป็นแบบไม่มีขอบหรือหน้าต่างเต็มจอ: ไม่มีอะไรวาดทับโหมดเต็มจอแบบเอกสิทธิ์ได้
+Browsers and videos too, not only games.	รวมถึงเบราว์เซอร์และวิดีโอ ไม่ใช่แค่เกม
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	แสดงแถบตลอดเวลา รวมถึงบนเดสก์ท็อป ชี้ที่แถบแล้วการ์ดจะเปิดตามปกติ
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	การนับเฟรมของเกมต้องอนุญาตครั้งเดียว: อนุญาตจะเพิ่มคุณเข้ากลุ่ม Performance Log Users ของ Windows หลังจาก Windows ขอความยินยอมจากผู้ดูแล
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	ถ้าคุณอนุญาตแล้ว ให้ออกจากระบบ Windows แล้วเข้าใหม่ จากนั้นปิดและเปิด Brim อีกครั้ง ก่อนหน้านั้น FPS จะแสดงขีด
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	กำลังนับ เกมที่วาดด้วย Direct3D แสดงเฟรมต่อวินาที เกมอื่นแสดงขีด
+Frames per second of the game in front. Turn FPS on below.	เฟรมต่อวินาทีของเกมที่อยู่ด้านหน้า เปิด FPS ด้านล่าง
+A thin bar under CPU, GPU and RAM.	แถบบางใต้ CPU, GPU และ RAM
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	ดำอ่านง่ายบนทุกเกม กระจกคงพื้นผิวของไอแลนด์ ไม่มีจะเหลือแค่ข้อความ
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	เมื่อไม่มีเพลง ตัวจับเวลา หรือการบันทึก ไอแลนด์จะพักเป็นเส้นบาง หรือมีสัตว์เลี้ยงที่เดินไปมา นั่ง กะพริบตา และงีบหลับ
+Remove every clip that isn't pinned.	ลบทุกคลิปที่ไม่ได้ปักหมุด
+Settings, clipboard pictures and the island's log live here.	การตั้งค่า รูปในคลิปบอร์ด และบันทึกของไอแลนด์อยู่ที่นี่
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	สีของไอแลนด์และหน้าต่างนี้ กระจก อะคริลิก และกระจกลูกกวาดจะเบลอสิ่งที่อยู่ด้านหลังไอแลนด์ และจะไม่ติดในภาพหน้าจอหรือการบันทึก จึงไม่เบลอตัวเอง
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	ความนุ่มของการเบลอด้านหลังไอแลนด์บนพื้นผิวโปร่งแสง ต่ำกว่าคือชัดกว่า
+The dot under the open tab, the visualizer, progress and highlights.	จุดใต้แท็บที่เปิด ภาพประกอบเพลง ความคืบหน้า และไฮไลต์
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	การ์ดเพลงจะตามเครื่องเล่นใด เพื่อไม่ให้วิดีโอในเบราว์เซอร์หรือเกมแย่งไป
+Names separated by commas, as Windows reports them.	ชื่อคั่นด้วยจุลภาค ตามที่ Windows รายงาน
+What moves on the resting pill while music plays.	สิ่งที่เคลื่อนไหวบนแคปซูลขณะเพลงเล่น
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	วิธีที่การ์ดเพลงแสดงความคืบหน้า คลื่นจะกระเพื่อมขณะเล่นและแบนเมื่อหยุดชั่วคราว พิกเซลระยิบระยับไปถึงหัวที่สว่าง ดาวหางลากหางที่จางลงกับหัวที่เต้น รูปทรงเพลงวาดเพลงเป็นแถวของแท่ง เรียบง่ายเป็นเส้นธรรมดา หัวใจเติมทีละดวง
+Soft streaks of the cover's colours behind the music card, or the plain surface.	ริ้วนุ่ม ๆ สีของปกอยู่ด้านหลังการ์ดเพลง หรือพื้นผิวเรียบ
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	ขณะเพลงเล่น บรรทัดที่กำลังร้องจะแสดงในแคปซูล เนื้อเพลงมาจาก LRCLIB มีเพียงชื่อเพลงและศิลปินที่ออกจาก PC นี้
+Show the song's name between the cover and the visualizer.	แสดงชื่อเพลงระหว่างปกกับภาพประกอบเพลง
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	ลื่นไหลจะเด้งเปิดเล็กน้อยที่อัตราเฟรมสูงสุดของจอ สมดุลเด้งน้อยลงและวาดที่ 60 เฟรมต่อวินาที ประหยัดแบตเตอรี่ไม่เด้ง วาดที่ 30 และชะลอเอฟเฟกต์รอบข้าง
+How quickly the island grows open and shrinks back.	ความเร็วที่ไอแลนด์ขยายเปิดและหดกลับ
+From square to fully round. The pill and the open card both follow it.	ตั้งแต่เหลี่ยมจนกลมสุด ทั้งแคปซูลและการ์ดที่เปิดจะตามไปด้วย
+The pill, the card, this window and all their text scale together.	แคปซูล การ์ด หน้าต่างนี้ และข้อความทั้งหมดปรับขนาดไปพร้อมกัน
+How big the card is when the island opens. The resting pill keeps its size.	ขนาดของการ์ดเมื่อไอแลนด์เปิด แคปซูลที่พักอยู่คงขนาดเดิม
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	ไม่เด้งเมื่อไอแลนด์เปิดหรือปิด และไม่มีอะไรเต้น ลอย หรือระยิบระยับ เปิดอัตโนมัติด้วยเมื่อปิดเอฟเฟกต์ภาพเคลื่อนไหวของ Windows
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	ข้อความรองวาดให้สว่างขึ้นบนไอแลนด์และที่นี่ เปิดอัตโนมัติด้วยเมื่อใช้ธีมคอนทราสต์ของ Windows
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	ป๊อปอัป การแจ้งเตือน และประกาศอื่น ๆ อยู่บนไอแลนด์นานขึ้นสองเท่า เพื่อให้มีเวลาอ่าน
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	กลางด้านบน หรือตั้งตรงชิดด้านซ้ายหรือขวาของจอ ซึ่งจะเปิดออกด้านข้างเป็นการ์ดเดียวกัน
+Where on the top edge the island sits.	ตำแหน่งของไอแลนด์บนขอบบน
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	จากบนสุดถึงล่างสุดของจอ ช่วงกลางไม่รบกวนปุ่มเริ่ม ปุ่มปิด และการจัดหน้าต่างที่มุม
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	ที่ด้านบน แนบชิดขอบจอเหมือนรอยบาก ด้านบนเหลี่ยมและไหล่โค้ง แทนแคปซูลลอย
+Space between the screen's edge and the island.	ระยะห่างระหว่างขอบจอกับไอแลนด์
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	หน้าจอที่ไอส์แลนด์อยู่ ทุกหน้าจอจะวางไอส์แลนด์ไว้บนแต่ละหน้าจอ แอปเต็มจอจะเก็บเฉพาะอันบนหน้าจอของมัน หน้าจอที่ถอดออกจะส่งไอส์แลนด์ไปที่หน้าจอหลัก
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	การแจ้งเตือนใหม่และสิ่งที่ Brim บันทึกจะแสดงบนไอแลนด์ที่ปิดอยู่ครู่หนึ่ง ชี้ค้างไว้เพื่อเปิด
+How long a pop-up stays.	ป๊อปอัปอยู่นานเท่าใด
+Show the volume on the island when it changes.	แสดงระดับเสียงบนไอแลนด์เมื่อเปลี่ยน
+Brim takes the volume keys itself, so only the island shows the change.	Brim รับปุ่มระดับเสียงเอง จึงมีแค่ไอแลนด์ที่แสดงการเปลี่ยน
+Show when they turn on or off.	แสดงเมื่อเปิดหรือปิด
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	แสดงความสว่างเมื่อเปลี่ยน เมื่อเสียบหรือถอดสายชาร์จหรือแบตเตอรี่ใกล้หมด และลำโพงหรือหูฟังใดที่กำลังเล่นเสียง
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	การเชื่อมต่อและตัดการเชื่อมต่อ พร้อมระดับแบต สำหรับอุปกรณ์ที่รายงานต่อ Windows
+While another app uses the microphone, the island shows it with a call timer.	ขณะที่แอปอื่นใช้ไมโครโฟน ไอแลนด์จะแสดงพร้อมตัวจับเวลาการโทร
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	ขณะที่เบราว์เซอร์ดาวน์โหลดลงโฟลเดอร์ดาวน์โหลด ไอแลนด์จะแสดงไฟล์และขนาดที่ได้แล้ว แล้วบอกเมื่อเสร็จ
+A green dot while another app uses the camera, an orange one for the microphone.	จุดเขียวเมื่อแอปอื่นใช้กล้อง จุดส้มเมื่อใช้ไมโครโฟน
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	แอปที่เปิดไมโครโฟนหรือกล้องค้างไว้เบื้องหลัง ใส่ชื่อคั่นด้วยจุลภาค เพื่อให้จุดติดเฉพาะเมื่อใช้งานจริง
+What's playing in any app, with controls.	สิ่งที่กำลังเล่นในแอปใดก็ได้ พร้อมปุ่มควบคุม
+Your sites in a small browser under the island, signed in.	เว็บไซต์ของคุณในเบราว์เซอร์เล็กใต้ไอแลนด์ ลงชื่อเข้าไว้แล้ว
+What the island has announced, newest first.	สิ่งที่ไอแลนด์ประกาศ ใหม่สุดก่อน
+A shelf for files, and Send to phone.	ชั้นวางไฟล์ และส่งไปโทรศัพท์
+What you copied, ready to copy again.	สิ่งที่คุณคัดลอก พร้อมคัดลอกอีกครั้ง
+Today, a focus timer, weather and system stats.	วันนี้ ตัวจับเวลาโฟกัส สภาพอากาศ และสถิติระบบ
+Brightness, volume, radios and power mode.	ความสว่าง ระดับเสียง สัญญาณไร้สาย และโหมดพลังงาน
+Screenshot, snip, record, and six favourites.	ภาพหน้าจอ ตัดภาพ บันทึก และรายการโปรดหกรายการ
+Your phone as a touchpad and remote.	โทรศัพท์ของคุณเป็นทัชแพดและรีโมต
+Mic mute, devices and a camera mirror.	ปิดเสียงไมค์ อุปกรณ์ และกระจกกล้อง
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	วางลิงก์ Chrome Web Store หรือ Edge Add-ons ของส่วนขยาย แล้วกดเพิ่มบนหน้าที่เปิด ตัวบล็อกโฆษณาและ Dark Reader เหมาะที่สุด: หน้าต่างเว็บไซต์ไม่มีแถบเครื่องมือ
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	นั่นไม่ใช่ลิงก์ Chrome Web Store หรือ Edge Add-ons ไปยังหน้าส่วนขยาย
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	โฟลเดอร์ที่มี manifest.json สำหรับส่วนขยายที่ไม่อยู่ในสโตร์หรือที่คุณกำลังสร้าง โหลดเมื่อหน้าต่างเว็บไซต์เปิดครั้งถัดไป
+How many clips to keep. Pinned clips don't count and never expire.	จำนวนคลิปที่เก็บ คลิปที่ปักหมุดไม่นับและไม่หมดอายุ
+Clips older than this are dropped.	คลิปที่เก่ากว่านี้จะถูกลบ
+Cards in a row, or a compact list.	การ์ดเรียงแถว หรือรายการแบบกะทัดรัด
+Copy Windows notifications into the island and its Notifications tab.	คัดลอกการแจ้งเตือน Windows มาที่ไอแลนด์และแท็บการแจ้งเตือน
+Notifications show the time they came in, like 14:05, instead of how long ago.	การแจ้งเตือนแสดงเวลาที่มาถึง เช่น 14:05 แทนว่าผ่านมานานเท่าใด
+Takes effect when Brim next starts.	มีผลเมื่อเริ่ม Brim ครั้งถัดไป
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	เอเจนต์เขียนโค้ดบนไอแลนด์: แคปซูลแสดงเอเจนต์ที่ทำงานอยู่ และประกาศบอกเมื่อมันต้องการคุณ Claude Code เชื่อมต่อด้านล่าง เครื่องมือของคุณเองส่งอินพุต hook ไปที่ /agent บนพอร์ตประกาศได้ โดยระบุชื่อตัวเองในส่วนหัว X-Agent
+A notice when an agent ends its turn, not only when it needs you.	ประกาศเมื่อเอเจนต์จบรอบ ไม่ใช่เฉพาะเมื่อต้องการคุณ
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	เชื่อมต่อแล้ว: hook ของ Brim อยู่ในการตั้งค่าของ Claude Code ตัดการเชื่อมต่อจะเอาออกเฉพาะส่วนนั้น
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	เพิ่ม hook ในการตั้งค่าของ Claude Code เพื่อบอก Brim ว่ากำลังทำอะไร จะเก็บสำเนาไฟล์ไว้ก่อน
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC หรือ LIVE พร้อมเวลาและฉากในแคปซูล และทางลัด (ใต้ปุ่ม) สำหรับเริ่มและหยุด ใน OBS ให้ติ๊ก Tools → WebSocket Server Settings → Enable WebSocket server
+On: the port and password are read from OBS on this PC. Off: type them below.	เปิด: อ่านพอร์ตและรหัสผ่านจาก OBS บน PC นี้ ปิด: พิมพ์ด้านล่าง
+OBS's WebSocket port, 4455 unless changed.	พอร์ต WebSocket ของ OBS คือ 4455 หากไม่ได้เปลี่ยน
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	เว้นว่างถ้าปิดการยืนยันตัวตนใน OBS เก็บไว้บน PC นี้ในการตั้งค่าของ Brim
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	ชื่อช่องหรือลิงก์ twitch.tv อ่านอย่างเดียว ไม่ต้องลงชื่อเข้า: โพสต์อะไรไม่ได้
+Each new message shows for a few seconds while the island is closed.	ข้อความใหม่แต่ละข้อความแสดงสองสามวินาทีขณะไอแลนด์ปิด
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	ที่ที่โปรแกรมตัดต่อเขียนไฟล์เรนเดอร์ คั่นด้วยอัฒภาค ไฟล์ที่กำลังโตตรงนั้นจะแสดงบนไอแลนด์เหมือนการดาวน์โหลด และป๊อปอัปจะบอกเมื่อเสร็จ
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	เมื่อ Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita หรือ Blender อยู่ด้านหน้าขณะเปิดไฟกลางคืน ไอแลนด์จะบอก พร้อมปุ่มปิด
+Drop one photo or video on the shelf and the island says its size, length and file size.	วางรูปหรือวิดีโอหนึ่งไฟล์บนชั้นวาง แล้วไอแลนด์จะบอกขนาด ความยาว และขนาดไฟล์
+Your voice goes into screen recordings.	เสียงของคุณจะอยู่ในการบันทึกหน้าจอ
+What the PC plays goes into screen recordings too.	เสียงที่ PC เล่นจะอยู่ในการบันทึกหน้าจอด้วย
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	วัน วันที่ และเวลาตัวใหญ่บนวอลเปเปอร์ ใต้ทุกหน้าต่าง ลากเพื่อย้าย เลื่อนบนนาฬิกาเพื่อปรับขนาด
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	คลาสสิกเว้นระยะชื่อวันเป็นตัวพิมพ์ใหญ่ วันที่ใหญ่ทำตัวเลขวันให้ใหญ่และที่เหลืออยู่ข้าง ๆ คำซ้อนให้วัน วันที่ และเวลาคนละบรรทัด เส้นขอบวาดชื่อวันเป็นตัวอักษรกลวง เวลาแบบโมโนแสดงเวลาด้วยตัวเลขใหญ่เท่ากัน คลิกขวาที่นาฬิกาบนเดสก์ท็อปเพื่อกลับมาที่นี่
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	เลือกตรงไหนก็ได้บนวงล้อ: ตรงกลางคือสีขาว แถบด้านล่างไล่จากดำถึงสว่างสุด
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	วิดีโอของคุณเองเล่นอยู่หลังไอคอนเดสก์ท็อปบนจอหลัก หยุดชั่วคราวเมื่อหน้าต่างบังเดสก์ท็อปหรือเกมอยู่ด้านหน้า และคืนหน่วยความจำหลังจากไม่มีใครเห็นได้หนึ่งนาที
+Off.	ปิด
+Choose a video to start.	เลือกวิดีโอเพื่อเริ่ม
+Turns every colour around the colour wheel: 180 makes blue orange.	หมุนทุกสีรอบวงล้อสี: 180 ทำให้สีน้ำเงินเป็นสีส้ม
+Less colour to the left, more to the right. 100 is the video as made.	สีน้อยลงทางซ้าย มากขึ้นทางขวา 100 คือวิดีโอตามต้นฉบับ
+Darker below 0, lighter above it.	มืดลงเมื่อต่ำกว่า 0 สว่างขึ้นเมื่อสูงกว่า
+100 is the video as made.	100 คือวิดีโอตามต้นฉบับ
+All four back to the video's own colours.	คืนทั้งสี่ค่าเป็นสีเดิมของวิดีโอ
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	ไทล์ที่ปักหมุดและนาฬิกาวันอยู่กับที่ ลากไม่มีผล คลิกขวาที่ไทล์ที่ปักหมุดเพื่อเอาออกจากเดสก์ท็อป
+The tiles leave the desktop; they stay on the Widgets tab.	ไทล์ออกจากเดสก์ท็อป แต่ยังอยู่บนแท็บวิดเจ็ต
+What the Countdown widget counts down to: a trip, an exam, a launch.	วิดเจ็ตนับถอยหลังนับไปถึงอะไร: ทริป การสอบ การเปิดตัว
+The day it counts to, written year-month-day, like 2026-12-25.	วันที่นับไปถึง เขียนเป็นปี-เดือน-วัน เช่น 2026-12-25
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	สูงสุดสามรายการ คั่นด้วยจุลภาค วิดเจ็ตตรวจเว็บไซต์จะถามแต่ละเว็บทุกนาทีว่ายังทำงานไหม ส่งไปแค่ที่อยู่ เหมือนการเข้าชมทั่วไป
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	ระหว่างการโทรที่ทับกับนัดในปฏิทินนั้น แคปซูลจะแสดงว่าการประชุมเหลือเวลาเท่าใด
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	สำหรับวิดเจ็ตถัดไป: ที่อยู่ .ics ส่วนตัวที่ปฏิทินของคุณให้มา (Google: การตั้งค่า → ปฏิทินของคุณ → ที่อยู่ลับในรูปแบบ iCal) เก็บไว้บน PC นี้และอ่านทุก 15 นาที
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	สิ่งที่วิดเจ็ต Ping จับเวลา: ชื่อหรือที่อยู่ ใส่ :พอร์ต สำหรับเซิร์ฟเวอร์เกม เว้นว่างจะใช้ Cloudflare (one.one.one.one)
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	สูงสุดสามสัญลักษณ์สำหรับวิดเจ็ตราคา: หุ้น (AAPL) เหรียญ (BTC) คู่สกุลเงิน (EURUSD) หรือดัชนี (^GSPC) ใส่ราคาเพื่อให้แจ้งเมื่อข้าม: BTC>70000 หรือ AAPL<180 อ่านจาก Yahoo Finance ทุกสองนาทีขณะวิดเจ็ตแสดง หรือตลอดเมื่อมีการแจ้งเตือน
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	ที่ที่วิดเจ็ตรูปภาพหารูป รวมโฟลเดอร์ย่อย เว้นว่างจะใช้โฟลเดอร์รูปภาพของคุณ ไม่มีอะไรออกจาก PC นี้
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	ระบบตามการตั้งค่าภูมิภาคของ Windows ทุกนาฬิกาที่ Brim แสดงจะตามนี้: ไอแลนด์ วิดเจ็ต นาฬิกาวัน และการเตือน
+A city the Clock widget shows under your own time.	เมืองที่วิดเจ็ตนาฬิกาแสดงใต้เวลาของคุณ
+With two or three cities the Clock widget lists them beside your time.	เมื่อมีสองหรือสามเมือง วิดเจ็ตนาฬิกาจะแสดงข้างเวลาของคุณ
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	แสดงในสถิติระบบเมื่อ PC รายงาน: CPU จากโซนความร้อนของ Windows, GPU จากไดรเวอร์ NVIDIA
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	เมกะไบต์ต่อวินาทีแบบที่การดาวน์โหลดแสดง หรือเมกะบิตแบบที่การทดสอบความเร็วและแพ็กเกจอินเทอร์เน็ตใช้
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	เมื่อถึงเวลา ไอแลนด์จะแสดงพร้อมเลื่อนเตือนและเสร็จ จนกว่าจะตอบ จะดังทุก 15 วินาทีนานสุดหนึ่งนาที
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	มินิมอลอยู่บนไทล์เหมือนตัวอื่น สีสันระบายไทล์ด้วยสีของท้องฟ้า
+Show temperatures in °F instead of °C.	แสดงอุณหภูมิเป็น °F แทน °C
+Minutes of work per round.	นาทีทำงานต่อรอบ
+Minutes of rest after each round.	นาทีพักหลังแต่ละรอบ
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab แสดงหน้าต่างตามสไตล์ด้านล่าง ตัวที่เลือกอยู่ด้านหน้า Tab หรือลูกศรเพื่อไปต่อ ปล่อย Alt เพื่อสลับ Esc เพื่ออยู่ที่เดิม หรือคลิกหน้าต่าง เมื่อปิดจะใช้ตัวสลับของ Windows
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	วงแหวนหมุนหน้าต่างรอบวง พัดกางออกเหมือนไพ่ในมือ พลิก 3D ซ้อนเอียงแล้วพลิกไปทีละอัน
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	กดปุ่มใหม่พร้อม Ctrl หรือ Alt Esc ยกเลิก Backspace ล้าง
+Not set. Click to give it a shortcut.	ยังไม่ได้ตั้ง คลิกเพื่อกำหนดทางลัด
+Another app already uses this shortcut. Click it to pick another.	แอปอื่นใช้ทางลัดนี้อยู่แล้ว คลิกเพื่อเลือกอันอื่น
+Click the keys to change them.	คลิกที่ปุ่มเพื่อเปลี่ยน
+Put every shortcut back to how Brim came.	คืนทุกทางลัดเป็นค่าเริ่มต้นของ Brim
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	ไอแลนด์ที่ลอยอยู่ขอบจอ Windows: เพลง เว็บ การแจ้งเตือน ไฟล์ คลิปบอร์ด วิดเจ็ต การควบคุมด่วน ตัวเปิดแอป และการตรวจก่อนโทร เขียนด้วย Rust
+Close the island until you start Brim again.	ปิดไอแลนด์จนกว่าคุณจะเปิด Brim อีกครั้ง
+Preview. Changes apply to the island right away.	ตัวอย่าง การเปลี่ยนแปลงใช้กับไอแลนด์ทันที
+Today	วันนี้
+The date, the week number and this week.	วันที่ เลขสัปดาห์ และสัปดาห์นี้
+A Pomodoro timer you start on the island.	ตัวจับเวลาโพโมโดโรที่เริ่มบนไอแลนด์
+Now, and today's high and low.	ตอนนี้ และอุณหภูมิสูงสุด ต่ำสุดวันนี้
+System stats	สถิติระบบ
+CPU, GPU and memory as they move.	CPU, GPU และหน่วยความจำขณะเปลี่ยนแปลง
+The time in big digits, with the day.	เวลาตัวเลขใหญ่ พร้อมวัน
+Analog clock	นาฬิกาเข็ม
+A plain clock face with two hands.	หน้าปัดเรียบ ๆ มีสองเข็ม
+To do	สิ่งที่ต้องทำ
+A short list you tick off.	รายการสั้น ๆ ที่ติ๊กออกได้
+Note	โน้ต
+A sticky note. Click it to write.	กระดาษโน้ต คลิกเพื่อเขียน
+Days left until a date you set.	จำนวนวันที่เหลือจนถึงวันที่คุณตั้ง
+Progress	ความคืบหน้า
+How much of today, the week, the month and the year has gone.	วันนี้ สัปดาห์ เดือน และปีผ่านไปเท่าใดแล้ว
+Battery	แบตเตอรี่
+This PC's charge and whether it's plugged in.	แบตของ PC นี้ และเสียบปลั๊กอยู่หรือไม่
+Sun and moon	พระอาทิตย์และพระจันทร์
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	พระอาทิตย์ขึ้น ตก ช่วงกลางวัน และดวงจันทร์คืนนี้ ตามสถานที่สภาพอากาศ
+Music cover	ปกเพลง
+The song playing as its cover, with play and skip.	เพลงที่เล่นอยู่เป็นภาพปก พร้อมเล่นและข้าม
+Photos	รูปภาพ
+Your pictures, a new one every half minute.	รูปของคุณ เปลี่ยนรูปทุกครึ่งนาที
+Plain weather	สภาพอากาศแบบข้อความ
+The temperature, the sky and today's high and low, in words.	อุณหภูมิ ท้องฟ้า และสูงสุด ต่ำสุดวันนี้ เป็นคำพูด
+The weekday in spaced capitals, with the date and time.	ชื่อวันเป็นตัวพิมพ์ใหญ่เว้นระยะ พร้อมวันที่และเวลา
+Up to three stocks, coins or currency pairs, and how they've moved today.	หุ้น เหรียญ หรือคู่สกุลเงินสูงสุดสามรายการ และการเปลี่ยนแปลงวันนี้
+Batteries	แบตเตอรี่ทั้งหมด
+This PC, headphones, mouse and more: whatever reports its charge.	PC นี้ หูฟัง เมาส์ และอื่น ๆ ที่รายงานระดับแบต
+Play time	เวลาเล่น
+How long you've played full-screen games today, counted on your PC only.	วันนี้คุณเล่นเกมเต็มจอนานเท่าใด นับบน PC ของคุณเท่านั้น
+Up next	ถัดไป
+What's left on today's calendar, from a calendar address you add.	สิ่งที่เหลือในปฏิทินวันนี้ จากที่อยู่ปฏิทินที่คุณเพิ่ม
+Screen time	เวลาหน้าจอ
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	วันนี้คุณใช้ PC นี้นานเท่าใด และแอปที่ใช้มากที่สุด นับที่นี่ เก็บที่นี่
+Currency rates	อัตราแลกเปลี่ยน
+Up to three exchange rates you pick, updated daily.	อัตราแลกเปลี่ยนที่คุณเลือกสูงสุดสามรายการ อัปเดตทุกวัน
+Spinning record	แผ่นเสียงหมุน
+The song playing as a record that turns while it plays.	เพลงที่เล่นอยู่เป็นแผ่นเสียงที่หมุนขณะเล่น
+Calculator	เครื่องคิดเลข
+Type a sum; Enter keeps the answer to go on from.	พิมพ์โจทย์ Enter เก็บคำตอบไว้คิดต่อ
+How quickly the internet answers, and the last two minutes.	อินเทอร์เน็ตตอบเร็วแค่ไหน และสองนาทีล่าสุด
+Website check	ตรวจเว็บไซต์
+Whether a site you set is up, and how fast it answers.	เว็บไซต์ที่คุณตั้งทำงานอยู่ไหม และตอบเร็วแค่ไหน
+Air quality	คุณภาพอากาศ
+The European air quality index and fine dust, for your weather place.	ดัชนีคุณภาพอากาศยุโรปและฝุ่นละเอียด ตามสถานที่สภาพอากาศ
+Offline	ออฟไลน์
+Nothing here reports a charge	ไม่มีอะไรรายงานระดับแบต
+No games yet	ยังไม่มีเกม
+Counting from now	นับตั้งแต่ตอนนี้
+All day	ทั้งวัน
+same time	เวลาเดียวกัน
+New moon	เดือนดับ
+Waxing crescent	จันทร์เสี้ยวข้างขึ้น
+First quarter	ครึ่งดวงข้างขึ้น
+Waxing gibbous	ข้างขึ้นเกือบเต็มดวง
+Full moon	เดือนเต็มดวง
+Waning gibbous	ข้างแรมเกือบเต็มดวง
+Last quarter	ครึ่งดวงข้างแรม
+Waning crescent	จันทร์เสี้ยวข้างแรม
+Set sites in Settings → Widgets	ตั้งเว็บไซต์ใน การตั้งค่า → วิดเจ็ต
+Checking…	กำลังตรวจ…
+Down	ล่ม
+Pick a weather place first	เลือกสถานที่สภาพอากาศก่อน
+Reading…	กำลังอ่าน…
+Something to do, then Enter	สิ่งที่ต้องทำ แล้วกด Enter
+Nothing yet. Press + to add.	ยังไม่มีอะไร กด + เพื่อเพิ่ม
+A note. Click to write.	โน้ต คลิกเพื่อเขียน
+Set what and when in Settings → Widgets.	ตั้งว่าอะไรและเมื่อไหร่ใน การตั้งค่า → วิดเจ็ต
+day to go	วันที่เหลือ
+days to go	วันที่เหลือ
+days since	วันที่ผ่านมา
+Set a weather place for sunrise and sunset.	ตั้งสถานที่สภาพอากาศเพื่อดูเวลาพระอาทิตย์ขึ้นและตก
+The sun doesn't set or rise today	วันนี้พระอาทิตย์ไม่ตกหรือไม่ขึ้น
+Pick a weather place in Settings → Widgets	เลือกสถานที่สภาพอากาศใน การตั้งค่า → วิดเจ็ต
+Getting the weather…	กำลังดึงสภาพอากาศ…
+Add a calendar address in Settings → Widgets	เพิ่มที่อยู่ปฏิทินใน การตั้งค่า → วิดเจ็ต
+Reading your calendar…	กำลังอ่านปฏิทินของคุณ…
+Nothing else today	วันนี้ไม่มีอะไรแล้ว
+Add symbols in Settings → Widgets	เพิ่มสัญลักษณ์ใน การตั้งค่า → วิดเจ็ต
+Fetching…	กำลังดึงข้อมูล…
+Rates	อัตรา
+Pick currencies in Settings → Widgets	เลือกสกุลเงินใน การตั้งค่า → วิดเจ็ต
+No pictures found yet	ยังไม่พบรูปภาพ
+Day	วัน
+Week	สัปดาห์
+Month	เดือน
+Year	ปี
+This PC	PC นี้
+No battery: this PC runs on mains power.	ไม่มีแบตเตอรี่: PC นี้ใช้ไฟบ้าน
+Charging	กำลังชาร์จ
+MONDAY	วันจันทร์
+TUESDAY	วันอังคาร
+WEDNESDAY	วันพุธ
+THURSDAY	วันพฤหัสบดี
+FRIDAY	วันศุกร์
+SATURDAY	วันเสาร์
+SUNDAY	วันอาทิตย์
+Monday	วันจันทร์
+Tuesday	วันอังคาร
+Wednesday	วันพุธ
+Thursday	วันพฤหัสบดี
+Friday	วันศุกร์
+Saturday	วันเสาร์
+Sunday	วันอาทิตย์
+January	มกราคม
+February	กุมภาพันธ์
+March	มีนาคม
+April	เมษายน
+May	พฤษภาคม
+June	มิถุนายน
+July	กรกฎาคม
+August	สิงหาคม
+September	กันยายน
+October	ตุลาคม
+November	พฤศจิกายน
+December	ธันวาคม
+MON	จ.
+TUE	อ.
+WED	พ.
+THU	พฤ.
+FRI	ศ.
+SAT	ส.
+SUN	อา.
+JANUARY	มกราคม
+FEBRUARY	กุมภาพันธ์
+MARCH	มีนาคม
+APRIL	เมษายน
+MAY	พฤษภาคม
+JUNE	มิถุนายน
+JULY	กรกฎาคม
+AUGUST	สิงหาคม
+SEPTEMBER	กันยายน
+OCTOBER	ตุลาคม
+NOVEMBER	พฤศจิกายน
+DECEMBER	ธันวาคม
+JAN	ม.ค.
+FEB	ก.พ.
+MAR	มี.ค.
+APR	เม.ย.
+JUN	มิ.ย.
+JUL	ก.ค.
+AUG	ส.ค.
+SEP	ก.ย.
+OCT	ต.ค.
+NOV	พ.ย.
+DEC	ธ.ค.
+Clear sky	ท้องฟ้าแจ่มใส
+Partly cloudy	มีเมฆบางส่วน
+Cloudy	มีเมฆมาก
+Fog	หมอก
+Drizzle	ฝนปรอย
+Rain	ฝน
+Snow	หิมะ
+Showers	ฝนซู่
+Thunderstorm	พายุฝนฟ้าคะนอง
+Nothing set. Type what and when, then Enter.	ยังไม่ได้ตั้ง พิมพ์ว่าอะไรและเมื่อไหร่ แล้วกด Enter
+In 10 min	อีก 10 นาที
+In an hour	อีกหนึ่งชั่วโมง
+Tomorrow 9:00	พรุ่งนี้ 9:00
+Double-click to reset	ดับเบิลคลิกเพื่อรีเซ็ต
+Break	พัก
+Pick a place	เลือกสถานที่
+Needs you	ต้องการคุณ
+On a call	กำลังโทร
+Snooze	เลื่อนเตือน
+Remind me again in 10 minutes	เตือนอีกครั้งใน 10 นาที
+Battery low	แบตเตอรี่ต่ำ
+Couldn't read the screen	อ่านหน้าจอไม่ได้
+Screenshot saved	บันทึกภาพหน้าจอแล้ว
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	เปิด
+OFF	ปิด
+Focus session done	จบช่วงโฟกัสแล้ว
+Break's over	หมดเวลาพัก
+Ready for another round	พร้อมสำหรับรอบใหม่
+Reminder	การเตือน
+Recording saved	บันทึกการอัดแล้ว
+Sent to your phone	ส่งไปยังโทรศัพท์แล้ว
+{} chars	{} อักขระ
+{} and {} more	{} และอีก {} รายการ
+Picture {}×{}	รูปภาพ {}×{}
+{} asks to join	{} ขอเข้าร่วม
+and {} more	และอีก {} รายการ
+Downloaded {}×	ดาวน์โหลดแล้ว {}×
+Stop  {}	หยุด  {}
+peak {} ms	สูงสุด {} ms
+Down · {}	ล่ม · {}
+Answers {}	ตอบ {}
+{}h {}m of daylight	กลางวัน {} ชม. {} นาที
+Today {}° to {}°	วันนี้ {}° ถึง {}°
+{}h {}m left	เหลือ {} ชม. {} นาที
+{} min left	เหลือ {} นาที
+{}: drop outside to pin	{}: ลากออกไปปล่อยเพื่อปักหมุด
+{} h {} min	{} ชม. {} นาที
+{} min	{} นาที
+Next: {}, in {}	ถัดไป: {} ในอีก {}
+in {} h {} min	ในอีก {} ชม. {} นาที
+in {} min	ในอีก {} นาที
+{} min, then back to it	{} นาที แล้วกลับมาทำต่อ
+{} + {} min	{} + {} นาที
+Week {}	สัปดาห์ที่ {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	ใช้กล้องไม่ได้: {} ตรวจสอบการตั้งค่า Windows > ความเป็นส่วนตัวและความปลอดภัย > กล้อง
+Can't reach Twitch: {}	เชื่อมต่อ Twitch ไม่ได้: {}
+Port {} is busy: {}	พอร์ต {} ไม่ว่าง: {}
+Windows wouldn't start counting (error {}).	Windows ไม่เริ่มนับ (ข้อผิดพลาด {})
+{} copied	คัดลอก {} แล้ว
+Power mode: {}	โหมดพลังงาน: {}
+{} needs you	{} ต้องการคุณ
+{} is done	{} เสร็จแล้ว
+Night light is on: colours in {} look warmer than they are	แสงกลางคืนเปิดอยู่: สีใน {} ดูอุ่นกว่าความจริง
+{} connected · {}%	{} เชื่อมต่อแล้ว · {}%
+{} disconnected	{} ตัดการเชื่อมต่อแล้ว
+Downloaded {}	ดาวน์โหลด {} แล้ว
+Finished {}	{} เสร็จแล้ว
+{} minute break	พัก {} นาที
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows ปฏิเสธการเข้าถึงการแจ้งเตือนของแอปนี้ ({}) Windows แชร์การแจ้งเตือนกับแอปแบบแพ็กเกจ (MSIX) เท่านั้น
+OBS didn't answer: {}	OBS ไม่ตอบ: {}
+OBS closed the connection: {}	OBS ปิดการเชื่อมต่อ: {}
+No rate for {}	ไม่มีอัตราสำหรับ {}
+The feed answered {}	ฟีดตอบกลับ {}
+No price for {}	ไม่มีราคาสำหรับ {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	คั่นชื่อด้วยจุลภาค กำลังเล่น: {}
+{}. Restart Brim once it's free.	{} เริ่ม Brim ใหม่เมื่อพอร์ตว่าง
+Connected{}.	เชื่อมต่อแล้ว{}
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	เลือกแล้ว {} จาก 4 คลิกตัวเลขเพื่อเอาออก + เพื่อเพิ่ม เรียงตามลำดับที่เพิ่ม เดสก์ปักไทล์ไว้บนเดสก์ท็อปใต้หน้าต่าง ลากไปที่นั่นเพื่อย้าย
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{} พยากรณ์จาก Open-Meteo มีเพียงสถานที่ที่ออกจาก PC นี้
+Version {}	เวอร์ชัน {}
+Can't play this video: {}	เล่นวิดีโอนี้ไม่ได้: {}
+Location unavailable: {}	ใช้ตำแหน่งไม่ได้: {}
+Performance	ประสิทธิภาพ
+Every screen	ทุกหน้าจอ
+Screen {} · {} × {}	หน้าจอ {} · {} × {}
+Taskbar	แถบงาน
+System tray	ถาดระบบ
+Choose which icons show	เลือกไอคอนที่จะแสดง
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Windows เป็นผู้เลือกไอคอนข้างนาฬิกา เปิดหรือปิดได้ที่ไอคอนถาดระบบอื่น ๆ ในการตั้งค่าแถบงาน
+Open Windows settings	เปิดการตั้งค่า Windows
+Windows' taskbar	แถบงานของ Windows
+Hide the taskbar	ซ่อนแถบงาน
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	เอาแถบงานของ Windows ออกจากทุกหน้าจอ ให้หน้าต่างใช้ความสูงได้เต็มที่ ปุ่ม Windows ยังเปิด Start ได้ และเฟืองบนไอแลนด์ที่เปิดอยู่จะเปิดการตั้งค่านี้ แถบงานจะกลับมาเหมือนเดิมเมื่อปิดตัวเลือกนี้หรือออกจาก Brim
+Auto-hide it while the island is on a side	ซ่อนอัตโนมัติเมื่อไอแลนด์อยู่ด้านข้าง
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	เมื่อไอแลนด์อยู่ซ้ายหรือขวา แถบงานจะหลบไปจนกว่าคุณจะดันตัวชี้ไปที่ขอบล่าง
+Brim's taskbar	แถบงานของ Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	รอยบากตามขอบล่างของหน้าจอหลักแทนแถบงานของ Windows ในแบบเดียวกับไอแลนด์ มี Start แอปที่ปักหมุดและที่เปิดอยู่ และนาฬิกา คลิกขวาที่แอปเพื่อปักหมุด แถบงานของ Windows จะกลับมาเหมือนเดิมเมื่อปิดตัวเลือกนี้หรือออกจาก Brim
+Bar style	รูปแบบแถบ
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	รอยบากห้อยจากขอบล่าง เหมือนไอแลนด์ที่ห้อยจากขอบบน แคปซูลลอยเหนือขอบเล็กน้อย โค้งมนเหมือนไอแลนด์ตอนพัก
+Pill	แคปซูล
+Start	Start
+Play	เล่น
+Pause	หยุดชั่วคราว
+Quick settings	การตั้งค่าด่วน
+Brim's Start	Start ของ Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	ปุ่ม Start และปุ่ม Windows เปิด Start ของ Brim เอง ในแบบเดียวกับไอแลนด์ มีแอปที่ปักหมุด แอปทั้งหมด การค้นหา และพลังงาน คลิกขวาที่แอปเพื่อปักหมุด เมื่อปิด Start ของ Windows จะเปิดตามปกติ
+Search apps	ค้นหาแอป
+All apps	แอปทั้งหมด
+Right-click an app to pin it.	คลิกขวาที่แอปเพื่อปักหมุด
+No apps found	ไม่พบแอป
+Loading…	กำลังโหลด…
+Lock	ล็อก
+Sleep	สลีป
+Restart	รีสตาร์ท
+Shut down	ปิดเครื่อง
+Dock effect	เอฟเฟกต์ Dock
+Icons grow as the pointer passes over them and push their neighbours aside.	ไอคอนขยายเมื่อตัวชี้ผ่าน และดันไอคอนข้างเคียงออกไป
+Dock size	ขนาด Dock
+How big the icon right under the pointer gets.	ไอคอนใต้ตัวชี้จะขยายใหญ่แค่ไหน
+Windows key + number	ปุ่ม Windows + ตัวเลข
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 ถึง Win+9 และ Win+0 นำแอปที่ตำแหน่งนั้นบนแถบงานของ Brim ขึ้นมาด้านหน้า เหมือนแถบงานของ Windows ปิดตัวเลือกนี้หากโปรแกรมอื่นใช้ปุ่มเหล่านี้ แล้วปุ่มจะไปที่ Windows หรือโปรแกรมนั้น
+Hide over maximized windows	ซ่อนเมื่อมีหน้าต่างขยายเต็ม
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	หน้าต่างที่ขยายใหญ่สุดและเต็มหน้าจอได้ใช้ทั้งหน้าจอ และแถบงานของ Brim จะหลบไปขณะที่หน้าต่างนั้นอยู่ด้านหน้า ดันตัวชี้ไปที่ขอบล่างเพื่อเรียกกลับมา เมื่อปิด หน้าต่างจะหยุดเหนือแถบงาน
+Pin to taskbar	ปักหมุดที่แถบงาน
+Unpin from taskbar	เลิกปักหมุดจากแถบงาน
+Close window	ปิดหน้าต่าง
+Close all windows	ปิดทุกหน้าต่าง
+Window previews	ตัวอย่างหน้าต่าง
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	วางตัวชี้บนแอปเพื่อดูแต่ละหน้าต่างของแอปแบบสดพร้อมชื่อ คลิกหน้าต่างหนึ่งเพื่อนำขึ้นมาด้านหน้า หรือคลิก X เพื่อปิด คลิกแอปที่มีหลายหน้าต่างจะแสดงให้เลือก เมื่อปิด จะมีป้ายชื่อแอปและการคลิกจะไปที่หน้าต่างถัดไป
+On every screen	บนทุกหน้าจอ
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	แถบงานตามขอบล่างของแต่ละหน้าจอ มี Start แอป เพลง ตัวจับเวลา การตั้งค่าด่วน และนาฬิกา
+Each screen's own apps	แอปของแต่ละหน้าจอ
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	แถบงานแต่ละอันแสดงเฉพาะแอปที่เปิดบนหน้าจอของมัน แอปที่ปักหมุดอยู่บนทุกอัน และแอปที่เปิดจากแถบใดจะเปิดบนหน้าจอนั้น เมื่อปิด ทุกแถบแสดงทุกแอป
+Bottom	ด้านล่าง
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	ตามขอบล่างของหน้าจอ หรือตามด้านซ้ายหรือขวา ถ้าอยู่ด้านเดียวกับไอแลนด์ ไอแลนด์จะย้ายขึ้นด้านบนเพื่อไม่ให้ชนกัน
+Show every tray icon	แสดงไอคอนถาดทั้งหมด
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	ไอคอนถาดทุกอันอยู่บนแถบงานของ Brim ไม่มีอันใดถูกซ่อนไว้หลังลูกศร
+Show hidden icons	แสดงไอคอนที่ซ่อนอยู่

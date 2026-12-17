@@ -19,6 +19,17 @@ fn main() {
     res.set_icon(out.to_str().unwrap());
     res.set("FileDescription", "Brim");
     res.set("ProductName", "Brim");
+    // Declaring Windows 10/11 lets layered child windows show (the live wallpaper).
+    // The msix element ties the exe to package\AppxManifest.xml once that is
+    // registered (for notifications); unregistered, it changes nothing.
+    res.set_manifest(
+        r#"<assembly xmlns="urn:schemas-microsoft-com:asm.v1" manifestVersion="1.0">
+<compatibility xmlns="urn:schemas-microsoft-com:compatibility.v1"><application>
+<supportedOS Id="{8e0f7a12-bfb3-4fe8-b9a5-48fd50a15a9a}"/>
+</application></compatibility>
+<msix xmlns="urn:schemas-microsoft-com:msix.v1" publisher="CN=Brim" packageName="Brim" applicationId="Brim"/>
+</assembly>"#,
+    );
     if let Err(e) = res.compile() {
         // No resource compiler: the app still runs, it just has the default .exe icon.
         println!("cargo:warning=could not embed the icon: {e}");

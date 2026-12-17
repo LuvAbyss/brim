@@ -8,7 +8,9 @@ use std::sync::{Arc, Mutex};
 use std::time::Duration;
 
 use eframe::egui;
-use windows::UI::Notifications::Management::{UserNotificationListener, UserNotificationListenerAccessStatus};
+use windows::UI::Notifications::Management::{
+    UserNotificationListener, UserNotificationListenerAccessStatus,
+};
 use windows::UI::Notifications::{KnownNotificationBindings, NotificationKinds, UserNotification};
 
 #[derive(Clone)]
@@ -37,7 +39,12 @@ pub enum NotifyCmd {
     ClearAll,
 }
 
-pub fn spawn(state: Arc<Mutex<NotifyState>>, enabled: Arc<AtomicBool>, rx: Receiver<NotifyCmd>, ctx: egui::Context) {
+pub fn spawn(
+    state: Arc<Mutex<NotifyState>>,
+    enabled: Arc<AtomicBool>,
+    rx: Receiver<NotifyCmd>,
+    ctx: egui::Context,
+) {
     std::thread::spawn(move || {
         let mut listener: Option<UserNotificationListener> = None;
         let mut seen: HashSet<u32> = HashSet::new();
@@ -95,9 +102,12 @@ pub fn spawn(state: Arc<Mutex<NotifyState>>, enabled: Arc<AtomicBool>, rx: Recei
 
 fn connect() -> Result<UserNotificationListener, String> {
     let l = UserNotificationListener::Current().map_err(|e| {
-        format!("Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.", e.message())
+        crate::i18n::trf("Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.", &[&(e.message())])
     })?;
-    let status = l.RequestAccessAsync().and_then(|op| op.join()).map_err(|e| e.message().to_string())?;
+    let status = l
+        .RequestAccessAsync()
+        .and_then(|op| op.join())
+        .map_err(|e| e.message().to_string())?;
     if status == UserNotificationListenerAccessStatus::Allowed {
         Ok(l)
     } else {
@@ -130,11 +140,26 @@ fn read_all(
 fn read_one(n: &UserNotification) -> windows::core::Result<Note> {
     let info = n.AppInfo()?.DisplayInfo()?;
     let app = info.DisplayName()?.to_string_lossy();
-    let binding = n.Notification()?.Visual()?.GetBinding(&KnownNotificationBindings::ToastGeneric()?)?;
-    let texts: Vec<String> = binding.GetTextElements()?.into_iter().filter_map(|t| t.Text().ok()).map(|t| t.to_string_lossy()).collect();
-    let aumid = n.AppInfo()?.AppUserModelId().map(|s| s.to_string_lossy()).unwrap_or_default();
+    let binding = n
+        .Notification()?
+        .Visual()?
+        .GetBinding(&KnownNotificationBindings::ToastGeneric()?)?;
+    let texts: Vec<String> = binding
+        .GetTextElements()?
+        .into_iter()
+        .filter_map(|t| t.Text().ok())
+        .map(|t| t.to_string_lossy())
+        .collect();
+    let aumid = n
+        .AppInfo()?
+        .AppUserModelId()
+        .map(|s| s.to_string_lossy())
+        .unwrap_or_default();
     // WinRT time is 100 ns ticks since 1601.
-    let at = n.CreationTime().map(|t| ((t.universal_time - 116_444_736_000_000_000).max(0) / 10_000_000) as u64).unwrap_or_else(|_| crate::store::now_secs());
+    let at = n
+        .CreationTime()
+        .map(|t| ((t.universal_time - 116_444_736_000_000_000).max(0) / 10_000_000) as u64)
+        .unwrap_or_else(|_| crate::store::now_secs());
     Ok(Note {
         id: n.Id()?,
         aumid,

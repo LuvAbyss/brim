@@ -45,12 +45,21 @@ impl Images {
                 ctx.request_repaint();
             }
         });
-        Self { textures: HashMap::new(), tx, done }
+        Self {
+            textures: HashMap::new(),
+            tx,
+            done,
+        }
     }
 
     /// The texture for `key`, starting a load from `source` the first time it is asked for.
     /// `None` while loading, or if it could not be loaded.
-    pub fn get(&mut self, ctx: &egui::Context, key: &str, source: impl FnOnce() -> Source) -> Option<TextureHandle> {
+    pub fn get(
+        &mut self,
+        ctx: &egui::Context,
+        key: &str,
+        source: impl FnOnce() -> Source,
+    ) -> Option<TextureHandle> {
         for (k, img) in self.done.lock().unwrap().drain(..) {
             let tex = img.map(|img| ctx.load_texture(&k, img, TextureOptions::LINEAR));
             self.textures.insert(k, tex);
@@ -99,7 +108,14 @@ pub fn decode_bytes(bytes: &[u8], max: u32) -> Option<ColorImage> {
 }
 
 fn to_color_image(img: image::DynamicImage, max: u32) -> ColorImage {
-    let img = if img.width() > max || img.height() > max { img.thumbnail(max, max) } else { img };
+    let img = if img.width() > max || img.height() > max {
+        img.thumbnail(max, max)
+    } else {
+        img
+    };
     let rgba = img.to_rgba8();
-    ColorImage::from_rgba_unmultiplied([rgba.width() as usize, rgba.height() as usize], rgba.as_raw())
+    ColorImage::from_rgba_unmultiplied(
+        [rgba.width() as usize, rgba.height() as usize],
+        rgba.as_raw(),
+    )
 }

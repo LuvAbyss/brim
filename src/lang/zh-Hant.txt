@@ -1,0 +1,769 @@
+Music	音樂
+Web	網頁
+Notifications	通知
+Files	檔案
+Clipboard	剪貼簿
+Widgets	小工具
+Controls	控制
+Launcher	啟動器
+Phone	手機
+Call	通話
+A touchpad, media keys and a slide clicker.	觸控板、媒體鍵和簡報翻頁器。
+Add a site	新增網站
+Add a site: any page, signed in, one click away.	新增網站：任何頁面，保持登入，一鍵直達。
+Add files to the shelf	把檔案放上架子
+Add files	新增檔案
+Add	新增
+All	全部
+Allow	允許
+Both need the same Wi-Fi.	兩者需要連上同一個 Wi-Fi。
+Can't send right now	現在無法傳送
+Check camera	檢查相機
+Check your mic and speaker before you join.	加入前先檢查麥克風和喇叭。
+Choose an app, file or folder	選擇應用程式、檔案或資料夾
+Choose in Windows sound settings	在 Windows 音效設定中選擇
+Clear all but pinned	清除未釘選的項目
+Clear	清除
+Click to mute	按一下靜音
+Click to open. Right-click to remove.	按一下開啟。按右鍵移除。
+Click to unmute	按一下取消靜音
+Copied	已複製
+Copy text, links, files or pictures and they line up here.	複製文字、連結、檔案或圖片，它們會排在這裡。
+Copy the colour under the pointer	複製指標下的顏色
+Cycle the Windows power mode	切換 Windows 電源模式
+Deny	拒絕
+Done	完成
+Drop files here	把檔案拖到這裡
+File	檔案
+Focus	專注
+Go live or end the stream in OBS	在 OBS 中開始或結束直播
+Hide or show the island	隱藏或顯示島
+Hide the island	隱藏島
+Image	圖片
+Images	圖片
+Link	連結
+Links	連結
+Looking for lyrics…	正在尋找歌詞…
+Lyrics, fullscreen	歌詞，全螢幕
+Mic muted	麥克風已靜音
+Mic on	麥克風已開啟
+Mute or unmute the microphone	麥克風靜音或取消靜音
+Mute	靜音
+Muted	已靜音
+New reminder	新提醒
+New snippet	新片段
+Night light	夜燈
+No lyrics found for this song.	找不到這首歌的歌詞。
+No microphone	沒有麥克風
+No phones yet. Ones that open the page ask here.	還沒有手機。開啟頁面的手機會在這裡要求加入。
+No speaker	沒有喇叭
+Not found	找不到
+Nothing copied yet	還沒有複製內容
+Nothing of this kind	沒有這類內容
+Nothing playing	沒有正在播放的內容
+Nothing to install: your phone's browser opens it.	不必安裝：手機的瀏覽器就能開啟。
+Nothing yet	還沒有內容
+Notifications and things Brim saves show up here.	通知和 Brim 儲存的內容會顯示在這裡。
+Now	現在
+Off until you turn it on. You allow each phone here.	在你開啟前保持關閉。每支手機都要在這裡允許。
+Off	關
+On battery	使用電池
+On	開
+Open Brim	開啟 Brim
+Open or close the card	開啟或關閉卡片
+PHONE REMOTE	手機遙控
+Parked here until you need them	先放在這裡，需要時再拿
+Pick another filter to see the rest.	換個篩選查看其餘內容。
+Pinned	已釘選
+Play or pause	播放或暫停
+Play something in any app and it shows up here.	在任何應用程式中播放，它就會顯示在這裡。
+Plug one in to talk	插上一個裝置即可通話
+Plugged in	已接上電源
+Point your phone's camera at the code to download it.	用手機相機掃描條碼即可下載。
+Power	電源
+Put a file on the shelf first, then send it.	先把檔案放上架子，再傳送。
+Quit Brim	結束 Brim
+Ready for calls	可以通話
+Recent	最近
+Record	錄製
+Remove	移除
+SEND TO PHONE	傳送到手機
+Scan with your phone's camera	用手機相機掃描
+Screenshot of every screen, to Pictures and the shelf	擷取所有螢幕，存到圖片和架子
+Screenshot	螢幕擷取
+Send to phone	傳送到手機
+Settings…	設定…
+Shelf	架子
+Show as a list	清單顯示
+Show as cards	卡片顯示
+Snip	剪取
+Snippets	片段
+Sound on	聲音已開啟
+Start or stop recording in OBS	在 OBS 中開始或停止錄製
+Start or stop recording the screen	開始或停止錄製螢幕
+Start, pause or resume the focus timer	開始、暫停或繼續專注計時
+Starting the camera…	正在啟動相機…
+Stop sharing	停止分享
+Stop	停止
+Switch to the next sound output	切換到下一個聲音輸出
+Test	測試
+Text	文字
+Turn off	關閉
+Turn on	開啟
+Type an address, like music.youtube.com	輸入網址，例如 music.youtube.com
+Type the text to keep, then Enter	輸入要保存的文字，然後按 Enter
+Your phone, as a remote for this PC	你的手機，當作這台電腦的遙控器
+General	一般
+Appearance	外觀
+Island	動態島
+Panels	面板
+Keys	按鍵
+About	關於
+Search settings	搜尋設定
+SETTINGS	設定
+Results	結果
+Language	語言
+Same as Windows	跟隨 Windows
+Startup	啟動
+Start with Windows	隨 Windows 啟動
+Opening	開啟時
+Open on	開啟到
+Last tab	上次的分頁
+Hover delay	懸停延遲
+Slim strip under full windows	全螢幕視窗下顯示細條
+Hidden until hover	懸停前隱藏
+Reverse scrolling	反向捲動
+Hide for full-screen apps	全螢幕應用程式時隱藏
+Draw with the processor	用處理器繪製
+Per-app rules	依應用程式規則
+New rule	新規則
+Show	顯示
+Slim	細條
+Hide	隱藏
+Add rule	新增規則
+Gamer overlay	遊戲疊加層
+Over every full-screen app	在所有全螢幕應用程式上
+Show it everywhere	永遠顯示
+FPS counter	FPS 計數器
+Allow…	允許…
+Download	下載
+Upload	上傳
+Clock	時鐘
+Usage bars	使用率條
+Strip background	條帶背景
+Black	黑色
+Glass	玻璃
+None	無
+When nothing's on	閒置時
+Nothing	什麼都不顯示
+Cat	貓
+Dog	狗
+Bunny	兔子
+Data	資料
+Clipboard history	剪貼簿記錄
+Data folder	資料夾
+Open	開啟
+Surface	表面
+Glass blur	玻璃模糊
+Accent	強調色
+Font	字型
+System	系統
+Music from	音樂來源
+Every app	所有應用程式
+Only these	僅這些
+All but these	除這些外
+Apps	應用程式
+Visualizer	視覺效果
+Pixels	像素
+Bars	長條
+Progress bar	進度列
+Music background	音樂背景
+Cover	封面
+Plain	純色
+Lyrics in the pill	膠囊中顯示歌詞
+Song title in the pill	膠囊中顯示歌名
+Motion	動態
+Fluid	流暢
+Balanced	平衡
+Battery saver	省電
+Animation speed	動畫速度
+Relaxed	舒緩
+Normal	正常
+Quick	快速
+Corners	圓角
+Size	大小
+Open size	展開大小
+Accessibility	協助工具
+Reduce motion	減少動態效果
+Higher contrast text	更高對比文字
+Keep notices longer	通知停留更久
+Place	位置
+Position	方位
+Top	上方
+Left	左側
+Right	右側
+Along the top	沿上方對齊
+Centre	置中
+Height on the side	側邊高度
+Notch	瀏海
+Distance from the edge	與邊緣的距離
+Screen	螢幕
+Main	主螢幕
+Pop-ups	快顯提示
+Notification pop-up	通知快顯
+Pop-up time	快顯時間
+Volume	音量
+Hide the Windows volume pop-up	隱藏 Windows 音量快顯
+Caps Lock, Num Lock and Scroll Lock	Caps Lock、Num Lock 和 Scroll Lock
+Brightness, battery and sound output	亮度、電池與聲音輸出
+Bluetooth devices	藍牙裝置
+Live activities	即時動態
+Calls	通話
+Downloads	下載
+Camera and microphone dots	相機與麥克風指示點
+Ignore these apps	忽略這些應用程式
+Tabs	分頁
+Web extensions	網頁擴充功能
+Add an extension	新增擴充功能
+Load an unpacked folder	載入未封裝的資料夾
+Choose folder…	選擇資料夾…
+Choose an unpacked extension	選擇未封裝的擴充功能
+Keep	保留
+Forget after	多久後忘記
+Layout	版面配置
+Cards	卡片
+List	清單
+Clock times	顯示確切時間
+Mirror Windows notifications	同步 Windows 通知
+Notices from scripts	來自指令碼的通知
+Port	連接埠
+AI agents	AI 代理程式
+Show AI agents	顯示 AI 代理程式
+Tell me when one finishes	完成時通知我
+Disconnect	中斷連線
+Connect	連線
+Looking for OBS…	正在尋找 OBS…
+Connect to OBS	連線到 OBS
+Use OBS's own settings	使用 OBS 本身的設定
+Password	密碼
+Stream chat	直播聊天
+Twitch channel	Twitch 頻道
+Show new messages on the island	在動態島上顯示新訊息
+Recording and screenshots	錄影與螢幕擷取畫面
+Export folders	匯出資料夾
+Night light warning	夜間光線警告
+Media info on drop	拖放時顯示媒體資訊
+Record the microphone	錄製麥克風
+Record PC sound	錄製電腦聲音
+Recordings	錄影
+Screenshots	螢幕擷取畫面
+Day clock	日期時鐘
+Day clock on the desktop	桌面日期時鐘
+Style	樣式
+Classic	經典
+Big date	大日期
+Stacked words	堆疊文字
+Outline	外框
+Mono time	等寬時間
+Colour	色彩
+Live wallpaper	動態桌布
+Play a live wallpaper	播放動態桌布
+No video chosen	尚未選擇影片
+Video	影片
+Choose a video…	選擇影片…
+Choose a video	選擇影片
+Hue	色相
+Saturation	飽和度
+Brightness	亮度
+Contrast	對比
+As made	原樣
+Reset	重設
+Widgets tab	小工具分頁
+Four tiles	四個磚塊
+Remove one first: the tab holds four	請先移除一個：分頁只能放四個
+On the Widgets tab	在小工具分頁上
+Desk	桌面
+On the desktop	在桌面上
+Lock desktop widgets	鎖定桌面小工具
+Take all widgets off the desktop	從桌面移除所有小工具
+Take all off	全部移除
+Countdown	倒數計時
+Summer trip	夏日旅行
+Countdown date	倒數日期
+Sites to watch	要監看的網站
+Meeting clock	會議時鐘
+Calendar address	行事曆位址
+Ping	Ping
+Prices	價格
+Currencies	貨幣
+Photos folder	相片資料夾
+Pictures	圖片
+Time	時間
+Time format	時間格式
+World clock	世界時鐘
+Second city	第二個城市
+Third city	第三個城市
+CPU and GPU temperature	CPU 與 GPU 溫度
+Network speed	網路速度
+Reminders	提醒
+Remind me	提醒我
+Reminder sound	提醒音效
+Until answered	直到回應
+Once	一次
+Weather	天氣
+Weather look	天氣樣式
+Minimal	簡約
+Colourful	繽紛
+No place yet	尚無地點
+Use my location	使用我的位置
+Fahrenheit	華氏
+Focus timer	專注計時器
+Focus length	專注時長
+Break length	休息時長
+Brim's Alt+Tab	Brim 的 Alt+Tab
+Ring	環形
+Fan	扇形
+Flip 3D	3D 翻轉
+Shortcuts	快速鍵
+Not set	未設定
+Reset shortcuts	重設快速鍵
+Quit	結束
+Search for a city	搜尋城市
+Searching…	正在搜尋…
+Wave	波浪
+Comet	彗星
+Song shape	歌曲輪廓
+Simple	簡單
+Hearts	愛心
+Pure black	純黑
+Pure white	純白
+Rosé	玫瑰
+Lavender	薰衣草
+Peach	蜜桃
+Graphite	石墨
+Acrylic	壓克力
+Sakura	櫻花
+Candy glass	糖果玻璃
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	動態島、它的快顯提示和本視窗。立即生效。翻譯補齊前，部分文字仍為英文。
+Brim starts when you sign in, sitting quietly at the edge of the screen.	登入時 Brim 隨之啟動，安靜地待在螢幕邊緣。
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	上次的分頁會重新開啟你離開時的卡片。音樂一律開啟音樂卡片，沒有播放時則開啟小工具。
+How long the pointer rests on the island before it opens.	指標在動態島上停留多久後展開。
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	最大化視窗佔滿螢幕時，動態島縮成一條細線，不會擋住分頁或工具列。
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	指標停在動態島位置前螢幕上什麼都不顯示；之後卡片照常開啟。快顯提示、通話、錄影和下載仍會顯示。
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	在動態島上反轉滾輪方向：清單、分頁和音量（在收起的動態島上捲動）。適用於滑鼠自帶軟體已反轉捲動的情況。
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	全螢幕執行的遊戲、影片和投影片獨佔整個螢幕；結束後動態島回來。
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	用於動態島周圍出現黑框或閃爍，這通常來自顯示卡驅動程式。會多用一點處理器。下次啟動 Brim 時生效：從系統匣結束後重新開啟。
+The program's name as Windows shows it in Task Manager, without .exe.	程式在工作管理員中顯示的名稱，不含 .exe。
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	某個應用程式在前景時動態島怎麼做：照常顯示、縮成細線，或隱藏。
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	在全螢幕遊戲中，不再隱藏，而是顯示一條細條，包含 FPS、CPU、GPU、記憶體、下載速度和時間。請將遊戲設為無邊框或視窗化全螢幕：獨佔全螢幕上無法繪製任何東西。
+Browsers and videos too, not only games.	瀏覽器和影片也算，不只遊戲。
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	一直顯示條帶，桌面上也是。指向它時卡片照常開啟。
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	計算遊戲畫格需要一次性授權：允許會把你加入 Windows 的 Performance Log Users 群組，Windows 會先請管理員同意。
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	如果你已允許，請登出 Windows 再登入，然後結束並重新開啟 Brim。在此之前 FPS 顯示短橫線。
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	正在計數。以 Direct3D 繪製的遊戲顯示每秒畫格數；其他顯示短橫線。
+Frames per second of the game in front. Turn FPS on below.	前景遊戲的每秒畫格數。請在下方開啟 FPS。
+A thin bar under CPU, GPU and RAM.	CPU、GPU 和記憶體下方的一條細條。
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	黑色在任何遊戲上都清楚。玻璃保留動態島本身的表面。無則只留文字。
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	沒有音樂、計時或錄影時，動態島可以縮成細線，或養一隻會走動、坐下、眨眼和打盹的寵物。
+Remove every clip that isn't pinned.	移除所有未釘選的剪貼內容。
+Settings, clipboard pictures and the island's log live here.	設定、剪貼簿圖片和動態島的記錄都放在這裡。
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	動態島和本視窗的顏色。玻璃、壓克力和糖果玻璃會模糊動態島後方；它們不會出現在螢幕擷取畫面和錄影中，因此不會模糊到自己。
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	半透明表面模糊後方內容的柔和程度。越低越清楚。
+The dot under the open tab, the visualizer, progress and highlights.	開啟的分頁下方的圓點、視覺效果、進度和醒目提示。
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	音樂卡片跟隨哪些播放器，免得瀏覽器裡的影片或遊戲把它搶走。
+Names separated by commas, as Windows reports them.	名稱以逗號分隔，依 Windows 回報的寫法。
+What moves on the resting pill while music plays.	音樂播放時在靜止膠囊上動的內容。
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	音樂卡片如何顯示歌曲進度。波浪在播放時起伏，暫停時變平；像素閃爍著推向明亮的頭部；彗星拖著漸隱的尾巴和跳動的頭部；歌曲輪廓把歌曲畫成一排長條；簡單是一條平線；愛心一個個填滿。
+Soft streaks of the cover's colours behind the music card, or the plain surface.	音樂卡片後方是封面顏色的柔和光帶，或純色表面。
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	歌曲播放時，正在唱的那句顯示在膠囊中。歌詞來自 LRCLIB；只有歌名和歌手會離開這台電腦。
+Show the song's name between the cover and the visualizer.	在封面和視覺效果之間顯示歌名。
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	流暢會以螢幕全畫格率帶一點回彈地展開。平衡回彈較少，每秒繪製 60 格。省電不回彈，每秒 30 格，並放慢環境效果。
+How quickly the island grows open and shrinks back.	動態島展開和收回的速度。
+From square to fully round. The pill and the open card both follow it.	從方角到全圓。膠囊和展開的卡片都會跟著。
+The pill, the card, this window and all their text scale together.	膠囊、卡片、本視窗及其全部文字一起縮放。
+How big the card is when the island opens. The resting pill keeps its size.	動態島展開時卡片的大小。靜止的膠囊保持原大小。
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	動態島展開或收起時不回彈，也沒有任何脈動、漂移或閃爍。Windows 的動畫效果關閉時也會自動開啟。
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	次要文字在動態島和這裡畫得更亮。使用 Windows 對比佈景主題時也會自動開啟。
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	快顯提示、通知和其他訊息在動態島上停留兩倍時間，方便閱讀。
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	上方置中，或直立貼在螢幕左側或右側，從側邊展開成同樣的卡片。
+Where on the top edge the island sits.	動態島在上緣的哪個位置。
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	從螢幕頂端到底部。中間避開開始按鈕、關閉按鈕和角落的視窗貼齊。
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	在上方緊貼螢幕邊緣，像瀏海一樣上方平直、兩肩彎曲，而不是懸浮的膠囊。
+Space between the screen's edge and the island.	螢幕邊緣與動態島之間的距離。
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	島所在的螢幕。每個螢幕會在每塊螢幕上各放一個島；全螢幕應用程式只收起它所在螢幕上的那個。拔除的螢幕會把島交給主螢幕。
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	新通知和 Brim 儲存的內容會在收起的動態島上短暫顯示。停在上面即可開啟。
+How long a pop-up stays.	快顯提示停留多久。
+Show the volume on the island when it changes.	音量變化時在動態島上顯示。
+Brim takes the volume keys itself, so only the island shows the change.	Brim 自己接管音量鍵，因此只有動態島顯示變化。
+Show when they turn on or off.	在它們開啟或關閉時顯示。
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	亮度變化時、電腦接上或拔除電源或電量低時，以及現在由哪個喇叭或耳機播放聲音時顯示。
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	連線和中斷時顯示，並附帶電量（適用於向 Windows 回報電量的裝置）。
+While another app uses the microphone, the island shows it with a call timer.	其他應用程式使用麥克風時，動態島顯示出來並附帶通話計時。
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	瀏覽器下載到你的「下載」資料夾時，動態島顯示檔案和已下載大小，完成後告訴你。
+A green dot while another app uses the camera, an orange one for the microphone.	其他應用程式使用相機時顯示綠點，使用麥克風時顯示橘點。
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	在背景一直佔用麥克風或相機的應用程式，依名稱以逗號分隔，這樣只有真正使用時才亮點。
+What's playing in any app, with controls.	任何應用程式正在播放的內容，附帶控制按鈕。
+Your sites in a small browser under the island, signed in.	動態島下方的小瀏覽器裡開啟你的網站，保持登入。
+What the island has announced, newest first.	動態島播報過的內容，最新的在前。
+A shelf for files, and Send to phone.	放檔案的架子，以及傳送到手機。
+What you copied, ready to copy again.	你複製過的內容，隨時可再次複製。
+Today, a focus timer, weather and system stats.	今天、專注計時器、天氣和系統狀態。
+Brightness, volume, radios and power mode.	亮度、音量、無線開關和電源模式。
+Screenshot, snip, record, and six favourites.	截圖、剪取、錄影，以及六個最愛。
+Your phone as a touchpad and remote.	把手機當作觸控板和遙控器。
+Mic mute, devices and a camera mirror.	麥克風靜音、裝置和相機鏡子。
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	貼上它在 Chrome 線上應用程式商店或 Edge 附加元件的連結，然後在開啟的頁面上按新增。廣告封鎖器和 Dark Reader 最合適：網站視窗沒有工具列。
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	這不是指向某個擴充功能頁面的 Chrome 線上應用程式商店或 Edge 附加元件連結。
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	含有 manifest.json 的資料夾，用於不在商店裡的擴充功能或你正在開發的擴充功能。下次開啟網站視窗時載入。
+How many clips to keep. Pinned clips don't count and never expire.	保留多少筆剪貼內容。釘選的內容不計數，也永不過期。
+Clips older than this are dropped.	早於此時間的內容會被捨棄。
+Cards in a row, or a compact list.	一排卡片，或精簡清單。
+Copy Windows notifications into the island and its Notifications tab.	把 Windows 通知複製到動態島及其通知分頁。
+Notifications show the time they came in, like 14:05, instead of how long ago.	通知顯示收到的時間，如 14:05，而不是多久之前。
+Takes effect when Brim next starts.	下次啟動 Brim 時生效。
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	動態島上的程式設計代理程式：膠囊顯示正在工作的代理程式，需要你時會有通知。Claude Code 在下方連線；你自己的工具可以把掛鉤輸入傳送到通知連接埠上的 /agent，並在 X-Agent 標頭中寫上自己的名稱。
+A notice when an agent ends its turn, not only when it needs you.	代理程式結束本輪時通知，而不只是需要你時。
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	已連線：Brim 的掛鉤已在 Claude Code 的設定中。中斷連線只會移除這些掛鉤。
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	在 Claude Code 的設定中新增掛鉤，告訴 Brim 它在做什麼。會先保留一份檔案副本。
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	膠囊中顯示 REC 或 LIVE 以及時間和場景，並提供快速鍵（在「按鍵」中）來開始和停止。在 OBS 中勾選 工具 → WebSocket 伺服器設定 → 啟用 WebSocket 伺服器。
+On: the port and password are read from OBS on this PC. Off: type them below.	開：從這台電腦上的 OBS 讀取連接埠和密碼。關：在下方輸入。
+OBS's WebSocket port, 4455 unless changed.	OBS 的 WebSocket 連接埠，未變更時為 4455。
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	如果 OBS 關閉了驗證就留空。儲存在這台電腦上的 Brim 設定中。
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	頻道名稱或其 twitch.tv 連結。唯讀，不需登入：無法發送任何內容。
+Each new message shows for a few seconds while the island is closed.	動態島收起時，每則新訊息顯示幾秒。
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	你的編輯軟體輸出算圖檔案的位置，以分號分隔。那裡正在變大的檔案會像下載一樣顯示在動態島上，完成時跳出提示。
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	當 Photoshop、Lightroom、Premiere、Resolve、Capture One、Affinity、GIMP、Krita 或 Blender 在前景且夜間光線開啟時，動態島會提醒，並附帶關閉它的按鈕。
+Drop one photo or video on the shelf and the island says its size, length and file size.	把一張相片或一段影片放到架子上，動態島會顯示其尺寸、長度和檔案大小。
+Your voice goes into screen recordings.	你的聲音會錄進螢幕錄影。
+What the PC plays goes into screen recordings too.	電腦播放的聲音也會錄進螢幕錄影。
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	在桌布上以大字顯示星期、日期和時間，位於所有視窗之下。拖曳可移動；在上面捲動可調整大小。
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	經典把星期拉開成大寫字母。大日期把日期數字放大，其餘放在旁邊。堆疊文字讓星期、日期和時間各佔一行。外框把星期畫成空心字。等寬時間用整齊的大號數字顯示時間。在桌面上按右鍵點擊時鐘即可回到這裡。
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	在色輪上任意選取：中心是白色。下方的條從黑色到最亮。
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	你自己的影片在桌面圖示後方播放，只在主螢幕上。視窗蓋住桌面或遊戲在前景時暫停，無人看見一分鐘後釋放記憶體。
+Off.	關。
+Choose a video to start.	選擇一段影片以開始。
+Turns every colour around the colour wheel: 180 makes blue orange.	讓每種顏色繞色輪旋轉：180 會讓藍色變橘色。
+Less colour to the left, more to the right. 100 is the video as made.	向左顏色更少，向右更多。100 為影片原樣。
+Darker below 0, lighter above it.	低於 0 更暗，高於 0 更亮。
+100 is the video as made.	100 為影片原樣。
+All four back to the video's own colours.	四項全部恢復為影片本身的顏色。
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	釘選的磚塊和日期時鐘保持原位；拖曳無效。在釘選的磚塊上按右鍵可將其從桌面移除。
+The tiles leave the desktop; they stay on the Widgets tab.	磚塊離開桌面；它們仍在小工具分頁上。
+What the Countdown widget counts down to: a trip, an exam, a launch.	倒數計時小工具倒數的目標：一趟旅行、一場考試、一次發表。
+The day it counts to, written year-month-day, like 2026-12-25.	倒數到的日期，以年-月-日書寫，如 2026-12-25。
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	最多三個，以逗號分隔。網站檢查小工具每分鐘詢問每個網站是否正常；只傳送位址，和一般造訪一樣。
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	通話與該行事曆上的事件重疊時，膠囊顯示會議還剩多久。
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	用於「即將開始」小工具：你的行事曆提供的私人 .ics 位址（Google：設定 → 你的日曆 → iCal 格式的私人網址）。它保存在這台電腦上，每 15 分鐘讀取一次。
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Ping 小工具測量的目標：名稱或位址，遊戲伺服器可加 :連接埠。留空則使用 Cloudflare（one.one.one.one）。
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	價格小工具最多三個代號：股票（AAPL）、加密貨幣（BTC）、貨幣對（EURUSD）或指數（^GSPC）。加上價格可在越過時提醒：BTC>70000 或 AAPL<180。小工具顯示時每兩分鐘從 Yahoo Finance 讀取一次，有提醒時則一律讀取。
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	相片小工具尋找圖片的位置，包括子資料夾。留空則使用你的「圖片」資料夾；不會有任何內容離開這台電腦。
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	系統遵循 Windows 的地區設定。Brim 顯示的所有時鐘都遵循此項：動態島、小工具、日期時鐘和提醒。
+A city the Clock widget shows under your own time.	時鐘小工具在你本地時間下方顯示的城市。
+With two or three cities the Clock widget lists them beside your time.	有兩到三個城市時，時鐘小工具會在你的時間旁列出它們。
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	電腦回報時顯示在系統狀態中：CPU 來自 Windows 的熱區，GPU 來自 NVIDIA 驅動程式。
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	每秒百萬位元組，如下載顯示的那樣；或百萬位元，如測速和網路方案使用的那樣。
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	提醒到時，動態島顯示它並附帶稍後提醒和完成。回應之前，它每 15 秒響一次，最多一分鐘。
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	簡約像其他磚塊一樣放在磚塊上；繽紛用天空的顏色塗滿磚塊。
+Show temperatures in °F instead of °C.	以 °F 而非 °C 顯示溫度。
+Minutes of work per round.	每輪工作的分鐘數。
+Minutes of rest after each round.	每輪後休息的分鐘數。
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab 以下方樣式顯示你的視窗，選中的在最前。Tab 或方向鍵前進，放開 Alt 切換，Esc 留在原處，或點擊一個視窗。關閉時使用 Windows 內建的切換器。
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	環形讓視窗繞成一圈。扇形像手中的牌一樣展開。3D 翻轉把它們傾斜堆疊並逐一翻過。
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	按下新的按鍵，需包含 Ctrl 或 Alt。Esc 取消，Backspace 清除。
+Not set. Click to give it a shortcut.	未設定。點擊以設定快速鍵。
+Another app already uses this shortcut. Click it to pick another.	其他應用程式已在使用此快速鍵。點擊另選一個。
+Click the keys to change them.	點擊按鍵以變更。
+Put every shortcut back to how Brim came.	把所有快速鍵恢復為 Brim 的初始設定。
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	一個懸停在 Windows 螢幕邊緣的動態島：音樂、網頁、通知、檔案、剪貼簿、小工具、快速控制、啟動器和通話檢查。以 Rust 撰寫。
+Close the island until you start Brim again.	關閉動態島，直到你再次啟動 Brim。
+Preview. Changes apply to the island right away.	預覽。變更會立即套用到動態島。
+Today	今天
+The date, the week number and this week.	日期、週數和本週。
+A Pomodoro timer you start on the island.	在動態島上開始的番茄鐘。
+Now, and today's high and low.	現在，以及今天的最高和最低溫度。
+System stats	系統狀態
+CPU, GPU and memory as they move.	CPU、GPU 和記憶體的即時變化。
+The time in big digits, with the day.	大號數字顯示時間，附帶星期。
+Analog clock	指針時鐘
+A plain clock face with two hands.	簡單的雙指針錶面。
+To do	待辦
+A short list you tick off.	可勾選的簡短清單。
+Note	便利貼
+A sticky note. Click it to write.	一張便利貼。點擊即可書寫。
+Days left until a date you set.	距離你設定日期的剩餘天數。
+Progress	進度
+How much of today, the week, the month and the year has gone.	今天、本週、本月和今年已過去多少。
+Battery	電池
+This PC's charge and whether it's plugged in.	這台電腦的電量，以及是否接上電源。
+Sun and moon	日月
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	日出、日落、日照時長和今晚的月相，依你的天氣地點。
+Music cover	音樂封面
+The song playing as its cover, with play and skip.	以封面顯示正在播放的歌曲，可播放和切歌。
+Photos	相片
+Your pictures, a new one every half minute.	你的圖片，每半分鐘換一張。
+Plain weather	文字天氣
+The temperature, the sky and today's high and low, in words.	用文字描述溫度、天空和今天的最高最低溫度。
+The weekday in spaced capitals, with the date and time.	以加寬大寫顯示星期，附帶日期和時間。
+Up to three stocks, coins or currency pairs, and how they've moved today.	最多三檔股票、加密貨幣或貨幣對，以及今天的漲跌。
+Batteries	多裝置電量
+This PC, headphones, mouse and more: whatever reports its charge.	這台電腦、耳機、滑鼠等：凡是回報電量的裝置。
+Play time	遊戲時間
+How long you've played full-screen games today, counted on your PC only.	今天玩了多久全螢幕遊戲，只在你的電腦上計算。
+Up next	即將開始
+What's left on today's calendar, from a calendar address you add.	今天行事曆上還剩的行程，來自你新增的行事曆位址。
+Screen time	螢幕使用時間
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	今天用了這台電腦多久，以及用最多的應用程式。在這裡計算，存在這裡。
+Currency rates	匯率
+Up to three exchange rates you pick, updated daily.	最多三個你選的匯率，每天更新。
+Spinning record	旋轉唱片
+The song playing as a record that turns while it plays.	正在播放的歌曲化作一張隨播放轉動的唱片。
+Calculator	計算機
+Type a sum; Enter keeps the answer to go on from.	輸入算式；按 Enter 保留結果以繼續計算。
+How quickly the internet answers, and the last two minutes.	網路回應有多快，以及最近兩分鐘。
+Website check	網站檢查
+Whether a site you set is up, and how fast it answers.	你設定的網站是否正常，以及回應速度。
+Air quality	空氣品質
+The European air quality index and fine dust, for your weather place.	歐洲空氣品質指數和細懸浮微粒，依你的天氣地點。
+Offline	離線
+Nothing here reports a charge	這裡沒有裝置回報電量
+No games yet	還沒有遊戲
+Counting from now	從現在開始計算
+All day	整天
+same time	同一時間
+New moon	新月
+Waxing crescent	眉月
+First quarter	上弦月
+Waxing gibbous	盈凸月
+Full moon	滿月
+Waning gibbous	虧凸月
+Last quarter	下弦月
+Waning crescent	殘月
+Set sites in Settings → Widgets	在 設定 → 小工具 中設定網站
+Checking…	正在檢查…
+Down	離線
+Pick a weather place first	請先選擇天氣地點
+Reading…	正在讀取…
+Something to do, then Enter	要做的事，然後按 Enter
+Nothing yet. Press + to add.	還沒有內容。按 + 新增。
+A note. Click to write.	一張便利貼。點擊書寫。
+Set what and when in Settings → Widgets.	在 設定 → 小工具 中設定內容和日期。
+day to go	天後
+days to go	天後
+days since	天前
+Set a weather place for sunrise and sunset.	設定天氣地點以顯示日出日落。
+The sun doesn't set or rise today	今天太陽不落或不升
+Pick a weather place in Settings → Widgets	在 設定 → 小工具 中選擇天氣地點
+Getting the weather…	正在取得天氣…
+Add a calendar address in Settings → Widgets	在 設定 → 小工具 中新增行事曆位址
+Reading your calendar…	正在讀取行事曆…
+Nothing else today	今天沒有其他行程
+Add symbols in Settings → Widgets	在 設定 → 小工具 中新增代號
+Fetching…	正在取得…
+Rates	匯率
+Pick currencies in Settings → Widgets	在 設定 → 小工具 中選擇貨幣
+No pictures found yet	還沒找到圖片
+Day	日
+Week	週
+Month	月
+Year	年
+This PC	這台電腦
+No battery: this PC runs on mains power.	沒有電池：這台電腦使用市電。
+Charging	正在充電
+MONDAY	星期一
+TUESDAY	星期二
+WEDNESDAY	星期三
+THURSDAY	星期四
+FRIDAY	星期五
+SATURDAY	星期六
+SUNDAY	星期日
+Monday	星期一
+Tuesday	星期二
+Wednesday	星期三
+Thursday	星期四
+Friday	星期五
+Saturday	星期六
+Sunday	星期日
+January	一月
+February	二月
+March	三月
+April	四月
+May	五月
+June	六月
+July	七月
+August	八月
+September	九月
+October	十月
+November	十一月
+December	十二月
+MON	週一
+TUE	週二
+WED	週三
+THU	週四
+FRI	週五
+SAT	週六
+SUN	週日
+JANUARY	一月
+FEBRUARY	二月
+MARCH	三月
+APRIL	四月
+MAY	五月
+JUNE	六月
+JULY	七月
+AUGUST	八月
+SEPTEMBER	九月
+OCTOBER	十月
+NOVEMBER	十一月
+DECEMBER	十二月
+JAN	1月
+FEB	2月
+MAR	3月
+APR	4月
+JUN	6月
+JUL	7月
+AUG	8月
+SEP	9月
+OCT	10月
+NOV	11月
+DEC	12月
+Clear sky	晴
+Partly cloudy	局部多雲
+Cloudy	多雲
+Fog	霧
+Drizzle	毛毛雨
+Rain	雨
+Snow	雪
+Showers	陣雨
+Thunderstorm	雷雨
+Nothing set. Type what and when, then Enter.	還沒有設定。輸入內容和時間，然後按 Enter。
+In 10 min	10 分鐘後
+In an hour	1 小時後
+Tomorrow 9:00	明天 9:00
+Double-click to reset	按兩下重設
+Break	休息
+Pick a place	選擇地點
+Needs you	需要你
+On a call	通話中
+Snooze	稍後提醒
+Remind me again in 10 minutes	10 分鐘後再提醒我
+Battery low	電量低
+Couldn't read the screen	無法讀取螢幕
+Screenshot saved	截圖已儲存
+Caps Lock	大寫鎖定
+Num Lock	數字鎖定
+Scroll Lock	捲動鎖定
+ON	開
+OFF	關
+Focus session done	專注時段完成
+Break's over	休息結束
+Ready for another round	準備好下一輪了
+Reminder	提醒
+Recording saved	錄製已儲存
+Sent to your phone	已傳送到你的手機
+{} chars	{} 個字元
+{} and {} more	{} 等 {} 項
+Picture {}×{}	圖片 {}×{}
+{} asks to join	{} 要求加入
+and {} more	還有 {} 項
+Downloaded {}×	已下載 {}×
+Stop  {}	停止  {}
+peak {} ms	峰值 {} ms
+Down · {}	故障 · {}
+Answers {}	回應 {}
+{}h {}m of daylight	白晝 {} 小時 {} 分
+Today {}° to {}°	今天 {}° 至 {}°
+{}h {}m left	剩餘 {} 小時 {} 分
+{} min left	剩餘 {} 分鐘
+{}: drop outside to pin	{}：拖到外面即可釘選
+{} h {} min	{} 小時 {} 分
+{} min	{} 分鐘
+Next: {}, in {}	下一項：{}，{}後
+in {} h {} min	{} 小時 {} 分後
+in {} min	{} 分鐘後
+{} min, then back to it	{} 分鐘後繼續
+{} + {} min	{} + {} 分鐘
+Week {}	第 {} 週
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	相機無法使用：{}。請檢查 Windows 設定 > 隱私權與安全性 > 相機。
+Can't reach Twitch: {}	無法連線 Twitch：{}
+Port {} is busy: {}	連接埠 {} 已被占用：{}
+Windows wouldn't start counting (error {}).	Windows 未能開始計數（錯誤 {}）。
+{} copied	已複製 {}
+Power mode: {}	電源模式：{}
+{} needs you	{} 需要你
+{} is done	{} 已完成
+Night light is on: colours in {} look warmer than they are	夜燈已開啟：{} 中的顏色看起來比實際更暖
+{} connected · {}%	{} 已連線 · {}%
+{} disconnected	{} 已中斷連線
+Downloaded {}	已下載 {}
+Finished {}	已完成 {}
+{} minute break	休息 {} 分鐘
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows 拒絕了此應用程式的通知存取（{}）。Windows 只與封裝（MSIX）應用程式分享通知。
+OBS didn't answer: {}	OBS 沒有回應：{}
+OBS closed the connection: {}	OBS 關閉了連線：{}
+No rate for {}	沒有 {} 的匯率
+The feed answered {}	資料來源回傳 {}
+No price for {}	沒有 {} 的價格
+Windows ({})	Windows（{}）
+Names separated by commas. Playing now: {}.	名稱以逗號分隔。正在播放：{}。
+{}. Restart Brim once it's free.	{}。連接埠空出後請重新啟動 Brim。
+Connected{}.	已連線{}。
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	已選 {}/4。點數字移除，點 + 新增；依新增順序顯示。桌面會把磚塊釘到桌面、視窗下方；拖到那裡即可移動。
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}。預報來自 Open-Meteo；只有地點會離開這台電腦。
+Version {}	版本 {}
+Can't play this video: {}	無法播放此影片：{}
+Location unavailable: {}	位置無法使用：{}
+Performance	效能
+Every screen	所有螢幕
+Screen {} · {} × {}	螢幕 {} · {} × {}
+Taskbar	工作列
+System tray	系統匣
+Choose which icons show	選擇顯示哪些圖示
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	時鐘旁的圖示由 Windows 決定：在其工作列設定的「其他系統匣圖示」中開啟或關閉。
+Open Windows settings	開啟 Windows 設定
+Windows' taskbar	Windows 工作列
+Hide the taskbar	隱藏工作列
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	把 Windows 工作列從所有螢幕上移走，讓視窗用滿整個高度。Windows 鍵仍會開啟開始功能表，開啟的動態島上的齒輪會開啟這些設定。關閉此項或結束 Brim 時，工作列恢復原樣。
+Auto-hide it while the island is on a side	動態島在側邊時自動隱藏
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	動態島在左側或右側時，工作列會收起，直到你把指標推到螢幕底邊。
+Brim's taskbar	Brim 工作列
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	在主螢幕底邊取代 Windows 工作列的瀏海，與動態島同一風格：開始、已釘選和已開啟的應用程式，以及時鐘。按右鍵點應用程式即可釘選。關閉此項或結束 Brim 時，Windows 工作列恢復原樣。
+Bar style	工作列樣式
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	瀏海從底邊垂下，就像動態島從頂邊垂下。膠囊浮在底邊上方，像靜止的動態島一樣圓潤。
+Pill	膠囊
+Start	開始
+Play	播放
+Pause	暫停
+Quick settings	快速設定
+Brim's Start	Brim 開始
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	開始按鈕和 Windows 鍵開啟 Brim 自己的開始，與動態島同一風格：已釘選的應用程式、所有應用程式、搜尋和電源。按右鍵點應用程式即可釘選。關閉時，照常開啟 Windows 的開始。
+Search apps	搜尋應用程式
+All apps	所有應用程式
+Right-click an app to pin it.	按右鍵點應用程式即可釘選。
+No apps found	找不到應用程式
+Loading…	正在載入…
+Lock	鎖定
+Sleep	睡眠
+Restart	重新啟動
+Shut down	關機
+Dock effect	Dock 效果
+Icons grow as the pointer passes over them and push their neighbours aside.	指標經過時圖示放大，並把旁邊的圖示推開。
+Dock size	Dock 大小
+How big the icon right under the pointer gets.	指標正下方的圖示放大到多大。
+Windows key + number	Windows 鍵 + 數字
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 到 Win+9 以及 Win+0 會把 Brim 工作列上該位置的應用程式帶到前景，與 Windows 自己的工作列一樣。若其他程式使用這些鍵，請關閉此項；按鍵會交給 Windows 或該程式。
+Hide over maximized windows	最大化視窗時隱藏
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	最大化和全螢幕視窗佔滿整個螢幕，當其位於前景時 Brim 工作列會讓開。把指標推到底邊即可叫回。關閉時，視窗停在工作列上方。
+Pin to taskbar	釘選到工作列
+Unpin from taskbar	從工作列取消釘選
+Close window	關閉視窗
+Close all windows	關閉所有視窗
+Window previews	視窗預覽
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	把指標停在應用程式上，即可即時看到它的每個視窗及標題。按一下其中一個將其帶到前景，或按它的 X 關閉。按一下有多個視窗的應用程式會列出它們供你選擇。關閉時，標籤顯示應用程式名稱，按一下切到它的下一個視窗。
+On every screen	在每個螢幕上
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	在每個螢幕底邊各有一條工作列，包含開始、應用程式、歌曲、計時器、快速設定和時鐘。
+Each screen's own apps	每個螢幕各自的應用程式
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	每條工作列只顯示在其螢幕上開啟的應用程式，已釘選的應用程式在所有工作列上都有，從某條工作列啟動的應用程式會在其螢幕上開啟。關閉時，每條工作列都顯示所有應用程式。
+Bottom	底部
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	沿螢幕底邊，或沿左側或右側。與島同側時，島會移到頂部，兩者互不重疊。
+Show every tray icon	顯示所有系統匣圖示
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	所有系統匣圖示都顯示在 Brim 的工作列上，不會收在箭頭後面。
+Show hidden icons	顯示隱藏的圖示

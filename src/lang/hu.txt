@@ -1,0 +1,769 @@
+Music	Zene
+Web	Web
+Notifications	Értesítések
+Files	Fájlok
+Clipboard	Vágólap
+Widgets	Minialkalmazások
+Controls	Vezérlők
+Launcher	Indító
+Phone	Telefon
+Call	Hívás
+A touchpad, media keys and a slide clicker.	Érintőpad, médiabillentyűk és diaváltó.
+Add a site	Webhely hozzáadása
+Add a site: any page, signed in, one click away.	Webhely hozzáadása: bármely oldal, bejelentkezve, egy kattintásra.
+Add files to the shelf	Fájlok a polcra
+Add files	Fájlok hozzáadása
+Add	Hozzáadás
+All	Mind
+Allow	Engedélyezés
+Both need the same Wi-Fi.	Mindkettőnek ugyanazon a Wi-Fin kell lennie.
+Can't send right now	Most nem lehet elküldeni
+Check camera	Kamera ellenőrzése
+Check your mic and speaker before you join.	Csatlakozás előtt ellenőrizze a mikrofont és a hangszórót.
+Choose an app, file or folder	Válasszon alkalmazást, fájlt vagy mappát
+Choose in Windows sound settings	Választás a Windows hangbeállításaiban
+Clear all but pinned	Minden törlése a kitűzötteken kívül
+Clear	Törlés
+Click to mute	Kattintson a némításhoz
+Click to open. Right-click to remove.	Kattintson a megnyitáshoz. Jobb kattintás: eltávolítás.
+Click to unmute	Kattintson a hang bekapcsolásához
+Copied	Másolva
+Copy text, links, files or pictures and they line up here.	Másoljon szöveget, linket, fájlt vagy képet, és itt sorakoznak.
+Copy the colour under the pointer	A mutató alatti szín másolása
+Cycle the Windows power mode	Windows energiamód váltása
+Deny	Elutasítás
+Done	Kész
+Drop files here	Ejtse ide a fájlokat
+File	Fájl
+Focus	Fókusz
+Go live or end the stream in OBS	Közvetítés indítása vagy befejezése az OBS-ben
+Hide or show the island	A sziget elrejtése vagy megjelenítése
+Hide the island	Sziget elrejtése
+Image	Kép
+Images	Képek
+Link	Link
+Links	Linkek
+Looking for lyrics…	Dalszöveg keresése…
+Lyrics, fullscreen	Dalszöveg, teljes képernyő
+Mic muted	Mikrofon némítva
+Mic on	Mikrofon bekapcsolva
+Mute or unmute the microphone	Mikrofon némítása vagy bekapcsolása
+Mute	Némítás
+Muted	Némítva
+New reminder	Új emlékeztető
+New snippet	Új szövegrészlet
+Night light	Éjszakai fény
+No lyrics found for this song.	Ehhez a dalhoz nem található dalszöveg.
+No microphone	Nincs mikrofon
+No phones yet. Ones that open the page ask here.	Még nincs telefon. Az oldalt megnyitó telefonok itt kérnek engedélyt.
+No speaker	Nincs hangszóró
+Not found	Nem található
+Nothing copied yet	Még semmi nincs másolva
+Nothing of this kind	Nincs ilyen elem
+Nothing playing	Semmi nem szól
+Nothing to install: your phone's browser opens it.	Nem kell telepíteni semmit: a telefon böngészője megnyitja.
+Nothing yet	Még semmi
+Notifications and things Brim saves show up here.	Az értesítések és amit a Brim ment, itt jelennek meg.
+Now	Most
+Off until you turn it on. You allow each phone here.	Kikapcsolva, amíg be nem kapcsolja. Minden telefont itt engedélyez.
+Off	Ki
+On battery	Akkumulátorról
+On	Be
+Open Brim	Brim megnyitása
+Open or close the card	A kártya megnyitása vagy bezárása
+PHONE REMOTE	TELEFON TÁVIRÁNYÍTÓKÉNT
+Parked here until you need them	Itt parkolnak, amíg szüksége nem lesz rájuk
+Pick another filter to see the rest.	Válasszon másik szűrőt a többihez.
+Pinned	Kitűzve
+Play or pause	Lejátszás vagy szünet
+Play something in any app and it shows up here.	Játsszon le valamit bármely alkalmazásban, és itt megjelenik.
+Plug one in to talk	Csatlakoztasson egyet a beszélgetéshez
+Plugged in	Hálózatról
+Point your phone's camera at the code to download it.	A letöltéshez irányítsa a telefon kameráját a kódra.
+Power	Energia
+Put a file on the shelf first, then send it.	Előbb tegyen egy fájlt a polcra, aztán küldje el.
+Quit Brim	Kilépés a Brimből
+Ready for calls	Hívásra kész
+Recent	Legutóbbiak
+Record	Felvétel
+Remove	Eltávolítás
+SEND TO PHONE	KÜLDÉS TELEFONRA
+Scan with your phone's camera	Olvassa be a telefon kamerájával
+Screenshot of every screen, to Pictures and the shelf	Az összes képernyő képe a Képek mappába és a polcra
+Screenshot	Képernyőkép
+Send to phone	Küldés telefonra
+Settings…	Beállítások…
+Shelf	Polc
+Show as a list	Megjelenítés listaként
+Show as cards	Megjelenítés kártyákként
+Snip	Kivágás
+Snippets	Szövegrészletek
+Sound on	Hang bekapcsolva
+Start or stop recording in OBS	Felvétel indítása vagy leállítása az OBS-ben
+Start or stop recording the screen	Képernyőfelvétel indítása vagy leállítása
+Start, pause or resume the focus timer	Fókuszidőzítő indítása, szüneteltetése vagy folytatása
+Starting the camera…	Kamera indítása…
+Stop sharing	Megosztás leállítása
+Stop	Leállítás
+Switch to the next sound output	Váltás a következő hangkimenetre
+Test	Próba
+Text	Szöveg
+Turn off	Kikapcsolás
+Turn on	Bekapcsolás
+Type an address, like music.youtube.com	Írjon be egy címet, például music.youtube.com
+Type the text to keep, then Enter	Írja be a megtartandó szöveget, majd Enter
+Your phone, as a remote for this PC	A telefonja, mint a gép távirányítója
+General	Általános
+Appearance	Megjelenés
+Island	Sziget
+Panels	Panelek
+Keys	Billentyűk
+About	Névjegy
+Search settings	Keresés a beállításokban
+SETTINGS	BEÁLLÍTÁSOK
+Results	Találatok
+Language	Nyelv
+Same as Windows	Mint a Windows
+Startup	Indítás
+Start with Windows	Indítás a Windowszal
+Opening	Megnyitás
+Open on	Megnyitás itt
+Last tab	Utolsó lap
+Hover delay	Késleltetés rámutatáskor
+Slim strip under full windows	Vékony csík teljes ablakok alatt
+Hidden until hover	Rejtve rámutatásig
+Reverse scrolling	Fordított görgetés
+Hide for full-screen apps	Elrejtés teljes képernyős appoknál
+Draw with the processor	Rajzolás a processzorral
+Per-app rules	Appok szabályai
+New rule	Új szabály
+Show	Megjelenítés
+Slim	Vékony
+Hide	Elrejtés
+Add rule	Szabály hozzáadása
+Gamer overlay	Játékos fedőréteg
+Over every full-screen app	Minden teljes képernyős app fölött
+Show it everywhere	Mindenhol látszik
+FPS counter	FPS-számláló
+Allow…	Engedélyezés…
+Download	Letöltés
+Upload	Feltöltés
+Clock	Óra
+Usage bars	Terhelési sávok
+Strip background	Csík háttere
+Black	Fekete
+Glass	Üveg
+None	Nincs
+When nothing's on	Ha semmi sem szól
+Nothing	Semmi
+Cat	Macska
+Dog	Kutya
+Bunny	Nyuszi
+Data	Adatok
+Clipboard history	Vágólap-előzmények
+Data folder	Adatmappa
+Open	Megnyitás
+Surface	Felület
+Glass blur	Üveg elmosása
+Accent	Kiemelőszín
+Font	Betűtípus
+System	Rendszer
+Music from	Zene innen
+Every app	Minden app
+Only these	Csak ezek
+All but these	Ezek kivételével mind
+Apps	Appok
+Visualizer	Vizualizáció
+Pixels	Pixelek
+Bars	Sávok
+Progress bar	Folyamatjelző
+Music background	Zene háttere
+Cover	Borító
+Plain	Egyszínű
+Lyrics in the pill	Dalszöveg a kapszulában
+Song title in the pill	Dalcím a kapszulában
+Motion	Mozgás
+Fluid	Folyamatos
+Balanced	Kiegyensúlyozott
+Battery saver	Akkumulátorkímélő
+Animation speed	Animáció sebessége
+Relaxed	Ráérős
+Normal	Normál
+Quick	Gyors
+Corners	Sarkok
+Size	Méret
+Open size	Nyitott méret
+Accessibility	Akadálymentesség
+Reduce motion	Kevesebb mozgás
+Higher contrast text	Nagyobb kontrasztú szöveg
+Keep notices longer	Értesítések tovább látszanak
+Place	Hely
+Position	Pozíció
+Top	Fent
+Left	Balra
+Right	Jobbra
+Along the top	A felső él mentén
+Centre	Középen
+Height on the side	Magasság oldalt
+Notch	Notch
+Distance from the edge	Távolság a széltől
+Screen	Képernyő
+Main	Fő
+Pop-ups	Előugró ablakok
+Notification pop-up	Értesítési előugró
+Pop-up time	Előugró ideje
+Volume	Hangerő
+Hide the Windows volume pop-up	A Windows hangerő-ablakának elrejtése
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock és Scroll Lock
+Brightness, battery and sound output	Fényerő, akkumulátor és hangkimenet
+Bluetooth devices	Bluetooth-eszközök
+Live activities	Élő tevékenységek
+Calls	Hívások
+Downloads	Letöltések
+Camera and microphone dots	Kamera- és mikrofonpöttyök
+Ignore these apps	Ezen appok figyelmen kívül hagyása
+Tabs	Lapok
+Web extensions	Webes bővítmények
+Add an extension	Bővítmény hozzáadása
+Load an unpacked folder	Kicsomagolt mappa betöltése
+Choose folder…	Mappa választása…
+Choose an unpacked extension	Kicsomagolt bővítmény választása
+Keep	Megtartás
+Forget after	Elfelejtés ennyi után
+Layout	Elrendezés
+Cards	Kártyák
+List	Lista
+Clock times	Pontos idő
+Mirror Windows notifications	Windows-értesítések tükrözése
+Notices from scripts	Értesítések szkriptekből
+Port	Port
+AI agents	MI-ügynökök
+Show AI agents	MI-ügynökök megjelenítése
+Tell me when one finishes	Szóljon, ha valamelyik végez
+Disconnect	Leválasztás
+Connect	Csatlakozás
+Looking for OBS…	OBS keresése…
+Connect to OBS	Csatlakozás az OBS-hez
+Use OBS's own settings	Az OBS saját beállításai
+Password	Jelszó
+Stream chat	Közvetítés csevegője
+Twitch channel	Twitch-csatorna
+Show new messages on the island	Új üzenetek a szigeten
+Recording and screenshots	Felvétel és képernyőképek
+Export folders	Exportmappák
+Night light warning	Éjszakai fény figyelmeztetés
+Media info on drop	Médiainfó ejtéskor
+Record the microphone	Mikrofon felvétele
+Record PC sound	A gép hangjának felvétele
+Recordings	Felvételek
+Screenshots	Képernyőképek
+Day clock	Napóra
+Day clock on the desktop	Napóra az asztalon
+Style	Stílus
+Classic	Klasszikus
+Big date	Nagy dátum
+Stacked words	Egymás alatti szavak
+Outline	Körvonal
+Mono time	Egyenközű idő
+Colour	Szín
+Live wallpaper	Élő háttérkép
+Play a live wallpaper	Élő háttérkép lejátszása
+No video chosen	Nincs videó kiválasztva
+Video	Videó
+Choose a video…	Videó választása…
+Choose a video	Videó választása
+Hue	Színárnyalat
+Saturation	Telítettség
+Brightness	Fényerő
+Contrast	Kontraszt
+As made	Eredeti
+Reset	Visszaállítás
+Widgets tab	Minialkalmazások lap
+Four tiles	Négy csempe
+Remove one first: the tab holds four	Előbb vegyen ki egyet: a lapon négy fér el
+On the Widgets tab	A Minialkalmazások lapon
+Desk	Asztal
+On the desktop	Az asztalon
+Lock desktop widgets	Asztali minialkalmazások zárolása
+Take all widgets off the desktop	Minden minialkalmazás levétele az asztalról
+Take all off	Mind levétele
+Countdown	Visszaszámlálás
+Summer trip	Nyári utazás
+Countdown date	Visszaszámlálás dátuma
+Sites to watch	Figyelt oldalak
+Meeting clock	Megbeszélés-óra
+Calendar address	Naptár címe
+Ping	Ping
+Prices	Árfolyamok
+Currencies	Pénznemek
+Photos folder	Fotómappa
+Pictures	Képek
+Time	Idő
+Time format	Időformátum
+World clock	Világóra
+Second city	Második város
+Third city	Harmadik város
+CPU and GPU temperature	CPU- és GPU-hőmérséklet
+Network speed	Hálózati sebesség
+Reminders	Emlékeztetők
+Remind me	Emlékeztess
+Reminder sound	Emlékeztető hangja
+Until answered	Válaszig
+Once	Egyszer
+Weather	Időjárás
+Weather look	Időjárás kinézete
+Minimal	Minimál
+Colourful	Színes
+No place yet	Még nincs hely
+Use my location	Saját hely használata
+Fahrenheit	Fahrenheit
+Focus timer	Fókuszidőzítő
+Focus length	Fókusz hossza
+Break length	Szünet hossza
+Brim's Alt+Tab	A Brim Alt+Tabja
+Ring	Gyűrű
+Fan	Legyező
+Flip 3D	3D lapozás
+Shortcuts	Billentyűparancsok
+Not set	Nincs beállítva
+Reset shortcuts	Billentyűparancsok visszaállítása
+Quit	Kilépés
+Search for a city	Város keresése
+Searching…	Keresés…
+Wave	Hullám
+Comet	Üstökös
+Song shape	Dal alakja
+Simple	Egyszerű
+Hearts	Szívek
+Pure black	Mélyfekete
+Pure white	Tiszta fehér
+Rosé	Rosé
+Lavender	Levendula
+Peach	Barack
+Graphite	Grafit
+Acrylic	Akril
+Sakura	Szakura
+Candy glass	Cukorka üveg
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	A sziget, az előugró ablakai és ez az ablak. Azonnal vált. Néhány szöveg még angol, amíg a fordítások elkészülnek.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	A Brim bejelentkezéskor indul, és csendben ül a képernyő szélén.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Az utolsó lap azt a kártyát nyitja meg, ahol abbahagyta. A Zene mindig a zenekártyát nyitja, vagy a minialkalmazásokat, ha semmi sem szól.
+How long the pointer rests on the island before it opens.	Mennyi ideig kell a mutatónak a szigeten pihennie, mielőtt kinyílik.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Ha egy teljes méretű ablak takarja a képernyőt, a sziget vékony vonallá zsugorodik, így sosem takar lapokat vagy eszköztárakat.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Semmi sincs a képernyőn, amíg a mutató meg nem áll ott, ahol a sziget lenne; aztán a kártya a szokásos módon nyílik. Az előugrók, hívások, felvételek és letöltések továbbra is látszanak.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Megfordítja a görgőt a sziget fölött: listák, lapok és a hangerő (görgetés a zárt szigeten). Arra az esetre, ha az egér saját appja már megfordítja.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	A teljes képernyős játékok, videók és diavetítések megkapják az egész képernyőt; a sziget visszatér, ha véget érnek.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	A sziget körüli fekete keret vagy villogás ellen, ami általában a videokártya illesztőprogramjából ered. Kicsit több processzort használ. A Brim következő indításakor lép életbe: lépjen ki a tálcáról, és nyissa meg újra.
+The program's name as Windows shows it in Task Manager, without .exe.	A program neve, ahogy a Feladatkezelő mutatja, .exe nélkül.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Mit csinál a sziget, amíg egy app van elöl: a szokásos módon látszik, vékony vonalként pihen vagy elrejtőzik.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	Teljes képernyős játékokban elrejtőzés helyett vékony csík FPS-sel, CPU-val, GPU-val, RAM-mal, letöltéssel és az idővel. Állítsa a játékot keret nélküli vagy ablakos teljes képernyőre: a kizárólagos teljes képernyő fölé semmi sem rajzolhat.
+Browsers and videos too, not only games.	Böngészők és videók is, nem csak játékok.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	A csík mindig látszik, az asztalon is. Mutasson rá, és a kártya a szokásos módon nyílik.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	A játék képkockáinak számolásához egyszeri engedély kell: az Engedélyezés hozzáadja Önt a Windows Performance Log Users csoportjához, miután a Windows rendszergazdai jóváhagyást kér.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Ha engedélyezte, jelentkezzen ki a Windowsból és vissza, majd lépjen ki a Brimből és nyissa meg újra. Addig az FPS kötőjelet mutat.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Számolás folyik. A Direct3D-vel rajzolt játékok a másodpercenkénti képkockát mutatják; a többi kötőjelet.
+Frames per second of the game in front. Turn FPS on below.	Az elöl lévő játék másodpercenkénti képkockái. Kapcsolja be lent az FPS-t.
+A thin bar under CPU, GPU and RAM.	Vékony sáv a CPU, GPU és RAM alatt.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	A fekete bármely játék fölött olvasható. Az üveg megtartja a sziget saját felületét. A Nincs csak a szöveget hagyja.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Zene, időzítő vagy felvétel nélkül a sziget vékony vonalként pihenhet, vagy tarthat egy kedvencet, ami sétál, ül, pislog és szundít.
+Remove every clip that isn't pinned.	Minden nem kitűzött elem eltávolítása.
+Settings, clipboard pictures and the island's log live here.	Itt vannak a beállítások, a vágólap képei és a sziget naplója.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	A sziget és ennek az ablaknak a színe. Az Üveg, az Akril és a Cukorka üveg elmossa, ami a sziget mögött van; kimaradnak a képernyőképekből és felvételekből, így sosem mossák el önmagukat.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Milyen lágyan mossák el az áttetsző felületek a sziget mögötti részt. Alacsonyabb az élesebb.
+The dot under the open tab, the visualizer, progress and highlights.	A pötty a nyitott lap alatt, a vizualizáció, a haladás és a kiemelések.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Mely lejátszókat követi a zenekártya, hogy egy böngészős videó vagy játék ne vegye át.
+Names separated by commas, as Windows reports them.	Nevek vesszővel elválasztva, ahogy a Windows jelenti őket.
+What moves on the resting pill while music plays.	Ami a pihenő kapszulán mozog, amíg zene szól.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Hogyan mutatja a zenekártya a dal haladását. A Hullám fodrozódik lejátszáskor és szünetben kisimul; a Pixelek egy fényes fejig csillognak; az Üstökös halványuló csóvát és dobogó fejet húz; a Dal alakja oszlopsorként rajzolja a dalt; az Egyszerű sima vonal; a Szívek egyenként telnek meg.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	A borító színeinek lágy csíkjai a zenekártya mögött, vagy az egyszínű felület.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Dal közben az épp énekelt sor látszik a kapszulában. A dalszöveg az LRCLIB-ről jön; csak a dal címe és az előadó hagyja el ezt a gépet.
+Show the song's name between the cover and the visualizer.	A dal címe a borító és a vizualizáció között.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	A Folyamatos egy kis rugózással nyílik a képernyő teljes képfrissítésén. A Kiegyensúlyozott kevesebbet rugózik, és 60 képkockát rajzol másodpercenként. Az Akkumulátorkímélő nem rugózik, 30-at rajzol, és lassítja a háttéreffektusokat.
+How quickly the island grows open and shrinks back.	Milyen gyorsan nyílik ki és húzódik vissza a sziget.
+From square to fully round. The pill and the open card both follow it.	A szögletestől a teljesen kerekig. A kapszula és a nyitott kártya is követi.
+The pill, the card, this window and all their text scale together.	A kapszula, a kártya, ez az ablak és minden szövegük együtt méreteződik.
+How big the card is when the island opens. The resting pill keeps its size.	Mekkora a kártya, amikor a sziget kinyílik. A pihenő kapszula megtartja a méretét.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Nincs rugózás nyitáskor vagy záráskor, és semmi sem lüktet, sodródik vagy csillog. Akkor is bekapcsol, ha a Windows animációs effektusai ki vannak kapcsolva.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	A másodlagos szöveg világosabb a szigeten és itt. Akkor is bekapcsol, ha Windows kontrasztos téma van használatban.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Az előugrók, értesítések és más üzenetek kétszer olyan sokáig maradnak a szigeten, hogy legyen idő elolvasni őket.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Fent középen, vagy állítva a képernyő bal vagy jobb oldalához simulva, ahonnan oldalra nyílik ugyanabba a kártyába.
+Where on the top edge the island sits.	Hol ül a sziget a felső élen.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	A képernyő tetejétől az aljáig. A közepe távol marad a Starttól, a bezárás gomboktól és a sarkokban lévő ablakillesztéstől.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Fent a képernyő széléhez simul, mint egy notch, felül egyenes, ívelt vállakkal, lebegő kapszula helyett.
+Space between the screen's edge and the island.	Távolság a képernyő széle és a sziget között.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	A képernyő, amelyen a sziget ül. A Minden képernyő mindegyikre tesz egy szigetet; egy teljes képernyős alkalmazás csak a saját képernyőjén lévőt teszi el. A kihúzott képernyő átadja a főképernyőnek.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Az új értesítések és amit a Brim ment, egy pillanatra megjelennek a zárt szigeten. Pihentesse rajta a mutatót a megnyitásukhoz.
+How long a pop-up stays.	Meddig marad egy előugró ablak.
+Show the volume on the island when it changes.	A hangerő megjelenítése a szigeten, amikor változik.
+Brim takes the volume keys itself, so only the island shows the change.	A Brim maga kezeli a hangerőgombokat, így csak a sziget mutatja a változást.
+Show when they turn on or off.	Megjelenítés, amikor be- vagy kikapcsolnak.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	A fényerő mutatása, amikor változik, amikor a gépet áramra kötik vagy lehúzzák, vagy fogy az akkumulátora, és hogy most melyik hangszóró vagy fejhallgató szól.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Csatlakozás és leválás, töltöttséggel, a Windowsnak ezt jelentő eszközöknél.
+While another app uses the microphone, the island shows it with a call timer.	Amíg egy másik app használja a mikrofont, a sziget hívásidőzítővel mutatja.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Amíg egy böngésző a Letöltések mappába tölt, a sziget mutatja a fájlt és az eddigi méretét, majd szól, ha kész.
+A green dot while another app uses the camera, an orange one for the microphone.	Zöld pötty, amíg egy másik app a kamerát használja, narancs a mikrofonnál.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Appok, amelyek a háttérben nyitva tartják a mikrofont vagy a kamerát, név szerint, vesszővel elválasztva, hogy csak a valódi használat gyújtsa fel a pöttyöt.
+What's playing in any app, with controls.	Ami bármely appban szól, vezérlőkkel.
+Your sites in a small browser under the island, signed in.	Az oldalai egy kis böngészőben a sziget alatt, bejelentkezve.
+What the island has announced, newest first.	Amit a sziget bejelentett, legújabb elöl.
+A shelf for files, and Send to phone.	Egy polc a fájloknak és a Küldés telefonra.
+What you copied, ready to copy again.	Amit kimásolt, újra másolásra készen.
+Today, a focus timer, weather and system stats.	A mai nap, fókuszidőzítő, időjárás és rendszeradatok.
+Brightness, volume, radios and power mode.	Fényerő, hangerő, rádiók és energiamód.
+Screenshot, snip, record, and six favourites.	Képernyőkép, kivágás, felvétel és hat kedvenc.
+Your phone as a touchpad and remote.	A telefonja érintőpadként és távirányítóként.
+Mic mute, devices and a camera mirror.	Mikrofon némítása, eszközök és kameratükör.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Illessze be a Chrome Webáruházas vagy Edge-bővítményes linkjét, majd nyomja meg a Hozzáadás gombot a megnyíló oldalon. A reklámblokkolók és a Dark Reader illenek legjobban: a webhelyablakoknak nincs eszköztáruk.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Ez nem egy bővítmény oldalára mutató Chrome Webáruházas vagy Edge-bővítményes link.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Egy manifest.json fájlt tartalmazó mappa, olyan bővítményhez, ami nincs áruházban, vagy amit Ön készít. A webhelyablak következő megnyitásakor töltődik be.
+How many clips to keep. Pinned clips don't count and never expire.	Hány elemet tartson meg. A kitűzöttek nem számítanak, és sosem járnak le.
+Clips older than this are dropped.	Az ennél régebbi elemek törlődnek.
+Cards in a row, or a compact list.	Kártyák egy sorban, vagy tömör lista.
+Copy Windows notifications into the island and its Notifications tab.	A Windows-értesítések átmásolása a szigetre és az Értesítések lapra.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Az értesítések az érkezés idejét mutatják, például 14:05, nem azt, mennyi ideje.
+Takes effect when Brim next starts.	A Brim következő indításakor lép életbe.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Kódoló ügynökök a szigeten: a kapszula mutatja, ha egy dolgozik, és egy üzenet szól, ha valamelyiknek szüksége van Önre. A Claude Code lent csatlakozik; a saját keretrendszere elküldheti a hook bemenetét az értesítési port /agent címére, az X-Agent fejlécben megnevezve magát.
+A notice when an agent ends its turn, not only when it needs you.	Üzenet, amikor egy ügynök befejezi a körét, nem csak amikor szüksége van Önre.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Csatlakoztatva: a Brim hookjai a Claude Code beállításaiban vannak. A Leválasztás csak ezeket veszi ki.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Hookokat ad a Claude Code beállításaihoz, amelyek elmondják a Brimnek, mit csinál. Előbb másolat készül a fájlról.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC vagy LIVE az idővel és a jelenettel a kapszulában, plusz billentyűparancsok (a Billentyűk alatt) az indításhoz és leállításhoz. Az OBS-ben jelölje be: Eszközök → WebSocket-kiszolgáló beállításai → WebSocket-kiszolgáló engedélyezése.
+On: the port and password are read from OBS on this PC. Off: type them below.	Be: a portot és a jelszót a gép OBS-éből olvassa. Ki: írja be lent.
+OBS's WebSocket port, 4455 unless changed.	Az OBS WebSocket-portja, 4455, ha nem módosították.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Hagyja üresen, ha az OBS-ben ki van kapcsolva a hitelesítés. Ezen a gépen tárolódik a Brim beállításai között.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	A csatorna neve vagy twitch.tv linkje. Csak olvasás, bejelentkezés nélkül: semmit nem lehet küldeni.
+Each new message shows for a few seconds while the island is closed.	Minden új üzenet néhány másodpercig látszik, amíg a sziget zárva van.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Ahová a szerkesztőprogram a rendereket írja, pontosvesszővel elválasztva. Az ott növekvő fájl letöltésként jelenik meg a szigeten, és egy előugró szól, ha kész.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Ha a Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita vagy Blender van elöl bekapcsolt éjszakai fénnyel, a sziget szól, egy kikapcsoló gombbal.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Ejtsen egy fotót vagy videót a polcra, és a sziget megmondja a méretét, hosszát és fájlméretét.
+Your voice goes into screen recordings.	A hangja bekerül a képernyőfelvételekbe.
+What the PC plays goes into screen recordings too.	Amit a gép lejátszik, az is bekerül a képernyőfelvételekbe.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	A nap, a dátum és az idő nagy betűkkel a háttérképen, minden ablak alatt. Húzza az áthelyezéshez; görgessen rajta az átméretezéshez.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	A Klasszikus nagy nagybetűkkel ritkítja a hét napját. A Nagy dátum nagyban mutatja a nap számát, mellette a többit. Az Egymás alatti szavak a napnak, dátumnak és időnek külön sort ad. A Körvonal üreges betűkkel rajzolja a napot. Az Egyenközű idő nagy, egyforma számjegyekkel mutatja az időt. Kattintson jobb gombbal az asztali órára, hogy ide visszatérjen.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Válasszon bárhol a keréken: a közepe fehér. Az alatta lévő sáv a feketétől a teljes fényerőig tart.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	A saját videója a fő képernyőn az asztali ikonok mögött játszódik. Szünetel, amíg egy ablak takarja az asztalt vagy játék van elöl, és visszaadja a memóriát egy perc után, amíg senki sem láthatta.
+Off.	Ki.
+Choose a video to start.	A kezdéshez válasszon videót.
+Turns every colour around the colour wheel: 180 makes blue orange.	Minden színt elforgat a színkörön: 180-nál a kék narancs lesz.
+Less colour to the left, more to the right. 100 is the video as made.	Balra kevesebb szín, jobbra több. A 100 az eredeti videó.
+Darker below 0, lighter above it.	0 alatt sötétebb, fölötte világosabb.
+100 is the video as made.	A 100 az eredeti videó.
+All four back to the video's own colours.	Mind a négy vissza a videó saját színeire.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	A kitűzött csempék és a napóra a helyükön maradnak; a húzásuk nem csinál semmit. Kattintson jobb gombbal egy kitűzött csempére, hogy levegye az asztalról.
+The tiles leave the desktop; they stay on the Widgets tab.	A csempék elhagyják az asztalt; a Minialkalmazások lapon megmaradnak.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Mire számol vissza a Visszaszámlálás minialkalmazás: utazás, vizsga, megjelenés.
+The day it counts to, written year-month-day, like 2026-12-25.	A nap, ameddig számol, év-hónap-nap formában, például 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Legfeljebb három, vesszővel elválasztva. Az Oldalellenőrzés minialkalmazás percenként megkérdezi mindegyiket, hogy elérhető-e; csak a cím megy el, mint bármely látogatáskor.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	Olyan hívásban, ami ütközik egy eseménnyel abban a naptárban, a kapszula mutatja, mennyi van hátra a megbeszélésből.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	A Következő minialkalmazáshoz: a naptára által adott privát .ics cím (Google: Beállítások → a naptára → Titkos cím iCal formátumban). Ezen a gépen marad, és 15 percenként olvassa.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Mit mér a Ping minialkalmazás: egy nevet vagy címet, játékszervernél :porttal. Üresen a Cloudflare-t használja (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Legfeljebb három jelölés az Árfolyamok minialkalmazáshoz: részvények (AAPL), kriptók (BTC), devizapárok (EURUSD) vagy indexek (^GSPC). Adjon meg egy árat, hogy szóljon, ha átlépik: BTC>70000 vagy AAPL<180. A Yahoo Finance-ről olvassa kétpercenként, amíg a minialkalmazás látszik, vagy mindig, ha van riasztás.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Ahol a Fotók minialkalmazás képeket keres, almappákkal együtt. Üresen a Képek mappát használja; semmi sem hagyja el ezt a gépet.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	A Rendszer a Windows területi beállításait követi. A Brim minden órája ezt követi: a sziget, a minialkalmazások, a napóra és az emlékeztetők.
+A city the Clock widget shows under your own time.	Egy város, amelyet az Óra minialkalmazás a saját ideje alatt mutat.
+With two or three cities the Clock widget lists them beside your time.	Két vagy három várossal az Óra minialkalmazás a saját ideje mellett sorolja fel őket.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	A Rendszeradatoknál látszik, ha a gép jelenti: a CPU a Windows hőzónáiból, a GPU az NVIDIA illesztőprogramjából.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabájt másodpercenként, ahogy a letöltések mutatják, vagy megabit, ahogy a sebességtesztek és internetcsomagok.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Amikor megszólal, a sziget a Szundi és Kész gombokkal mutatja. Válaszig 15 másodpercenként csilingel legfeljebb egy percig.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	A Minimál úgy ül a csempén, mint a többi; a Színes az ég színeire festi a csempét.
+Show temperatures in °F instead of °C.	A hőmérséklet °F-ban °C helyett.
+Minutes of work per round.	Munkapercek körönként.
+Minutes of rest after each round.	Pihenőpercek minden kör után.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Az Alt+Tab a lenti stílusban mutatja az ablakait, a választottat elöl. Tab vagy a nyilak továbblépnek, az Alt elengedése vált, az Esc marad, ahol van, vagy kattintson egy ablakra. Kikapcsolva a Windows saját váltója.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	A Gyűrű körben forgatja az ablakokat. A Legyező szétteríti őket, mint egy marék kártyát. A 3D lapozás döntve egymásra rakja és átlapozza őket.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Nyomja meg az új billentyűket Ctrl-lal vagy Alttal. Az Esc mégse, a Backspace törli.
+Not set. Click to give it a shortcut.	Nincs beállítva. Kattintson egy billentyűparancs megadásához.
+Another app already uses this shortcut. Click it to pick another.	Egy másik app már használja ezt a billentyűparancsot. Kattintson, és válasszon másikat.
+Click the keys to change them.	Kattintson a billentyűkre a módosításhoz.
+Put every shortcut back to how Brim came.	Minden billentyűparancs visszaállítása a Brim eredeti állapotára.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Rámutatásra nyíló sziget a Windows-képernyő szélére: zene, web, értesítések, fájlok, vágólap, minialkalmazások, gyorsvezérlők, egy indító és hívás előtti ellenőrzés. Rustban írva.
+Close the island until you start Brim again.	A sziget bezárása, amíg újra el nem indítja a Brimet.
+Preview. Changes apply to the island right away.	Előnézet. A változások azonnal érvényesek a szigeten.
+Today	Ma
+The date, the week number and this week.	A dátum, a hét száma és ez a hét.
+A Pomodoro timer you start on the island.	Pomodoro-időzítő, amelyet a szigeten indít.
+Now, and today's high and low.	Most, és a mai legmagasabb és legalacsonyabb.
+System stats	Rendszerállapot
+CPU, GPU and memory as they move.	CPU, GPU és memória mozgás közben.
+The time in big digits, with the day.	Az idő nagy számjegyekkel, a nappal.
+Analog clock	Analóg óra
+A plain clock face with two hands.	Egyszerű számlap két mutatóval.
+To do	Teendők
+A short list you tick off.	Rövid lista kipipáláshoz.
+Note	Jegyzet
+A sticky note. Click it to write.	Öntapadós cetli. Kattintson az íráshoz.
+Days left until a date you set.	A választott dátumig hátralévő napok.
+Progress	Haladás
+How much of today, the week, the month and the year has gone.	Mennyi telt el a mai napból, a hétből, a hónapból és az évből.
+Battery	Akkumulátor
+This PC's charge and whether it's plugged in.	A gép töltöttsége, és hogy hálózatra van-e kötve.
+Sun and moon	Nap és hold
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Napkelte, napnyugta, nappali fény és a ma esti hold, az időjárási helyéhez.
+Music cover	Zeneborító
+The song playing as its cover, with play and skip.	A szóló dal borítóként, lejátszással és átugrással.
+Photos	Fotók
+Your pictures, a new one every half minute.	Az Ön képei, félpercenként egy új.
+Plain weather	Időjárás szavakkal
+The temperature, the sky and today's high and low, in words.	A hőmérséklet, az ég és a mai legmagasabb és legalacsonyabb, szavakkal.
+The weekday in spaced capitals, with the date and time.	A hét napja ritkított nagybetűkkel, dátummal és idővel.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Legfeljebb három részvény, érme vagy devizapár, és mai mozgásuk.
+Batteries	Akkumulátorok
+This PC, headphones, mouse and more: whatever reports its charge.	Ez a gép, fejhallgató, egér és más: minden, ami jelenti a töltöttségét.
+Play time	Játékidő
+How long you've played full-screen games today, counted on your PC only.	Mennyit játszott ma teljes képernyős játékokkal, csak a gépén számolva.
+Up next	Következik
+What's left on today's calendar, from a calendar address you add.	Ami még hátravan a mai naptárban, egy Ön által megadott naptárcímből.
+Screen time	Képernyőidő
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Mennyit használta ma ezt a gépet, és a leggyakoribb alkalmazások. Itt számolva, itt tárolva.
+Currency rates	Árfolyamok
+Up to three exchange rates you pick, updated daily.	Legfeljebb három választott árfolyam, naponta frissítve.
+Spinning record	Forgó lemez
+The song playing as a record that turns while it plays.	A szóló dal lemezként, amely lejátszás közben forog.
+Calculator	Számológép
+Type a sum; Enter keeps the answer to go on from.	Írjon be egy műveletet; az Enter megtartja az eredményt a folytatáshoz.
+How quickly the internet answers, and the last two minutes.	Milyen gyorsan válaszol az internet, és az utolsó két perc.
+Website check	Oldalellenőrzés
+Whether a site you set is up, and how fast it answers.	Elérhető-e egy választott oldal, és milyen gyorsan válaszol.
+Air quality	Levegőminőség
+The European air quality index and fine dust, for your weather place.	Az európai levegőminőségi index és a szálló por, az időjárási helyéhez.
+Offline	Offline
+Nothing here reports a charge	Itt semmi sem jelent töltöttséget
+No games yet	Még nincs játék
+Counting from now	Számlálás mostantól
+All day	Egész nap
+same time	ugyanakkor
+New moon	Újhold
+Waxing crescent	Növő sarló
+First quarter	Első negyed
+Waxing gibbous	Növő hold
+Full moon	Telihold
+Waning gibbous	Fogyó hold
+Last quarter	Utolsó negyed
+Waning crescent	Fogyó sarló
+Set sites in Settings → Widgets	Állítson be oldalakat: Beállítások → Widgetek
+Checking…	Ellenőrzés…
+Down	Nem elérhető
+Pick a weather place first	Előbb válasszon időjárási helyet
+Reading…	Olvasás…
+Something to do, then Enter	Valami teendő, aztán Enter
+Nothing yet. Press + to add.	Még semmi. Nyomja meg a + gombot a hozzáadáshoz.
+A note. Click to write.	Egy jegyzet. Kattintson az íráshoz.
+Set what and when in Settings → Widgets.	Állítsa be, mit és mikor: Beállítások → Widgetek.
+day to go	nap van hátra
+days to go	nap van hátra
+days since	nap telt el
+Set a weather place for sunrise and sunset.	Állítson be időjárási helyet a napkeltéhez és napnyugtához.
+The sun doesn't set or rise today	A nap ma nem nyugszik le vagy nem kel fel
+Pick a weather place in Settings → Widgets	Válasszon időjárási helyet: Beállítások → Widgetek
+Getting the weather…	Időjárás lekérése…
+Add a calendar address in Settings → Widgets	Adjon meg naptárcímet: Beállítások → Widgetek
+Reading your calendar…	Naptár olvasása…
+Nothing else today	Ma már semmi
+Add symbols in Settings → Widgets	Adjon hozzá szimbólumokat: Beállítások → Widgetek
+Fetching…	Lekérés…
+Rates	Árfolyamok
+Pick currencies in Settings → Widgets	Válasszon pénznemeket: Beállítások → Widgetek
+No pictures found yet	Még nem található kép
+Day	Nap
+Week	Hét
+Month	Hónap
+Year	Év
+This PC	Ez a gép
+No battery: this PC runs on mains power.	Nincs akkumulátor: ez a gép hálózatról működik.
+Charging	Töltés
+MONDAY	HÉTFŐ
+TUESDAY	KEDD
+WEDNESDAY	SZERDA
+THURSDAY	CSÜTÖRTÖK
+FRIDAY	PÉNTEK
+SATURDAY	SZOMBAT
+SUNDAY	VASÁRNAP
+Monday	Hétfő
+Tuesday	Kedd
+Wednesday	Szerda
+Thursday	Csütörtök
+Friday	Péntek
+Saturday	Szombat
+Sunday	Vasárnap
+January	Január
+February	Február
+March	Március
+April	Április
+May	Május
+June	Június
+July	Július
+August	Augusztus
+September	Szeptember
+October	Október
+November	November
+December	December
+MON	H
+TUE	K
+WED	SZE
+THU	CS
+FRI	P
+SAT	SZO
+SUN	V
+JANUARY	JANUÁR
+FEBRUARY	FEBRUÁR
+MARCH	MÁRCIUS
+APRIL	ÁPRILIS
+MAY	MÁJUS
+JUNE	JÚNIUS
+JULY	JÚLIUS
+AUGUST	AUGUSZTUS
+SEPTEMBER	SZEPTEMBER
+OCTOBER	OKTÓBER
+NOVEMBER	NOVEMBER
+DECEMBER	DECEMBER
+JAN	JAN
+FEB	FEB
+MAR	MÁR
+APR	ÁPR
+JUN	JÚN
+JUL	JÚL
+AUG	AUG
+SEP	SZEP
+OCT	OKT
+NOV	NOV
+DEC	DEC
+Clear sky	Derült
+Partly cloudy	Részben felhős
+Cloudy	Felhős
+Fog	Köd
+Drizzle	Szitálás
+Rain	Eső
+Snow	Hó
+Showers	Záporok
+Thunderstorm	Zivatar
+Nothing set. Type what and when, then Enter.	Nincs beállítva. Írja be, mit és mikor, aztán Enter.
+In 10 min	10 perc múlva
+In an hour	Egy óra múlva
+Tomorrow 9:00	Holnap 9:00
+Double-click to reset	Dupla kattintás a nullázáshoz
+Break	Szünet
+Pick a place	Válasszon helyet
+Needs you	Önre vár
+On a call	Hívásban
+Snooze	Szundi
+Remind me again in 10 minutes	Emlékeztessen újra 10 perc múlva
+Battery low	Gyenge akkumulátor
+Couldn't read the screen	Nem sikerült beolvasni a képernyőt
+Screenshot saved	Képernyőkép mentve
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	BE
+OFF	KI
+Focus session done	Fókuszidő vége
+Break's over	Vége a szünetnek
+Ready for another round	Jöhet a következő kör
+Reminder	Emlékeztető
+Recording saved	Felvétel mentve
+Sent to your phone	Elküldve a telefonjára
+{} chars	{} karakter
+{} and {} more	{} és még {}
+Picture {}×{}	Kép {}×{}
+{} asks to join	{} csatlakozni szeretne
+and {} more	és még {}
+Downloaded {}×	{}× letöltve
+Stop  {}	Leállítás  {}
+peak {} ms	csúcs {} ms
+Down · {}	Nem elérhető · {}
+Answers {}	Válasz {}
+{}h {}m of daylight	{} ó {} p nappal
+Today {}° to {}°	Ma {}° és {}° között
+{}h {}m left	Még {} ó {} p
+{} min left	Még {} perc
+{}: drop outside to pin	{}: engedje el kívül a rögzítéshez
+{} h {} min	{} ó {} p
+{} min	{} perc
+Next: {}, in {}	Következik: {}, {} múlva
+in {} h {} min	{} ó {} p múlva
+in {} min	{} perc múlva
+{} min, then back to it	{} perc, aztán vissza
+{} + {} min	{} + {} perc
+Week {}	{}. hét
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	A kamera nem érhető el: {}. Nézze meg: Windows Gépház > Adatvédelem és biztonság > Kamera.
+Can't reach Twitch: {}	A Twitch nem érhető el: {}
+Port {} is busy: {}	A(z) {} port foglalt: {}
+Windows wouldn't start counting (error {}).	A Windows nem kezdte el a számlálást (hiba: {}).
+{} copied	{} másolva
+Power mode: {}	Energiamód: {}
+{} needs you	{} Önre vár
+{} is done	{} kész
+Night light is on: colours in {} look warmer than they are	Az éjszakai fény be van kapcsolva: a színek a(z) {} alkalmazásban melegebbnek látszanak
+{} connected · {}%	{} csatlakoztatva · {}%
+{} disconnected	{} leválasztva
+Downloaded {}	Letöltve: {}
+Finished {}	Kész: {}
+{} minute break	{} perc szünet
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	A Windows megtagadta az értesítési hozzáférést ettől az alkalmazástól ({}). A Windows csak csomagolt (MSIX) alkalmazásokkal osztja meg az értesítéseket.
+OBS didn't answer: {}	Az OBS nem válaszol: {}
+OBS closed the connection: {}	Az OBS bontotta a kapcsolatot: {}
+No rate for {}	Nincs árfolyam ehhez: {}
+The feed answered {}	A forrás válasza: {}
+No price for {}	Nincs ár ehhez: {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	A neveket vesszővel válassza el. Most szól: {}.
+{}. Restart Brim once it's free.	{}. Indítsa újra a Brimet, ha felszabadult.
+Connected{}.	Csatlakoztatva{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{} / 4 kiválasztva. Számra kattintva eltávolítja, + gombbal hozzáad; a hozzáadás sorrendjében jelennek meg. Az Asztal a csempét az asztalra rögzíti, az ablakok alá; ott húzva mozgatható.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Az előrejelzés az Open-Meteótól jön; csak a hely hagyja el ezt a gépet.
+Version {}	Verzió {}
+Can't play this video: {}	Ez a videó nem játszható le: {}
+Location unavailable: {}	A hely nem érhető el: {}
+Performance	Teljesítmény
+Every screen	Minden képernyő
+Screen {} · {} × {}	Képernyő {} · {} × {}
+Taskbar	Tálca
+System tray	Értesítési terület
+Choose which icons show	Megjelenő ikonok kiválasztása
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Az óra melletti ikonokat a Windows választja: kapcsolja be vagy ki őket a tálcabeállítások Egyéb értesítési területi ikonok részében.
+Open Windows settings	Windows-beállítások megnyitása
+Windows' taskbar	A Windows tálcája
+Hide the taskbar	A tálca elrejtése
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Leveszi a Windows tálcáját minden képernyőről, így az ablakok a teljes magasságot kapják. A Windows billentyű továbbra is megnyitja a Start menüt, a nyitott sziget fogaskereke pedig ezeket a beállításokat. Kikapcsoláskor vagy a Brim bezárásakor visszaáll, ahogy volt.
+Auto-hide it while the island is on a side	Automatikus elrejtés, ha a sziget oldalt van
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Ha a sziget bal vagy jobb oldalon van, a tálca eltűnik, amíg a mutatót az alsó szélhez nem tolja.
+Brim's taskbar	A Brim tálcája
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Bevágás a főképernyő alsó szélén a Windows tálcája helyett, a sziget stílusában: Start, a rögzített és nyitott alkalmazások és az óra. Jobb kattintással rögzíthet egy alkalmazást. A Windows tálcája visszaáll, ahogy volt, ha ezt kikapcsolja vagy bezárja a Brimet.
+Bar style	Sávstílus
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	A bevágás az alsó szélről lóg, ahogy a sziget a felsőről. A kapszula közvetlenül a szél fölött lebeg, kerekítve, mint a pihenő sziget.
+Pill	Kapszula
+Start	Start
+Play	Lejátszás
+Pause	Szünet
+Quick settings	Gyorsbeállítások
+Brim's Start	A Brim Startja
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	A Start gomb és a Windows billentyű a Brim saját Startját nyitja meg, a sziget stílusában: rögzített alkalmazások, minden alkalmazás, keresés és főkapcsoló. Jobb kattintással rögzíthet egy alkalmazást. Kikapcsolva a Windows Startja nyílik meg a szokásos módon.
+Search apps	Alkalmazások keresése
+All apps	Minden alkalmazás
+Right-click an app to pin it.	Jobb kattintással rögzíthet egy alkalmazást.
+No apps found	Nincs találat
+Loading…	Betöltés…
+Lock	Zárolás
+Sleep	Alvó állapot
+Restart	Újraindítás
+Shut down	Leállítás
+Dock effect	Dokkhatás
+Icons grow as the pointer passes over them and push their neighbours aside.	Az ikonok megnőnek, ahogy a mutató áthalad rajtuk, és félretolják a szomszédaikat.
+Dock size	Dokkméret
+How big the icon right under the pointer gets.	Mekkorára nő a közvetlenül a mutató alatti ikon.
+Windows key + number	Windows billentyű + szám
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	A Win+1–Win+9 és a Win+0 előhozza a Brim tálcáján azon a helyen lévő alkalmazást, ahogy a Windows tálcáján. Kapcsolja ki, ha más program használja ezeket a billentyűket; ekkor a Windowshoz vagy ahhoz a programhoz kerülnek.
+Hide over maximized windows	Elrejtés teljes méretű ablakoknál
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	A teljes méretű és teljes képernyős ablakok megkapják az egész képernyőt, és a Brim tálcája félreáll, amíg ilyen ablak van elöl. Tolja a mutatót az alsó szélre, hogy visszahozza. Kikapcsolva az ablakok a tálca fölött érnek véget.
+Pin to taskbar	Rögzítés a tálcán
+Unpin from taskbar	Rögzítés feloldása a tálcán
+Close window	Ablak bezárása
+Close all windows	Minden ablak bezárása
+Window previews	Ablakelőnézetek
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Tartsa a mutatót egy alkalmazáson, és élőben látja minden ablakát a címével. Kattintson egyre, hogy előre hozza, vagy az X-ére, hogy bezárja. Több ablakos alkalmazásra kattintva megjelennek, hogy választhasson. Kikapcsolva egy címke mutatja az alkalmazás nevét, és a kattintás a következő ablakra lép.
+On every screen	Minden képernyőn
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Tálca minden képernyő alsó szélén Starttal, alkalmazásokkal, a dallal, az időzítővel, gyorsbeállításokkal és az órával.
+Each screen's own apps	Képernyőnként saját alkalmazások
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Minden tálca a saját képernyőjén nyitott alkalmazásokat mutatja, a rögzítetteket mindegyiken, és egy tálcáról indított alkalmazás annak képernyőjén nyílik meg. Kikapcsolva minden tálca minden alkalmazást mutat.
+Bottom	Lent
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	A képernyő alsó szélén, vagy a bal vagy jobb oldalán. A sziget oldalán a sziget felülre kerül, így sosem találkoznak.
+Show every tray icon	Minden tálcaikon mutatása
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Minden értesítési ikon a Brim tálcáján van, egyik sem a nyíl mögött.
+Show hidden icons	Rejtett ikonok mutatása

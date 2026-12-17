@@ -1,0 +1,769 @@
+Music	Musik
+Web	Webb
+Notifications	Aviseringar
+Files	Filer
+Clipboard	Urklipp
+Widgets	Widgetar
+Controls	Kontroller
+Launcher	Startare
+Phone	Telefon
+Call	Samtal
+A touchpad, media keys and a slide clicker.	Styrplatta, medietangenter och bildspelsklickare.
+Add a site	Lägg till webbplats
+Add a site: any page, signed in, one click away.	Lägg till webbplats: vilken sida som helst, inloggad, ett klick bort.
+Add files to the shelf	Lägg filer på hyllan
+Add files	Lägg till filer
+Add	Lägg till
+All	Alla
+Allow	Tillåt
+Both need the same Wi-Fi.	Båda måste vara på samma wifi.
+Can't send right now	Kan inte skicka just nu
+Check camera	Kontrollera kameran
+Check your mic and speaker before you join.	Kontrollera mikrofon och högtalare innan du ansluter.
+Choose an app, file or folder	Välj en app, fil eller mapp
+Choose in Windows sound settings	Välj i Windows ljudinställningar
+Clear all but pinned	Rensa allt utom fästa
+Clear	Rensa
+Click to mute	Klicka för att stänga av ljudet
+Click to open. Right-click to remove.	Klicka för att öppna. Högerklicka för att ta bort.
+Click to unmute	Klicka för att slå på ljudet
+Copied	Kopierat
+Copy text, links, files or pictures and they line up here.	Kopiera text, länkar, filer eller bilder så hamnar de i rad här.
+Copy the colour under the pointer	Kopiera färgen under pekaren
+Cycle the Windows power mode	Byt Windows energiläge
+Deny	Neka
+Done	Klar
+Drop files here	Släpp filer här
+File	Fil
+Focus	Fokus
+Go live or end the stream in OBS	Starta eller avsluta sändningen i OBS
+Hide or show the island	Dölj eller visa ön
+Hide the island	Dölj ön
+Image	Bild
+Images	Bilder
+Link	Länk
+Links	Länkar
+Looking for lyrics…	Letar efter låttext…
+Lyrics, fullscreen	Låttext, helskärm
+Mic muted	Mikrofon avstängd
+Mic on	Mikrofon på
+Mute or unmute the microphone	Stäng av eller slå på mikrofonen
+Mute	Ljud av
+Muted	Ljudet av
+New reminder	Ny påminnelse
+New snippet	Nytt textblock
+Night light	Nattljus
+No lyrics found for this song.	Ingen låttext hittades för den här låten.
+No microphone	Ingen mikrofon
+No phones yet. Ones that open the page ask here.	Inga telefoner än. De som öppnar sidan frågar här.
+No speaker	Ingen högtalare
+Not found	Hittades inte
+Nothing copied yet	Inget kopierat än
+Nothing of this kind	Inget av det här slaget
+Nothing playing	Inget spelas
+Nothing to install: your phone's browser opens it.	Inget att installera: telefonens webbläsare öppnar den.
+Nothing yet	Inget än
+Notifications and things Brim saves show up here.	Aviseringar och det Brim sparar visas här.
+Now	Nu
+Off until you turn it on. You allow each phone here.	Av tills du slår på det. Du tillåter varje telefon här.
+Off	Av
+On battery	På batteri
+On	På
+Open Brim	Öppna Brim
+Open or close the card	Öppna eller stäng kortet
+PHONE REMOTE	TELEFONEN SOM FJÄRRKONTROLL
+Parked here until you need them	Parkerade här tills du behöver dem
+Pick another filter to see the rest.	Välj ett annat filter för att se resten.
+Pinned	Fäst
+Play or pause	Spela eller pausa
+Play something in any app and it shows up here.	Spela något i valfri app så visas det här.
+Plug one in to talk	Anslut en för att prata
+Plugged in	Ansluten till ström
+Point your phone's camera at the code to download it.	Rikta telefonens kamera mot koden för att ladda ner.
+Power	Ström
+Put a file on the shelf first, then send it.	Lägg en fil på hyllan först och skicka den sedan.
+Quit Brim	Avsluta Brim
+Ready for calls	Redo för samtal
+Recent	Senaste
+Record	Spela in
+Remove	Ta bort
+SEND TO PHONE	SKICKA TILL TELEFON
+Scan with your phone's camera	Skanna med telefonens kamera
+Screenshot of every screen, to Pictures and the shelf	Skärmbild av alla skärmar, till Bilder och hyllan
+Screenshot	Skärmbild
+Send to phone	Skicka till telefon
+Settings…	Inställningar…
+Shelf	Hylla
+Show as a list	Visa som lista
+Show as cards	Visa som kort
+Snip	Klipp
+Snippets	Textblock
+Sound on	Ljud på
+Start or stop recording in OBS	Starta eller stoppa inspelning i OBS
+Start or stop recording the screen	Starta eller stoppa skärminspelning
+Start, pause or resume the focus timer	Starta, pausa eller återuppta fokustimern
+Starting the camera…	Startar kameran…
+Stop sharing	Sluta dela
+Stop	Stoppa
+Switch to the next sound output	Byt till nästa ljudutgång
+Test	Testa
+Text	Text
+Turn off	Stäng av
+Turn on	Slå på
+Type an address, like music.youtube.com	Skriv en adress, till exempel music.youtube.com
+Type the text to keep, then Enter	Skriv texten att spara, sedan Enter
+Your phone, as a remote for this PC	Din telefon som fjärrkontroll till den här datorn
+General	Allmänt
+Appearance	Utseende
+Island	Ö
+Panels	Paneler
+Keys	Tangenter
+About	Om
+Search settings	Sök i inställningar
+SETTINGS	INSTÄLLNINGAR
+Results	Resultat
+Language	Språk
+Same as Windows	Som Windows
+Startup	Start
+Start with Windows	Starta med Windows
+Opening	Öppning
+Open on	Öppna på
+Last tab	Senaste fliken
+Hover delay	Fördröjning vid hovring
+Slim strip under full windows	Smal remsa under helskärmsfönster
+Hidden until hover	Dold tills hovring
+Reverse scrolling	Omvänd rullning
+Hide for full-screen apps	Dölj för helskärmsappar
+Draw with the processor	Rita med processorn
+Per-app rules	Regler per app
+New rule	Ny regel
+Show	Visa
+Slim	Smal
+Hide	Dölj
+Add rule	Lägg till regel
+Gamer overlay	Spelöverlägg
+Over every full-screen app	Över varje helskärmsapp
+Show it everywhere	Visa överallt
+FPS counter	FPS-räknare
+Allow…	Tillåt…
+Download	Nedladdning
+Upload	Uppladdning
+Clock	Klocka
+Usage bars	Användningsstaplar
+Strip background	Remsans bakgrund
+Black	Svart
+Glass	Glas
+None	Ingen
+When nothing's on	När inget spelas
+Nothing	Inget
+Cat	Katt
+Dog	Hund
+Bunny	Kanin
+Data	Data
+Clipboard history	Urklippshistorik
+Data folder	Datamapp
+Open	Öppna
+Surface	Yta
+Glass blur	Glasoskärpa
+Accent	Accent
+Font	Teckensnitt
+System	System
+Music from	Musik från
+Every app	Alla appar
+Only these	Bara dessa
+All but these	Alla utom dessa
+Apps	Appar
+Visualizer	Visualisering
+Pixels	Pixlar
+Bars	Staplar
+Progress bar	Förloppsfält
+Music background	Musikbakgrund
+Cover	Omslag
+Plain	Enfärgad
+Lyrics in the pill	Låttext i pillret
+Song title in the pill	Låttitel i pillret
+Motion	Rörelse
+Fluid	Flytande
+Balanced	Balanserad
+Battery saver	Batterisparläge
+Animation speed	Animationshastighet
+Relaxed	Lugn
+Normal	Normal
+Quick	Snabb
+Corners	Hörn
+Size	Storlek
+Open size	Öppen storlek
+Accessibility	Tillgänglighet
+Reduce motion	Minska rörelse
+Higher contrast text	Text med högre kontrast
+Keep notices longer	Visa aviseringar längre
+Place	Plats
+Position	Position
+Top	Överst
+Left	Vänster
+Right	Höger
+Along the top	Längs överkanten
+Centre	Mitten
+Height on the side	Höjd på sidan
+Notch	Skåra
+Distance from the edge	Avstånd från kanten
+Screen	Skärm
+Main	Huvud
+Pop-ups	Popup-fönster
+Notification pop-up	Aviseringspopup
+Pop-up time	Popup-tid
+Volume	Volym
+Hide the Windows volume pop-up	Dölj Windows volympopup
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock och Scroll Lock
+Brightness, battery and sound output	Ljusstyrka, batteri och ljudutgång
+Bluetooth devices	Bluetooth-enheter
+Live activities	Liveaktiviteter
+Calls	Samtal
+Downloads	Nedladdningar
+Camera and microphone dots	Prickar för kamera och mikrofon
+Ignore these apps	Ignorera dessa appar
+Tabs	Flikar
+Web extensions	Webbtillägg
+Add an extension	Lägg till ett tillägg
+Load an unpacked folder	Läs in en uppackad mapp
+Choose folder…	Välj mapp…
+Choose an unpacked extension	Välj ett uppackat tillägg
+Keep	Behåll
+Forget after	Glöm efter
+Layout	Layout
+Cards	Kort
+List	Lista
+Clock times	Klockslag
+Mirror Windows notifications	Spegla Windows-aviseringar
+Notices from scripts	Meddelanden från skript
+Port	Port
+AI agents	AI-agenter
+Show AI agents	Visa AI-agenter
+Tell me when one finishes	Säg till när en är klar
+Disconnect	Koppla från
+Connect	Anslut
+Looking for OBS…	Letar efter OBS…
+Connect to OBS	Anslut till OBS
+Use OBS's own settings	Använd OBS egna inställningar
+Password	Lösenord
+Stream chat	Streamchatt
+Twitch channel	Twitch-kanal
+Show new messages on the island	Visa nya meddelanden på ön
+Recording and screenshots	Inspelning och skärmbilder
+Export folders	Exportmappar
+Night light warning	Varning för nattljus
+Media info on drop	Mediainfo vid släpp
+Record the microphone	Spela in mikrofonen
+Record PC sound	Spela in datorljud
+Recordings	Inspelningar
+Screenshots	Skärmbilder
+Day clock	Dagklocka
+Day clock on the desktop	Dagklocka på skrivbordet
+Style	Stil
+Classic	Klassisk
+Big date	Stort datum
+Stacked words	Staplade ord
+Outline	Kontur
+Mono time	Mono-tid
+Colour	Färg
+Live wallpaper	Levande bakgrund
+Play a live wallpaper	Spela en levande bakgrund
+No video chosen	Ingen video vald
+Video	Video
+Choose a video…	Välj en video…
+Choose a video	Välj en video
+Hue	Nyans
+Saturation	Mättnad
+Brightness	Ljusstyrka
+Contrast	Kontrast
+As made	Som original
+Reset	Återställ
+Widgets tab	Widgetfliken
+Four tiles	Fyra rutor
+Remove one first: the tab holds four	Ta bort en först: fliken rymmer fyra
+On the Widgets tab	På widgetfliken
+Desk	Skrivbord
+On the desktop	På skrivbordet
+Lock desktop widgets	Lås skrivbordswidgets
+Take all widgets off the desktop	Ta bort alla widgets från skrivbordet
+Take all off	Ta bort alla
+Countdown	Nedräkning
+Summer trip	Sommarresa
+Countdown date	Nedräkningsdatum
+Sites to watch	Webbplatser att bevaka
+Meeting clock	Mötesklocka
+Calendar address	Kalenderadress
+Ping	Ping
+Prices	Kurser
+Currencies	Valutor
+Photos folder	Fotomapp
+Pictures	Bilder
+Time	Tid
+Time format	Tidsformat
+World clock	Världsklocka
+Second city	Andra stad
+Third city	Tredje stad
+CPU and GPU temperature	CPU- och GPU-temperatur
+Network speed	Nätverkshastighet
+Reminders	Påminnelser
+Remind me	Påminn mig
+Reminder sound	Påminnelseljud
+Until answered	Tills besvarad
+Once	En gång
+Weather	Väder
+Weather look	Väderutseende
+Minimal	Minimal
+Colourful	Färgglad
+No place yet	Ingen plats än
+Use my location	Använd min plats
+Fahrenheit	Fahrenheit
+Focus timer	Fokustimer
+Focus length	Fokuslängd
+Break length	Pauslängd
+Brim's Alt+Tab	Brims Alt+Tab
+Ring	Ring
+Fan	Solfjäder
+Flip 3D	3D-bläddring
+Shortcuts	Kortkommandon
+Not set	Inte inställt
+Reset shortcuts	Återställ kortkommandon
+Quit	Avsluta
+Search for a city	Sök efter en stad
+Searching…	Söker…
+Wave	Våg
+Comet	Komet
+Song shape	Låtform
+Simple	Enkel
+Hearts	Hjärtan
+Pure black	Helsvart
+Pure white	Helvit
+Rosé	Rosé
+Lavender	Lavendel
+Peach	Persika
+Graphite	Grafit
+Acrylic	Akryl
+Sakura	Sakura
+Candy glass	Godisglas
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Ön, dess popup-fönster och det här fönstret. Ändras direkt. En del text är fortfarande på engelska medan översättningar läggs till.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim startar när du loggar in och sitter tyst vid skärmkanten.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Senaste fliken öppnar kortet där du slutade. Musik öppnar alltid musikkortet, eller widgetarna när inget spelas.
+How long the pointer rests on the island before it opens.	Hur länge pekaren vilar på ön innan den öppnas.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	När ett maximerat fönster täcker skärmen krymper ön till en tunn linje så den aldrig döljer flikar eller verktygsfält.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Inget på skärmen tills pekaren vilar där ön skulle vara; sedan öppnas kortet som vanligt. Popup-fönster, samtal, inspelning och nedladdningar visas ändå.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Vänder hjulet över ön: listor, flikar och volym (rulla på den stängda ön). För när musens egen app redan vänder det.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Spel, videor och bildspel i helskärm får hela skärmen; ön kommer tillbaka när de slutar.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Mot en svart ruta runt ön eller flimmer, som oftast kommer från grafikkortets drivrutin. Kostar lite mer processor. Gäller nästa gång Brim startar: avsluta från meddelandefältet och öppna igen.
+The program's name as Windows shows it in Task Manager, without .exe.	Programmets namn som Aktivitetshanteraren visar det, utan .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Vad ön gör när en app ligger överst: visas som vanligt, vilar som en smal linje eller döljs.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	I helskärmsspel en smal remsa med FPS, CPU, GPU, RAM, nedladdning och klockan i stället för att gömma sig. Ställ spelet på kantlös helskärm eller fönster: inget kan rita över exklusiv helskärm.
+Browsers and videos too, not only games.	Webbläsare och videor också, inte bara spel.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Visa remsan hela tiden, även på skrivbordet. Peka på den så öppnas kortet som vanligt.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Att räkna ett spels bildrutor kräver ett engångstillstånd: Tillåt lägger till dig i Windows grupp Performance Log Users, efter att Windows bett om en administratörs godkännande.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Om du tillät det, logga ut från Windows och in igen, avsluta och öppna sedan Brim igen. Tills dess visar FPS ett streck.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Räknar. Spel som ritas med Direct3D visar bildrutor per sekund; andra ett streck.
+Frames per second of the game in front. Turn FPS on below.	Bildrutor per sekund för spelet i förgrunden. Slå på FPS nedan.
+A thin bar under CPU, GPU and RAM.	En tunn stapel under CPU, GPU och RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Svart syns över alla spel. Glas behåller öns egen yta. Ingen lämnar bara texten.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Utan musik, timer eller inspelning kan ön vila som en smal linje eller ha ett husdjur som går omkring, sitter, blinkar och tar en tupplur.
+Remove every clip that isn't pinned.	Ta bort allt som inte är fäst.
+Settings, clipboard pictures and the island's log live here.	Inställningar, urklippsbilder och öns logg finns här.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Färgen på ön och det här fönstret. Glas, Akryl och Godisglas suddar ut det som är bakom ön; de hålls utanför skärmbilder och inspelningar så de aldrig suddar ut sig själva.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Hur mjukt de genomskinliga ytorna suddar ut det bakom ön. Lägre är skarpare.
+The dot under the open tab, the visualizer, progress and highlights.	Pricken under den öppna fliken, visualiseringen, förloppet och markeringar.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	Vilka spelare musikkortet följer, så att en video i webbläsaren eller ett spel inte tar över det.
+Names separated by commas, as Windows reports them.	Namn separerade med kommatecken, som Windows rapporterar dem.
+What moves on the resting pill while music plays.	Det som rör sig på det vilande pillret medan musik spelas.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Hur musikkortet visar låtens förlopp. Våg krusar sig vid uppspelning och planar ut vid paus; Pixlar glimmar fram till ett ljust huvud; Komet drar en bleknande svans och ett pulserande huvud; Låtform ritar låten som en rad staplar; Enkel är en vanlig linje; Hjärtan fylls ett i taget.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	Mjuka strimmor i omslagets färger bakom musikkortet, eller den enfärgade ytan.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Medan en låt spelas visas raden som sjungs i pillret. Låttexter kommer från LRCLIB; bara låtens namn och artist lämnar datorn.
+Show the song's name between the cover and the visualizer.	Visa låtens namn mellan omslaget och visualiseringen.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Flytande fjädrar upp med en liten studs i skärmens fulla bildfrekvens. Balanserad studsar mindre och ritar 60 bildrutor per sekund. Batterisparläge studsar inte, ritar 30 och saktar ner bakgrundseffekterna.
+How quickly the island grows open and shrinks back.	Hur snabbt ön växer upp och krymper tillbaka.
+From square to fully round. The pill and the open card both follow it.	Från fyrkantig till helt rund. Både pillret och det öppna kortet följer.
+The pill, the card, this window and all their text scale together.	Pillret, kortet, det här fönstret och all deras text skalas tillsammans.
+How big the card is when the island opens. The resting pill keeps its size.	Hur stort kortet är när ön öppnas. Det vilande pillret behåller sin storlek.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Ingen studs när ön öppnas eller stängs, och inget pulserar, glider eller skimrar. Också på när Windows animeringseffekter är av.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Sekundär text ritas ljusare på ön och här. Också på när ett kontrasttema i Windows är på.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Popup-fönster, aviseringar och andra meddelanden stannar dubbelt så länge på ön, så det finns tid att läsa dem.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Överst i mitten, eller stående mot skärmens vänstra eller högra sida, där den öppnas i sidled till samma kort.
+Where on the top edge the island sits.	Var på överkanten ön sitter.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Från skärmens topp till botten. Mitten håller sig undan Start, stängknappar och fönsterfästning i hörnen.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Överst, tätt mot skärmkanten som en skåra, rak upptill med rundade axlar, i stället för ett svävande piller.
+Space between the screen's edge and the island.	Avstånd mellan skärmkanten och ön.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Skärmen där ön sitter. Varje skärm sätter en ö på var och en; en app i helskärm lägger bara undan den på sin skärm. En urkopplad skärm lämnar den till huvudskärmen.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Nya aviseringar och sådant Brim sparar visas en stund på den stängda ön. Vila på den för att öppna dem.
+How long a pop-up stays.	Hur länge ett popup-fönster stannar.
+Show the volume on the island when it changes.	Visa volymen på ön när den ändras.
+Brim takes the volume keys itself, so only the island shows the change.	Brim tar själv volymknapparna, så bara ön visar ändringen.
+Show when they turn on or off.	Visa när de slås på eller av.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Visa ljusstyrkan när den ändras, när datorn kopplas in eller ur eller batteriet blir lågt, och vilka högtalare eller hörlurar som nu spelar ljudet.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Anslutning och frånkoppling, med laddning, för enheter som rapporterar den till Windows.
+While another app uses the microphone, the island shows it with a call timer.	Medan en annan app använder mikrofonen visar ön det med en samtalstimer.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Medan en webbläsare laddar ner till mappen Hämtade filer visar ön filen och storleken hittills, och säger till när den är klar.
+A green dot while another app uses the camera, an orange one for the microphone.	En grön prick medan en annan app använder kameran, en orange för mikrofonen.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Appar som håller mikrofonen eller kameran öppen i bakgrunden, med namn och kommatecken emellan, så att bara verklig användning tänder pricken.
+What's playing in any app, with controls.	Det som spelas i vilken app som helst, med kontroller.
+Your sites in a small browser under the island, signed in.	Dina webbplatser i en liten webbläsare under ön, inloggade.
+What the island has announced, newest first.	Det ön har meddelat, nyast först.
+A shelf for files, and Send to phone.	En hylla för filer, och Skicka till telefonen.
+What you copied, ready to copy again.	Det du kopierat, redo att kopieras igen.
+Today, a focus timer, weather and system stats.	Idag, en fokustimer, väder och systemstatus.
+Brightness, volume, radios and power mode.	Ljusstyrka, volym, radio och energiläge.
+Screenshot, snip, record, and six favourites.	Skärmbild, urklipp, inspelning och sex favoriter.
+Your phone as a touchpad and remote.	Din telefon som pekplatta och fjärrkontroll.
+Mic mute, devices and a camera mirror.	Stäng av mikrofonen, enheter och en kameraspegel.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Klistra in länken från Chrome Web Store eller Edge-tillägg och tryck sedan på Lägg till på sidan som öppnas. Annonsblockerare och Dark Reader passar bäst: webbplatsfönster har inget verktygsfält.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Det är ingen länk från Chrome Web Store eller Edge-tillägg till ett tilläggs sida.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	En mapp med en manifest.json, för ett tillägg som inte finns i någon butik eller som du bygger. Läses in nästa gång webbplatsfönstret öppnas.
+How many clips to keep. Pinned clips don't count and never expire.	Hur många objekt som sparas. Fästa räknas inte och går aldrig ut.
+Clips older than this are dropped.	Äldre objekt tas bort.
+Cards in a row, or a compact list.	Kort på rad, eller en kompakt lista.
+Copy Windows notifications into the island and its Notifications tab.	Kopiera Windows-aviseringar till ön och dess flik Aviseringar.
+Notifications show the time they came in, like 14:05, instead of how long ago.	Aviseringar visar när de kom, som 14:05, i stället för hur länge sedan.
+Takes effect when Brim next starts.	Gäller nästa gång Brim startar.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Kodagenter på ön: pillret visar en som arbetar, och ett meddelande säger när en behöver dig. Claude Code ansluts nedan; din egen harness kan posta sin hook-indata till /agent på meddelandeporten och namnge sig i en X-Agent-header.
+A notice when an agent ends its turn, not only when it needs you.	Ett meddelande när en agent avslutar sin tur, inte bara när den behöver dig.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Ansluten: Brims hooks finns i Claude Codes inställningar. Koppla från tar bara bort dem.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Lägger till hooks i Claude Codes inställningar som berättar för Brim vad den gör. En kopia av filen sparas först.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC eller LIVE med tid och scen i pillret, och kortkommandon (under Tangenter) för att starta och stoppa. I OBS, kryssa i Verktyg → WebSocket-serverinställningar → Aktivera WebSocket-server.
+On: the port and password are read from OBS on this PC. Off: type them below.	På: porten och lösenordet läses från OBS på den här datorn. Av: skriv dem nedan.
+OBS's WebSocket port, 4455 unless changed.	OBS WebSocket-port, 4455 om den inte ändrats.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Lämna tomt om autentisering är av i OBS. Sparas på den här datorn i Brims inställningar.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Kanalnamnet eller dess twitch.tv-länk. Bara läsning, ingen inloggning: inget kan postas.
+Each new message shows for a few seconds while the island is closed.	Varje nytt meddelande visas några sekunder medan ön är stängd.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Där ditt redigeringsprogram skriver sina renderingar, separerade med semikolon. En fil som växer där visas på ön som en nedladdning, och ett popup-fönster säger när den är klar.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	När Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita eller Blender ligger överst med Nattljus på säger ön till, med en knapp som stänger av det.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Släpp ett foto eller en video på hyllan så säger ön dess storlek, längd och filstorlek.
+Your voice goes into screen recordings.	Din röst kommer med i skärminspelningar.
+What the PC plays goes into screen recordings too.	Det datorn spelar kommer också med i skärminspelningar.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	Dag, datum och tid i stora bokstäver på skrivbordsbakgrunden, under alla fönster. Dra för att flytta; rulla på den för att ändra storlek.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Klassisk spärrar veckodagen i stora versaler. Stort datum gör dagens siffra stor med resten bredvid. Staplade ord ger veckodag, datum och tid en rad var. Kontur ritar veckodagen med ihåliga bokstäver. Mono-tid visar tiden med stora jämna siffror. Högerklicka på klockan på skrivbordet för att komma tillbaka hit.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Välj var som helst på hjulet: mitten är vit. Stapeln under går från svart till full ljusstyrka.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	En egen video spelas bakom skrivbordsikonerna, på huvudskärmen. Den pausar när ett fönster täcker skrivbordet eller ett spel ligger överst, och lämnar tillbaka minnet efter en minut då ingen kunde se den.
+Off.	Av.
+Choose a video to start.	Välj en video för att börja.
+Turns every colour around the colour wheel: 180 makes blue orange.	Vrider varje färg runt färghjulet: 180 gör blått orange.
+Less colour to the left, more to the right. 100 is the video as made.	Mindre färg åt vänster, mer åt höger. 100 är videon som den gjordes.
+Darker below 0, lighter above it.	Mörkare under 0, ljusare över.
+100 is the video as made.	100 är videon som den gjordes.
+All four back to the video's own colours.	Alla fyra tillbaka till videons egna färger.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Fästa rutor och dagklockan stannar där de är; att dra dem gör ingenting. Högerklicka på en fäst ruta för att ta bort den från skrivbordet.
+The tiles leave the desktop; they stay on the Widgets tab.	Rutorna lämnar skrivbordet; de finns kvar på widgetfliken.
+What the Countdown widget counts down to: a trip, an exam, a launch.	Vad widgeten Nedräkning räknar ner till: en resa, ett prov, en lansering.
+The day it counts to, written year-month-day, like 2026-12-25.	Dagen den räknar till, skriven år-månad-dag, som 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	Upp till tre, separerade med kommatecken. Widgeten Webbplatskontroll frågar var och en varje minut om den är uppe; bara adressen skickas, som vid vilket besök som helst.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	I ett samtal som överlappar en händelse i den kalendern visar pillret hur länge mötet har kvar.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	För widgeten Härnäst: den privata .ics-adress som din kalender ger ut (Google: Inställningar → din kalender → Hemlig adress i iCal-format). Den stannar på datorn och läses var 15:e minut.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Vad Ping-widgeten mäter: ett namn eller en adress, med :port för en spelserver. Tomt använder Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	Upp till tre symboler för widgeten Kurser: aktier (AAPL), mynt (BTC), valutapar (EURUSD) eller index (^GSPC). Lägg till ett pris för att få veta när det passeras: BTC>70000 eller AAPL<180. Läses från Yahoo Finance varannan minut medan widgeten visas, eller alltid när det finns ett larm.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Där Foto-widgeten hittar bilder, undermappar inräknade. Tomt använder din Bilder-mapp; inget lämnar datorn.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	System följer Windows regionsinställningar. Varje klocka Brim visar följer detta: ön, widgetar, dagklockan och påminnelser.
+A city the Clock widget shows under your own time.	En stad som Klock-widgeten visar under din egen tid.
+With two or three cities the Clock widget lists them beside your time.	Med två eller tre städer listar Klock-widgeten dem bredvid din tid.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Visas i Systemstatus när datorn rapporterar dem: CPU från Windows termiska zoner, GPU från NVIDIAs drivrutin.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Megabyte per sekund, som nedladdningar visar det, eller megabit, som hastighetstester och internetabonnemang.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	När en går igång visar ön den med Snooza och Klar. Tills den besvaras plingar den var 15:e sekund i högst en minut.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Minimal sitter på rutan som de andra; Färgglad målar rutan i himlens färger.
+Show temperatures in °F instead of °C.	Visa temperaturer i °F i stället för °C.
+Minutes of work per round.	Minuter arbete per runda.
+Minutes of rest after each round.	Minuter vila efter varje runda.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab visar dina fönster i stilen nedan, det valda längst fram. Tab eller pilarna går vidare, släpp Alt för att byta, Esc stannar där du är, eller klicka på ett fönster. Av: Windows egen växlare.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Ring snurrar fönstren runt en cirkel. Solfjäder breder ut dem som en hand kort. 3D-bläddring staplar dem lutade och bläddrar igenom.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Tryck på de nya tangenterna, med Ctrl eller Alt. Esc avbryter, Backsteg rensar.
+Not set. Click to give it a shortcut.	Inte inställt. Klicka för att ge det ett kortkommando.
+Another app already uses this shortcut. Click it to pick another.	En annan app använder redan det här kortkommandot. Klicka för att välja ett annat.
+Click the keys to change them.	Klicka på tangenterna för att ändra dem.
+Put every shortcut back to how Brim came.	Återställ alla kortkommandon som de var när Brim kom.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	En ö vid hovring för kanten av en Windows-skärm: musik, webben, aviseringar, filer, urklipp, widgetar, snabbkontroller, en startare och samtalskoll. Skriven i Rust.
+Close the island until you start Brim again.	Stäng ön tills du startar Brim igen.
+Preview. Changes apply to the island right away.	Förhandsvisning. Ändringar gäller ön direkt.
+Today	Idag
+The date, the week number and this week.	Datumet, veckonumret och denna vecka.
+A Pomodoro timer you start on the island.	En Pomodoro-timer som du startar på ön.
+Now, and today's high and low.	Nu, och dagens högsta och lägsta.
+System stats	Systemstatus
+CPU, GPU and memory as they move.	CPU, GPU och minne medan de rör sig.
+The time in big digits, with the day.	Tiden i stora siffror, med dagen.
+Analog clock	Analog klocka
+A plain clock face with two hands.	En enkel urtavla med två visare.
+To do	Att göra
+A short list you tick off.	En kort lista att bocka av.
+Note	Anteckning
+A sticky note. Click it to write.	En lapp. Klicka för att skriva.
+Days left until a date you set.	Dagar kvar till ett datum du väljer.
+Progress	Förlopp
+How much of today, the week, the month and the year has gone.	Hur mycket av idag, veckan, månaden och året som har gått.
+Battery	Batteri
+This PC's charge and whether it's plugged in.	Den här datorns laddning och om den är inkopplad.
+Sun and moon	Sol och måne
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Soluppgång, solnedgång, dagsljus och kvällens måne, för din väderplats.
+Music cover	Musikomslag
+The song playing as its cover, with play and skip.	Låten som spelas som omslag, med spela och hoppa över.
+Photos	Foton
+Your pictures, a new one every half minute.	Dina bilder, en ny varje halvminut.
+Plain weather	Väder i ord
+The temperature, the sky and today's high and low, in words.	Temperaturen, himlen och dagens högsta och lägsta, i ord.
+The weekday in spaced capitals, with the date and time.	Veckodagen i spärrade versaler, med datum och tid.
+Up to three stocks, coins or currency pairs, and how they've moved today.	Upp till tre aktier, mynt eller valutapar, och hur de rört sig idag.
+Batteries	Batterier
+This PC, headphones, mouse and more: whatever reports its charge.	Den här datorn, hörlurar, mus och mer: allt som rapporterar sin laddning.
+Play time	Speltid
+How long you've played full-screen games today, counted on your PC only.	Hur länge du spelat spel i helskärm idag, räknat bara på din dator.
+Up next	Härnäst
+What's left on today's calendar, from a calendar address you add.	Vad som återstår i dagens kalender, från en kalenderadress du lägger till.
+Screen time	Skärmtid
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Hur länge du använt den här datorn idag, och de appar du använt mest. Räknat här, sparat här.
+Currency rates	Valutakurser
+Up to three exchange rates you pick, updated daily.	Upp till tre valutakurser du väljer, uppdaterade dagligen.
+Spinning record	Snurrande skiva
+The song playing as a record that turns while it plays.	Låten som spelas som en skiva som snurrar medan den spelar.
+Calculator	Miniräknare
+Type a sum; Enter keeps the answer to go on from.	Skriv ett tal; Enter behåller svaret så du kan räkna vidare.
+How quickly the internet answers, and the last two minutes.	Hur snabbt internet svarar, och de senaste två minuterna.
+Website check	Webbkoll
+Whether a site you set is up, and how fast it answers.	Om en webbplats du väljer är uppe, och hur snabbt den svarar.
+Air quality	Luftkvalitet
+The European air quality index and fine dust, for your weather place.	Det europeiska luftkvalitetsindexet och fina partiklar, för din väderplats.
+Offline	Offline
+Nothing here reports a charge	Inget här rapporterar laddning
+No games yet	Inga spel än
+Counting from now	Räknar från nu
+All day	Heldag
+same time	samma tid
+New moon	Nymåne
+Waxing crescent	Tilltagande skära
+First quarter	Första kvarteret
+Waxing gibbous	Tilltagande måne
+Full moon	Fullmåne
+Waning gibbous	Avtagande måne
+Last quarter	Sista kvarteret
+Waning crescent	Avtagande skära
+Set sites in Settings → Widgets	Ange webbplatser i Inställningar → Widgetar
+Checking…	Kontrollerar…
+Down	Nere
+Pick a weather place first	Välj en väderplats först
+Reading…	Läser…
+Something to do, then Enter	Något att göra, sedan Enter
+Nothing yet. Press + to add.	Inget än. Tryck + för att lägga till.
+A note. Click to write.	En anteckning. Klicka för att skriva.
+Set what and when in Settings → Widgets.	Ange vad och när i Inställningar → Widgetar.
+day to go	dag kvar
+days to go	dagar kvar
+days since	dagar sedan
+Set a weather place for sunrise and sunset.	Ange en väderplats för soluppgång och solnedgång.
+The sun doesn't set or rise today	Solen går inte ner eller upp idag
+Pick a weather place in Settings → Widgets	Välj en väderplats i Inställningar → Widgetar
+Getting the weather…	Hämtar vädret…
+Add a calendar address in Settings → Widgets	Lägg till en kalenderadress i Inställningar → Widgetar
+Reading your calendar…	Läser din kalender…
+Nothing else today	Inget mer idag
+Add symbols in Settings → Widgets	Lägg till symboler i Inställningar → Widgetar
+Fetching…	Hämtar…
+Rates	Kurser
+Pick currencies in Settings → Widgets	Välj valutor i Inställningar → Widgetar
+No pictures found yet	Inga bilder hittade än
+Day	Dag
+Week	Vecka
+Month	Månad
+Year	År
+This PC	Den här datorn
+No battery: this PC runs on mains power.	Inget batteri: den här datorn går på nätström.
+Charging	Laddar
+MONDAY	MÅNDAG
+TUESDAY	TISDAG
+WEDNESDAY	ONSDAG
+THURSDAY	TORSDAG
+FRIDAY	FREDAG
+SATURDAY	LÖRDAG
+SUNDAY	SÖNDAG
+Monday	Måndag
+Tuesday	Tisdag
+Wednesday	Onsdag
+Thursday	Torsdag
+Friday	Fredag
+Saturday	Lördag
+Sunday	Söndag
+January	Januari
+February	Februari
+March	Mars
+April	April
+May	Maj
+June	Juni
+July	Juli
+August	Augusti
+September	September
+October	Oktober
+November	November
+December	December
+MON	MÅN
+TUE	TIS
+WED	ONS
+THU	TORS
+FRI	FRE
+SAT	LÖR
+SUN	SÖN
+JANUARY	JANUARI
+FEBRUARY	FEBRUARI
+MARCH	MARS
+APRIL	APRIL
+MAY	MAJ
+JUNE	JUNI
+JULY	JULI
+AUGUST	AUGUSTI
+SEPTEMBER	SEPTEMBER
+OCTOBER	OKTOBER
+NOVEMBER	NOVEMBER
+DECEMBER	DECEMBER
+JAN	JAN
+FEB	FEB
+MAR	MAR
+APR	APR
+JUN	JUN
+JUL	JUL
+AUG	AUG
+SEP	SEP
+OCT	OKT
+NOV	NOV
+DEC	DEC
+Clear sky	Klart
+Partly cloudy	Delvis molnigt
+Cloudy	Molnigt
+Fog	Dimma
+Drizzle	Duggregn
+Rain	Regn
+Snow	Snö
+Showers	Skurar
+Thunderstorm	Åska
+Nothing set. Type what and when, then Enter.	Inget inställt. Skriv vad och när, sedan Enter.
+In 10 min	Om 10 min
+In an hour	Om en timme
+Tomorrow 9:00	I morgon 9:00
+Double-click to reset	Dubbelklicka för att nollställa
+Break	Paus
+Pick a place	Välj en plats
+Needs you	Behöver dig
+On a call	I samtal
+Snooze	Snooza
+Remind me again in 10 minutes	Påminn mig igen om 10 minuter
+Battery low	Låg batterinivå
+Couldn't read the screen	Kunde inte läsa skärmen
+Screenshot saved	Skärmbild sparad
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	PÅ
+OFF	AV
+Focus session done	Fokuspass klart
+Break's over	Pausen är slut
+Ready for another round	Redo för en ny runda
+Reminder	Påminnelse
+Recording saved	Inspelning sparad
+Sent to your phone	Skickat till din telefon
+{} chars	{} tecken
+{} and {} more	{} och {} till
+Picture {}×{}	Bild {}×{}
+{} asks to join	{} vill gå med
+and {} more	och {} till
+Downloaded {}×	Hämtad {}×
+Stop  {}	Stoppa  {}
+peak {} ms	topp {} ms
+Down · {}	Nere · {}
+Answers {}	Svarar {}
+{}h {}m of daylight	{} h {} min dagsljus
+Today {}° to {}°	Idag {}° till {}°
+{}h {}m left	{} h {} min kvar
+{} min left	{} min kvar
+{}: drop outside to pin	{}: släpp utanför för att fästa
+{} h {} min	{} h {} min
+{} min	{} min
+Next: {}, in {}	Härnäst: {}, om {}
+in {} h {} min	om {} h {} min
+in {} min	om {} min
+{} min, then back to it	{} min, sedan tillbaka
+{} + {} min	{} + {} min
+Week {}	Vecka {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Kameran är inte tillgänglig: {}. Kontrollera Windows-inställningar > Sekretess och säkerhet > Kamera.
+Can't reach Twitch: {}	Kan inte nå Twitch: {}
+Port {} is busy: {}	Port {} är upptagen: {}
+Windows wouldn't start counting (error {}).	Windows ville inte börja räkna (fel {}).
+{} copied	{} kopierad
+Power mode: {}	Energiläge: {}
+{} needs you	{} behöver dig
+{} is done	{} är klar
+Night light is on: colours in {} look warmer than they are	Nattljus är på: färger i {} ser varmare ut än de är
+{} connected · {}%	{} ansluten · {} %
+{} disconnected	{} frånkopplad
+Downloaded {}	Hämtade {}
+Finished {}	Klar {}
+{} minute break	{} minuters paus
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows nekade den här appen åtkomst till aviseringar ({}). Windows delar bara aviseringar med paketerade (MSIX) appar.
+OBS didn't answer: {}	OBS svarar inte: {}
+OBS closed the connection: {}	OBS stängde anslutningen: {}
+No rate for {}	Ingen kurs för {}
+The feed answered {}	Källan svarade {}
+No price for {}	Inget pris för {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Namn åtskilda med kommatecken. Spelas nu: {}.
+{}. Restart Brim once it's free.	{}. Starta om Brim när den är ledig.
+Connected{}.	Ansluten{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	{} av 4 valda. Klicka på en siffra för att ta bort, + för att lägga till; de visas i den ordning du lägger till dem. Skrivbord fäster en ruta på skrivbordet, under dina fönster; dra den dit för att flytta.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Prognoser kommer från Open-Meteo; bara platsen lämnar den här datorn.
+Version {}	Version {}
+Can't play this video: {}	Kan inte spela upp den här videon: {}
+Location unavailable: {}	Platsen är inte tillgänglig: {}
+Performance	Prestanda
+Every screen	Varje skärm
+Screen {} · {} × {}	Skärm {} · {} × {}
+Taskbar	Aktivitetsfält
+System tray	Meddelandefält
+Choose which icons show	Välj vilka ikoner som visas
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Windows väljer ikonerna bredvid klockan: slå på eller av dem under Andra ikoner i meddelandefältet i dess inställningar för aktivitetsfältet.
+Open Windows settings	Öppna Windows-inställningar
+Windows' taskbar	Windows aktivitetsfält
+Hide the taskbar	Dölj aktivitetsfältet
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Tar bort Windows aktivitetsfält från alla skärmar så att fönster får hela höjden. Windows-tangenten öppnar fortfarande Start, och kugghjulet på den öppna ön öppnar de här inställningarna. Det kommer tillbaka som det var när du stänger av detta eller avslutar Brim.
+Auto-hide it while the island is on a side	Dölj det automatiskt när ön är på en sida
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Med ön till vänster eller höger göms aktivitetsfältet tills du för pekaren till nederkanten.
+Brim's taskbar	Brims aktivitetsfält
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	En notch längs huvudskärmens nederkant i stället för Windows aktivitetsfält, i öns stil: Start, dina fästa och öppna appar och klockan. Högerklicka på en app för att fästa den. Windows aktivitetsfält kommer tillbaka som det var när du stänger av detta eller avslutar Brim.
+Bar style	Fältets stil
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Notch hänger från nederkanten, som ön hänger från överkanten. Piller svävar strax ovanför kanten, rundat som den vilande ön.
+Pill	Piller
+Start	Start
+Play	Spela
+Pause	Pausa
+Quick settings	Snabbinställningar
+Brim's Start	Brims Start
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Start-knappen och Windows-tangenten öppnar Brims egen Start, i öns stil: fästa appar, alla appar, sökning och ström. Högerklicka på en app för att fästa den. Av: Windows Start öppnas som vanligt.
+Search apps	Sök appar
+All apps	Alla appar
+Right-click an app to pin it.	Högerklicka på en app för att fästa den.
+No apps found	Inga appar hittades
+Loading…	Läser in…
+Lock	Lås
+Sleep	Strömsparläge
+Restart	Starta om
+Shut down	Stäng av
+Dock effect	Dock-effekt
+Icons grow as the pointer passes over them and push their neighbours aside.	Ikoner växer när pekaren passerar och knuffar undan sina grannar.
+Dock size	Dock-storlek
+How big the icon right under the pointer gets.	Hur stor ikonen precis under pekaren blir.
+Windows key + number	Windows-tangent + siffra
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1 till Win+9, och Win+0, tar fram appen på den platsen i Brims aktivitetsfält, som i Windows eget. Stäng av om ett annat program använder de tangenterna; de går då till Windows eller det programmet.
+Hide over maximized windows	Dölj vid maximerade fönster
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Maximerade fönster och helskärmsfönster får hela skärmen, och Brims aktivitetsfält viker undan medan ett sådant är längst fram. Tryck pekaren mot nederkanten för att ta fram det. Av: fönster slutar ovanför fältet.
+Pin to taskbar	Fäst i aktivitetsfältet
+Unpin from taskbar	Lossa från aktivitetsfältet
+Close window	Stäng fönster
+Close all windows	Stäng alla fönster
+Window previews	Fönsterförhandsvisningar
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Vila pekaren på en app för att se vart och ett av dess fönster live, med titel. Klicka på ett för att ta fram det, eller på dess X för att stänga det. Ett klick på en app med flera fönster visar dem att välja bland. Av: en etikett namnger appen och ett klick går till nästa fönster.
+On every screen	På varje skärm
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Ett aktivitetsfält längs nederkanten på varje skärm, med Start, dina appar, låten, timern, snabbinställningar och klockan.
+Each screen's own apps	Varje skärms egna appar
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Varje fält visar apparna som är öppna på dess skärm, fästa på alla, och en app som startas från ett fält öppnas på dess skärm. Av: varje fält visar alla appar.
+Bottom	Nederkant
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Längs skärmens nederkant, eller dess vänstra eller högra sida. På öns sida flyttar ön upp så att de aldrig möts.
+Show every tray icon	Visa alla ikoner i meddelandefältet
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Alla ikoner i meddelandefältet står i Brims aktivitetsfält, ingen bakom pilen.
+Show hidden icons	Visa dolda ikoner

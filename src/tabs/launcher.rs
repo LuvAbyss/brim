@@ -17,16 +17,45 @@ impl Brim {
         let p = ui.painter().clone();
         let chip = |x0: f32, x1: f32| Rect::from_min_max(at(card, x0, 27.0), at(card, x1, 61.0));
         let font = theme::semibold(12.0);
-        if ui::button(ui, chip(15.0, 132.0), "shot", Some(Icon::Camera), "Screenshot", pal.tile, pal.tile_hover, pal.icon_on, font.clone(), 10.0).clicked() {
+        if ui::button(
+            ui,
+            chip(15.0, 132.0),
+            "shot",
+            Some(Icon::Camera),
+            crate::i18n::tr("Screenshot"),
+            pal.tile,
+            pal.tile_hover,
+            pal.icon_on,
+            font.clone(),
+            10.0,
+        )
+        .clicked()
+        {
             self.take_screenshot();
         }
-        if ui::button(ui, chip(140.0, 257.0), "snip", Some(Icon::Scissors), "Snip", pal.tile, pal.tile_hover, pal.icon_on, font.clone(), 10.0).clicked() {
+        if ui::button(
+            ui,
+            chip(140.0, 257.0),
+            "snip",
+            Some(Icon::Scissors),
+            crate::i18n::tr("Snip"),
+            pal.tile,
+            pal.tile_hover,
+            pal.icon_on,
+            font.clone(),
+            10.0,
+        )
+        .clicked()
+        {
             self.close();
             sys::open("ms-screenclip:");
         }
         let rec = chip(265.0, 382.0);
         let r = ui::hit(ui, rec, "record");
-        let recording = self.recording.as_ref().map(|r| r.started.elapsed().as_secs_f64());
+        let recording = self
+            .recording
+            .as_ref()
+            .map(|r| r.started.elapsed().as_secs_f64());
         let fill = match (recording.is_some(), r.hovered()) {
             (true, h) => mix(pal.tile, kind::RED, if h { 0.42 } else { 0.32 }),
             (false, true) => pal.tile_hover,
@@ -34,18 +63,28 @@ impl Brim {
         };
         p.rect_filled(rec, 10.0, fill);
         let label = match recording {
-            Some(secs) => format!("Stop  {}", fmt_time(secs)),
-            None => "Record".into(),
+            Some(secs) => crate::i18n::trf("Stop  {}", &[&(fmt_time(secs))]),
+            None => crate::i18n::tr("Record").into(),
         };
         let tw = ui::text_width(&p, &label, font.clone());
         let x = rec.center().x - (tw + 16.0) / 2.0;
         if recording.is_some() {
-            p.rect_filled(Rect::from_center_size(Pos2::new(x + 4.0, rec.center().y), Vec2::splat(8.0)), 1.5, kind::RED);
+            p.rect_filled(
+                Rect::from_center_size(Pos2::new(x + 4.0, rec.center().y), Vec2::splat(8.0)),
+                1.5,
+                kind::RED,
+            );
             ctx.request_repaint_after(std::time::Duration::from_millis(250));
         } else {
             p.circle_filled(Pos2::new(x + 4.0, rec.center().y), 4.5, kind::RED);
         }
-        p.text(Pos2::new(x + 16.0, rec.center().y), Align2::LEFT_CENTER, label, font, pal.icon_on);
+        p.text(
+            Pos2::new(x + 16.0, rec.center().y),
+            Align2::LEFT_CENTER,
+            label,
+            font,
+            pal.icon_on,
+        );
         if r.clicked() {
             self.toggle_recording();
         }
@@ -62,23 +101,63 @@ impl Brim {
                     if r.hovered() {
                         p.rect_filled(slot, 10.0, pal.tile);
                     }
-                    ui::dashed(&p, slot, 10.0, Stroke::new(1.2, if r.hovered() { pal.dim } else { pal.faint }));
+                    ui::dashed(
+                        &p,
+                        slot,
+                        10.0,
+                        Stroke::new(1.2, if r.hovered() { pal.dim } else { pal.faint }),
+                    );
                     icons::at(&p, Icon::Plus, c, 15.0, pal.text);
-                    p.text(Pos2::new(c.x, card.top() + 133.0), Align2::CENTER_CENTER, "Add", theme::medium(11.0), pal.dim);
-                    if r.on_hover_text("Choose an app, file or folder").clicked() {
+                    p.text(
+                        Pos2::new(c.x, card.top() + 133.0),
+                        Align2::CENTER_CENTER,
+                        crate::i18n::tr("Add"),
+                        theme::medium(11.0),
+                        pal.dim,
+                    );
+                    if r.on_hover_text(crate::i18n::tr("Choose an app, file or folder"))
+                        .clicked()
+                    {
                         pick = Some(i);
                     }
                 }
                 Some(path) => {
-                    p.rect_filled(slot, 10.0, if r.hovered() { pal.tile_hover } else { pal.tile });
+                    p.rect_filled(
+                        slot,
+                        10.0,
+                        if r.hovered() {
+                            pal.tile_hover
+                        } else {
+                            pal.tile
+                        },
+                    );
                     let icon = Rect::from_center_size(c, Vec2::splat(26.0));
-                    match self.images.get(&ctx, &format!("slot:{path}"), || Source::Shell(path.clone(), 64)) {
+                    match self.images.get(&ctx, &format!("slot:{path}"), || {
+                        Source::Shell(path.clone(), 64)
+                    }) {
                         Some(tex) => egui::Image::new((tex.id(), icon.size())).paint_at(ui, icon),
                         None => ui::letter_tile(&p, icon, &stem(&path), 6.0),
                     }
-                    ui::text(&p, Pos2::new(c.x, card.top() + 133.0), Align2::CENTER_CENTER, &stem(&path), theme::medium(11.0), pal.text, 58.0);
+                    ui::text(
+                        &p,
+                        Pos2::new(c.x, card.top() + 133.0),
+                        Align2::CENTER_CENTER,
+                        &stem(&path),
+                        theme::medium(11.0),
+                        pal.text,
+                        58.0,
+                    );
                     if r.hovered() {
-                        let x = ui::icon_button(ui, slot.right_top() + Vec2::new(-3.0, 3.0), 15.0, Icon::X, 8.0, pal.text, Some(pal.chip), pal.tile_hover);
+                        let x = ui::icon_button(
+                            ui,
+                            slot.right_top() + Vec2::new(-3.0, 3.0),
+                            15.0,
+                            Icon::X,
+                            8.0,
+                            pal.text,
+                            Some(pal.chip),
+                            pal.tile_hover,
+                        );
                         if x.clicked() {
                             clear = Some(i);
                             continue;
@@ -86,7 +165,10 @@ impl Brim {
                     }
                     if r.secondary_clicked() {
                         pick = Some(i);
-                    } else if r.on_hover_text(format!("{path}\nRight-click to change")).clicked() {
+                    } else if r
+                        .on_hover_text(format!("{path}\nRight-click to change"))
+                        .clicked()
+                    {
                         sys::open(&path);
                         self.close();
                     }
@@ -99,17 +181,23 @@ impl Brim {
         }
         if let Some(i) = pick {
             let tx = self.inbox_tx.clone();
-            sys::pick_files(false, "Choose an app, file or folder", move |files| {
-                if let Some(f) = files.into_iter().next() {
-                    let _ = tx.send(Inbox::LauncherSlot(i, f));
-                    ctx.request_repaint();
-                }
-            });
+            sys::pick_files(
+                false,
+                crate::i18n::tr("Choose an app, file or folder"),
+                move |files| {
+                    if let Some(f) = files.into_iter().next() {
+                        let _ = tx.send(Inbox::LauncherSlot(i, f));
+                        ctx.request_repaint();
+                    }
+                },
+            );
         }
     }
 }
 
 /// "Visual Studio Code" from "C:\…\Visual Studio Code.lnk".
 fn stem(path: &str) -> String {
-    Path::new(path).file_stem().map_or_else(|| path.to_string(), |s| s.to_string_lossy().into_owned())
+    Path::new(path)
+        .file_stem()
+        .map_or_else(|| path.to_string(), |s| s.to_string_lossy().into_owned())
 }

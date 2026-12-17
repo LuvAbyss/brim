@@ -1,0 +1,769 @@
+Music	음악
+Web	웹
+Notifications	알림
+Files	파일
+Clipboard	클립보드
+Widgets	위젯
+Controls	제어
+Launcher	런처
+Phone	휴대폰
+Call	통화
+A touchpad, media keys and a slide clicker.	터치패드, 미디어 키, 슬라이드 넘기기.
+Add a site	사이트 추가
+Add a site: any page, signed in, one click away.	사이트 추가: 어떤 페이지든, 로그인된 채로, 클릭 한 번에.
+Add files to the shelf	선반에 파일 추가
+Add files	파일 추가
+Add	추가
+All	전체
+Allow	허용
+Both need the same Wi-Fi.	둘 다 같은 Wi-Fi에 연결되어 있어야 합니다.
+Can't send right now	지금은 보낼 수 없어요
+Check camera	카메라 확인
+Check your mic and speaker before you join.	참여하기 전에 마이크와 스피커를 확인하세요.
+Choose an app, file or folder	앱, 파일 또는 폴더 선택
+Choose in Windows sound settings	Windows 소리 설정에서 선택
+Clear all but pinned	고정된 항목 외 모두 지우기
+Clear	지우기
+Click to mute	클릭하여 음소거
+Click to open. Right-click to remove.	클릭하여 열기. 오른쪽 클릭으로 제거.
+Click to unmute	클릭하여 음소거 해제
+Copied	복사됨
+Copy text, links, files or pictures and they line up here.	텍스트, 링크, 파일, 그림을 복사하면 여기에 쌓입니다.
+Copy the colour under the pointer	포인터 아래 색 복사
+Cycle the Windows power mode	Windows 전원 모드 전환
+Deny	거부
+Done	완료
+Drop files here	여기에 파일 놓기
+File	파일
+Focus	집중
+Go live or end the stream in OBS	OBS에서 방송 시작 또는 종료
+Hide or show the island	아일랜드 숨기기 또는 보이기
+Hide the island	아일랜드 숨기기
+Image	이미지
+Images	이미지
+Link	링크
+Links	링크
+Looking for lyrics…	가사를 찾는 중…
+Lyrics, fullscreen	가사, 전체 화면
+Mic muted	마이크 음소거됨
+Mic on	마이크 켜짐
+Mute or unmute the microphone	마이크 음소거 전환
+Mute	음소거
+Muted	음소거됨
+New reminder	새 알림
+New snippet	새 스니펫
+Night light	야간 모드
+No lyrics found for this song.	이 노래의 가사를 찾지 못했어요.
+No microphone	마이크 없음
+No phones yet. Ones that open the page ask here.	아직 휴대폰이 없어요. 페이지를 연 휴대폰이 여기서 참여를 요청해요.
+No speaker	스피커 없음
+Not found	찾을 수 없음
+Nothing copied yet	아직 복사한 것이 없어요
+Nothing of this kind	이 종류는 없어요
+Nothing playing	재생 중인 것이 없어요
+Nothing to install: your phone's browser opens it.	설치할 필요 없음: 휴대폰 브라우저로 열립니다.
+Nothing yet	아직 아무것도 없어요
+Notifications and things Brim saves show up here.	알림과 Brim이 저장한 것이 여기에 표시됩니다.
+Now	지금
+Off until you turn it on. You allow each phone here.	켜기 전까지 꺼져 있어요. 휴대폰은 여기서 하나씩 허용합니다.
+Off	끔
+On battery	배터리 사용 중
+On	켬
+Open Brim	Brim 열기
+Open or close the card	카드 열기 또는 닫기
+PHONE REMOTE	휴대폰 리모컨
+Parked here until you need them	필요할 때까지 여기 두세요
+Pick another filter to see the rest.	다른 필터를 골라 나머지를 보세요.
+Pinned	고정됨
+Play or pause	재생 또는 일시 정지
+Play something in any app and it shows up here.	아무 앱에서나 재생하면 여기에 표시됩니다.
+Plug one in to talk	하나를 연결하면 통화할 수 있어요
+Plugged in	전원 연결됨
+Point your phone's camera at the code to download it.	휴대폰 카메라로 코드를 비추면 다운로드됩니다.
+Power	전원
+Put a file on the shelf first, then send it.	먼저 선반에 파일을 올린 다음 보내세요.
+Quit Brim	Brim 끝내기
+Ready for calls	통화 준비 완료
+Recent	최근
+Record	녹화
+Remove	제거
+SEND TO PHONE	휴대폰으로 보내기
+Scan with your phone's camera	휴대폰 카메라로 스캔
+Screenshot of every screen, to Pictures and the shelf	모든 화면 캡처, 사진과 선반에 저장
+Screenshot	스크린샷
+Send to phone	휴대폰으로 보내기
+Settings…	설정…
+Shelf	선반
+Show as a list	목록으로 보기
+Show as cards	카드로 보기
+Snip	캡처
+Snippets	스니펫
+Sound on	소리 켜짐
+Start or stop recording in OBS	OBS에서 녹화 시작 또는 중지
+Start or stop recording the screen	화면 녹화 시작 또는 중지
+Start, pause or resume the focus timer	집중 타이머 시작, 일시 정지 또는 재개
+Starting the camera…	카메라 시작 중…
+Stop sharing	공유 중지
+Stop	중지
+Switch to the next sound output	다음 소리 출력으로 전환
+Test	테스트
+Text	텍스트
+Turn off	끄기
+Turn on	켜기
+Type an address, like music.youtube.com	주소 입력, 예: music.youtube.com
+Type the text to keep, then Enter	남길 텍스트를 입력하고 Enter
+Your phone, as a remote for this PC	내 휴대폰을 이 PC의 리모컨으로
+General	일반
+Appearance	모양
+Island	아일랜드
+Panels	패널
+Keys	키
+About	정보
+Search settings	설정 검색
+SETTINGS	설정
+Results	결과
+Language	언어
+Same as Windows	Windows와 같게
+Startup	시작
+Start with Windows	Windows와 함께 시작
+Opening	열 때
+Open on	열 위치
+Last tab	마지막 탭
+Hover delay	호버 지연
+Slim strip under full windows	전체 창 아래에서는 얇은 띠로
+Hidden until hover	호버할 때까지 숨기기
+Reverse scrolling	스크롤 반대로
+Hide for full-screen apps	전체 화면 앱에서 숨기기
+Draw with the processor	프로세서로 그리기
+Per-app rules	앱별 규칙
+New rule	새 규칙
+Show	표시
+Slim	얇게
+Hide	숨기기
+Add rule	규칙 추가
+Gamer overlay	게이머 오버레이
+Over every full-screen app	모든 전체 화면 앱에서
+Show it everywhere	항상 표시
+FPS counter	FPS 카운터
+Allow…	허용…
+Download	다운로드
+Upload	업로드
+Clock	시계
+Usage bars	사용량 막대
+Strip background	띠 배경
+Black	검정
+Glass	유리
+None	없음
+When nothing's on	아무것도 없을 때
+Nothing	표시 안 함
+Cat	고양이
+Dog	강아지
+Bunny	토끼
+Data	데이터
+Clipboard history	클립보드 기록
+Data folder	데이터 폴더
+Open	열기
+Surface	표면
+Glass blur	유리 흐림
+Accent	강조색
+Font	글꼴
+System	시스템
+Music from	음악 출처
+Every app	모든 앱
+Only these	이 앱만
+All but these	이 앱 제외
+Apps	앱
+Visualizer	시각화
+Pixels	픽셀
+Bars	막대
+Progress bar	진행 막대
+Music background	음악 배경
+Cover	커버
+Plain	단색
+Lyrics in the pill	알약에 가사
+Song title in the pill	알약에 곡 제목
+Motion	모션
+Fluid	부드럽게
+Balanced	균형
+Battery saver	배터리 절약
+Animation speed	애니메이션 속도
+Relaxed	느긋하게
+Normal	보통
+Quick	빠르게
+Corners	모서리
+Size	크기
+Open size	열린 크기
+Accessibility	접근성
+Reduce motion	동작 줄이기
+Higher contrast text	더 높은 대비 텍스트
+Keep notices longer	알림 더 오래 표시
+Place	배치
+Position	위치
+Top	위
+Left	왼쪽
+Right	오른쪽
+Along the top	위쪽 정렬
+Centre	가운데
+Height on the side	측면 높이
+Notch	노치
+Distance from the edge	가장자리와의 거리
+Screen	화면
+Main	기본
+Pop-ups	팝업
+Notification pop-up	알림 팝업
+Pop-up time	팝업 시간
+Volume	볼륨
+Hide the Windows volume pop-up	Windows 볼륨 팝업 숨기기
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock, Scroll Lock
+Brightness, battery and sound output	밝기, 배터리, 사운드 출력
+Bluetooth devices	Bluetooth 장치
+Live activities	실시간 활동
+Calls	통화
+Downloads	다운로드
+Camera and microphone dots	카메라와 마이크 점
+Ignore these apps	이 앱 무시
+Tabs	탭
+Web extensions	웹 확장
+Add an extension	확장 추가
+Load an unpacked folder	압축 풀린 폴더 불러오기
+Choose folder…	폴더 선택…
+Choose an unpacked extension	압축 풀린 확장 선택
+Keep	보관
+Forget after	삭제 시점
+Layout	레이아웃
+Cards	카드
+List	목록
+Clock times	시각으로 표시
+Mirror Windows notifications	Windows 알림 가져오기
+Notices from scripts	스크립트 알림
+Port	포트
+AI agents	AI 에이전트
+Show AI agents	AI 에이전트 표시
+Tell me when one finishes	끝나면 알려 주기
+Disconnect	연결 끊기
+Connect	연결
+Looking for OBS…	OBS 찾는 중…
+Connect to OBS	OBS에 연결
+Use OBS's own settings	OBS 자체 설정 사용
+Password	비밀번호
+Stream chat	방송 채팅
+Twitch channel	Twitch 채널
+Show new messages on the island	새 메시지를 아일랜드에 표시
+Recording and screenshots	녹화와 스크린샷
+Export folders	내보내기 폴더
+Night light warning	야간 모드 경고
+Media info on drop	놓을 때 미디어 정보
+Record the microphone	마이크 녹음
+Record PC sound	PC 소리 녹음
+Recordings	녹화
+Screenshots	스크린샷
+Day clock	날짜 시계
+Day clock on the desktop	바탕 화면 날짜 시계
+Style	스타일
+Classic	클래식
+Big date	큰 날짜
+Stacked words	쌓인 글자
+Outline	외곽선
+Mono time	고정폭 시간
+Colour	색
+Live wallpaper	라이브 배경화면
+Play a live wallpaper	라이브 배경화면 재생
+No video chosen	선택한 동영상 없음
+Video	동영상
+Choose a video…	동영상 선택…
+Choose a video	동영상 선택
+Hue	색조
+Saturation	채도
+Brightness	밝기
+Contrast	대비
+As made	원본 그대로
+Reset	초기화
+Widgets tab	위젯 탭
+Four tiles	타일 네 개
+Remove one first: the tab holds four	먼저 하나를 빼세요: 탭에는 네 개까지
+On the Widgets tab	위젯 탭에
+Desk	데스크
+On the desktop	바탕 화면에
+Lock desktop widgets	바탕 화면 위젯 고정
+Take all widgets off the desktop	바탕 화면에서 위젯 모두 빼기
+Take all off	모두 빼기
+Countdown	카운트다운
+Summer trip	여름 여행
+Countdown date	카운트다운 날짜
+Sites to watch	감시할 사이트
+Meeting clock	회의 시계
+Calendar address	캘린더 주소
+Ping	Ping
+Prices	시세
+Currencies	통화
+Photos folder	사진 폴더
+Pictures	사진
+Time	시간
+Time format	시간 형식
+World clock	세계 시계
+Second city	두 번째 도시
+Third city	세 번째 도시
+CPU and GPU temperature	CPU 및 GPU 온도
+Network speed	네트워크 속도
+Reminders	미리 알림
+Remind me	알려 주기
+Reminder sound	미리 알림 소리
+Until answered	응답할 때까지
+Once	한 번
+Weather	날씨
+Weather look	날씨 모양
+Minimal	미니멀
+Colourful	컬러풀
+No place yet	아직 장소 없음
+Use my location	내 위치 사용
+Fahrenheit	화씨
+Focus timer	집중 타이머
+Focus length	집중 시간
+Break length	휴식 시간
+Brim's Alt+Tab	Brim의 Alt+Tab
+Ring	링
+Fan	부채
+Flip 3D	3D 넘기기
+Shortcuts	단축키
+Not set	설정 안 됨
+Reset shortcuts	단축키 초기화
+Quit	종료
+Search for a city	도시 검색
+Searching…	검색 중…
+Wave	물결
+Comet	혜성
+Song shape	곡 모양
+Simple	단순
+Hearts	하트
+Pure black	완전한 검정
+Pure white	완전한 흰색
+Rosé	로제
+Lavender	라벤더
+Peach	피치
+Graphite	흑연
+Acrylic	아크릴
+Sakura	벚꽃
+Candy glass	캔디 유리
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	아일랜드, 그 팝업, 이 창. 바로 바뀝니다. 번역을 추가하는 동안 일부 텍스트는 아직 영어입니다.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	로그인하면 Brim이 시작되어 화면 가장자리에 조용히 머뭅니다.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	마지막 탭은 떠났던 카드를 다시 엽니다. 음악은 항상 음악 카드를 열고, 재생 중인 것이 없으면 위젯을 엽니다.
+How long the pointer rests on the island before it opens.	포인터가 아일랜드 위에 머문 뒤 열리기까지의 시간.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	최대화한 창이 화면을 덮으면 아일랜드가 가는 선으로 줄어들어 탭이나 도구 모음을 가리지 않습니다.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	포인터가 아일랜드 자리에 머물 때까지 화면에 아무것도 없고, 그다음 카드가 평소처럼 열립니다. 팝업, 통화, 녹화, 다운로드는 그대로 표시됩니다.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	아일랜드 위에서 휠 방향을 반대로: 목록, 탭, 볼륨(닫힌 아일랜드 위에서 스크롤). 마우스 전용 앱이 이미 반대로 해 둔 경우에.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	전체 화면으로 실행되는 게임, 동영상, 슬라이드쇼에 화면 전체를 내주고, 끝나면 아일랜드가 돌아옵니다.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	아일랜드 주위의 검은 상자나 깜빡임에. 보통 그래픽 카드 드라이버 때문입니다. 프로세서를 조금 더 씁니다. Brim을 다음에 시작할 때 적용: 트레이에서 종료하고 다시 여세요.
+The program's name as Windows shows it in Task Manager, without .exe.	작업 관리자에 표시되는 프로그램 이름(.exe 제외).
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	앱이 앞에 있을 때 아일랜드가 할 일: 평소처럼 표시, 얇은 선으로 쉬기, 또는 숨기기.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	전체 화면 게임에서 숨는 대신 FPS, CPU, GPU, RAM, 다운로드, 시간을 담은 얇은 띠를 표시합니다. 게임을 테두리 없음이나 창 모드 전체 화면으로: 독점 전체 화면 위에는 아무것도 그릴 수 없습니다.
+Browsers and videos too, not only games.	게임뿐 아니라 브라우저와 동영상에서도.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	바탕 화면에서도 띠를 항상 표시합니다. 가리키면 카드가 평소처럼 열립니다.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	게임 프레임을 세려면 한 번의 허락이 필요합니다: 허용하면 Windows가 관리자 승인을 요청한 뒤 Performance Log Users 그룹에 추가됩니다.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	허용했다면 Windows에서 로그아웃했다가 다시 로그인한 뒤 Brim을 종료하고 다시 여세요. 그때까지 FPS는 대시로 표시됩니다.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	세는 중. Direct3D로 그리는 게임은 초당 프레임을, 나머지는 대시를 표시합니다.
+Frames per second of the game in front. Turn FPS on below.	앞에 있는 게임의 초당 프레임. 아래에서 FPS를 켜세요.
+A thin bar under CPU, GPU and RAM.	CPU, GPU, RAM 아래의 얇은 막대.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	검정은 어떤 게임 위에서도 잘 보이고, 유리는 아일랜드 자체 표면을 유지하며, 없음은 텍스트만 남깁니다.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	음악, 타이머, 녹화가 없을 때 아일랜드는 얇은 선으로 쉬거나, 돌아다니고 앉고 눈을 깜빡이며 낮잠 자는 펫을 둘 수 있습니다.
+Remove every clip that isn't pinned.	고정하지 않은 클립을 모두 지웁니다.
+Settings, clipboard pictures and the island's log live here.	설정, 클립보드 그림, 아일랜드 로그가 여기 있습니다.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	아일랜드와 이 창의 색. 유리, 아크릴, 캔디 유리는 아일랜드 뒤를 흐리게 합니다. 스크린샷과 녹화에 찍히지 않아 자기 자신을 흐리게 하지 않습니다.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	비치는 표면이 뒤를 흐리게 하는 부드러움. 낮을수록 선명합니다.
+The dot under the open tab, the visualizer, progress and highlights.	열린 탭 아래 점, 시각화, 진행, 강조.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	음악 카드가 따라갈 플레이어. 브라우저 동영상이나 게임이 가로채지 않도록.
+Names separated by commas, as Windows reports them.	Windows가 알려 주는 이름을 쉼표로 구분해서.
+What moves on the resting pill while music plays.	음악이 재생될 때 쉬고 있는 알약에서 움직이는 것.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	음악 카드가 곡 진행을 보여 주는 방식. 물결은 재생 중 일렁이다 일시 정지하면 평평해지고, 픽셀은 밝은 머리까지 반짝이며, 혜성은 사라지는 꼬리와 고동치는 머리를 끌고, 곡 모양은 곡을 막대 줄로 그리고, 단순은 평범한 선, 하트는 하나씩 채워집니다.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	음악 카드 뒤에 커버 색의 부드러운 줄무늬, 또는 단색 표면.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	곡이 재생되는 동안 부르는 줄이 알약에 표시됩니다. 가사는 LRCLIB에서 가져오며, 이 PC를 떠나는 건 곡 이름과 아티스트뿐입니다.
+Show the song's name between the cover and the visualizer.	커버와 시각화 사이에 곡 이름을 표시합니다.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	부드럽게는 화면의 최대 프레임 속도로 살짝 튕기며 열립니다. 균형은 덜 튕기고 초당 60프레임으로 그립니다. 배터리 절약은 튕기지 않고 30프레임으로 그리며 주변 효과를 늦춥니다.
+How quickly the island grows open and shrinks back.	아일랜드가 열리고 줄어드는 속도.
+From square to fully round. The pill and the open card both follow it.	네모에서 완전히 둥글게까지. 알약과 열린 카드 모두 따라갑니다.
+The pill, the card, this window and all their text scale together.	알약, 카드, 이 창과 모든 텍스트가 함께 커지고 작아집니다.
+How big the card is when the island opens. The resting pill keeps its size.	아일랜드가 열릴 때 카드 크기. 쉬고 있는 알약은 크기가 그대로입니다.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	아일랜드가 열리고 닫힐 때 튕기지 않고, 맥박치거나 떠다니거나 반짝이는 것이 없습니다. Windows 애니메이션 효과가 꺼져 있을 때도 켜집니다.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	보조 텍스트를 아일랜드와 여기서 더 밝게 그립니다. Windows 대비 테마를 쓸 때도 켜집니다.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	팝업, 알림 등의 안내가 아일랜드에 두 배 오래 머물러 읽을 시간이 생깁니다.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	위쪽 가운데, 또는 화면 왼쪽이나 오른쪽에 세로로 붙어 옆으로 같은 카드가 열립니다.
+Where on the top edge the island sits.	위쪽 가장자리에서 아일랜드가 놓일 곳.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	화면 위에서 아래까지. 가운데는 시작, 닫기 버튼, 모서리의 창 맞춤을 방해하지 않습니다.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	위쪽에서 떠 있는 알약 대신 노치처럼 화면 가장자리에 딱 붙고, 위는 각지고 어깨는 둥글게.
+Space between the screen's edge and the island.	화면 가장자리와 아일랜드 사이의 간격.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	아일랜드가 놓일 화면입니다. 모든 화면은 화면마다 아일랜드를 하나씩 두며, 전체 화면 앱은 자기 화면의 것만 치웁니다. 분리된 화면의 아일랜드는 기본 화면으로 넘어갑니다.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	새 알림과 Brim이 저장한 것이 닫힌 아일랜드에 잠시 표시됩니다. 그 위에 머물면 열립니다.
+How long a pop-up stays.	팝업이 머무는 시간.
+Show the volume on the island when it changes.	볼륨이 바뀌면 아일랜드에 표시합니다.
+Brim takes the volume keys itself, so only the island shows the change.	Brim이 볼륨 키를 직접 받으므로 변화는 아일랜드에만 표시됩니다.
+Show when they turn on or off.	켜지거나 꺼질 때 표시합니다.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	밝기가 바뀔 때, PC 전원이 연결되거나 분리될 때나 배터리가 부족할 때, 그리고 지금 어떤 스피커나 헤드폰에서 소리가 나는지 표시합니다.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	연결과 연결 해제를 배터리 잔량과 함께(Windows에 잔량을 알리는 장치만).
+While another app uses the microphone, the island shows it with a call timer.	다른 앱이 마이크를 쓰는 동안 아일랜드에 통화 타이머와 함께 표시합니다.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	브라우저가 다운로드 폴더에 받는 동안 아일랜드에 파일과 지금까지의 크기를 표시하고, 끝나면 알려 줍니다.
+A green dot while another app uses the camera, an orange one for the microphone.	다른 앱이 카메라를 쓰면 초록 점, 마이크면 주황 점.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	백그라운드에서 마이크나 카메라를 계속 여는 앱을 이름으로 쉼표 구분해서. 실제로 쓸 때만 점이 켜집니다.
+What's playing in any app, with controls.	어느 앱에서든 재생 중인 것, 컨트롤과 함께.
+Your sites in a small browser under the island, signed in.	아일랜드 아래 작은 브라우저에서 로그인된 내 사이트.
+What the island has announced, newest first.	아일랜드가 알린 것, 최신순.
+A shelf for files, and Send to phone.	파일을 두는 선반과 휴대폰으로 보내기.
+What you copied, ready to copy again.	복사한 것, 다시 복사할 수 있게.
+Today, a focus timer, weather and system stats.	오늘, 집중 타이머, 날씨, 시스템 정보.
+Brightness, volume, radios and power mode.	밝기, 볼륨, 무선, 전원 모드.
+Screenshot, snip, record, and six favourites.	스크린샷, 캡처, 녹화, 즐겨찾기 여섯 개.
+Your phone as a touchpad and remote.	휴대폰을 터치패드와 리모컨으로.
+Mic mute, devices and a camera mirror.	마이크 음소거, 장치, 카메라 거울.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Chrome 웹 스토어나 Edge 추가 기능 링크를 붙여 넣고, 열리는 페이지에서 추가를 누르세요. 광고 차단기와 Dark Reader가 가장 잘 맞습니다: 사이트 창에는 도구 모음이 없습니다.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	확장 페이지로 가는 Chrome 웹 스토어나 Edge 추가 기능 링크가 아닙니다.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	manifest.json이 있는 폴더. 스토어에 없는 확장이나 직접 만드는 확장용. 다음에 사이트 창이 열릴 때 불러옵니다.
+How many clips to keep. Pinned clips don't count and never expire.	보관할 클립 수. 고정한 클립은 세지 않고 만료되지도 않습니다.
+Clips older than this are dropped.	이보다 오래된 클립은 지웁니다.
+Cards in a row, or a compact list.	카드 한 줄, 또는 간단한 목록.
+Copy Windows notifications into the island and its Notifications tab.	Windows 알림을 아일랜드와 알림 탭으로 가져옵니다.
+Notifications show the time they came in, like 14:05, instead of how long ago.	알림에 얼마나 지났는지 대신 14:05처럼 받은 시각을 표시합니다.
+Takes effect when Brim next starts.	Brim을 다음에 시작할 때 적용됩니다.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	아일랜드의 코딩 에이전트: 알약에 일하는 에이전트를 표시하고, 내가 필요할 때 알림을 띄웁니다. Claude Code는 아래에서 연결합니다. 직접 만든 하네스는 알림 포트의 /agent로 훅 입력을 보내고 X-Agent 헤더에 이름을 적을 수 있습니다.
+A notice when an agent ends its turn, not only when it needs you.	나를 필요로 할 때뿐 아니라 에이전트가 차례를 마칠 때도 알림.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	연결됨: Brim의 훅이 Claude Code 설정에 있습니다. 연결 끊기는 그것들만 뺍니다.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Claude Code 설정에 무엇을 하는지 Brim에 알려 주는 훅을 추가합니다. 먼저 파일 사본을 남깁니다.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	알약에 REC나 LIVE와 시간, 장면을 표시하고, 시작과 중지 단축키(키 아래)를 씁니다. OBS에서 도구 → WebSocket 서버 설정 → WebSocket 서버 사용을 체크하세요.
+On: the port and password are read from OBS on this PC. Off: type them below.	켜기: 이 PC의 OBS에서 포트와 비밀번호를 읽습니다. 끄기: 아래에 입력합니다.
+OBS's WebSocket port, 4455 unless changed.	OBS의 WebSocket 포트, 바꾸지 않았다면 4455.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	OBS에서 인증이 꺼져 있으면 비워 두세요. 이 PC의 Brim 설정에 보관됩니다.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	채널 이름이나 twitch.tv 링크. 읽기 전용, 로그인 없음: 아무것도 올릴 수 없습니다.
+Each new message shows for a few seconds while the island is closed.	아일랜드가 닫혀 있는 동안 새 메시지가 몇 초씩 표시됩니다.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	편집 프로그램이 렌더링을 저장하는 곳, 세미콜론으로 구분. 거기서 커지는 파일은 다운로드처럼 아일랜드에 표시되고, 끝나면 팝업으로 알려 줍니다.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita, Blender가 앞에 있고 야간 모드가 켜져 있으면 아일랜드가 알려 주고 끄는 버튼을 보여 줍니다.
+Drop one photo or video on the shelf and the island says its size, length and file size.	사진이나 동영상 하나를 선반에 놓으면 아일랜드가 크기, 길이, 파일 크기를 알려 줍니다.
+Your voice goes into screen recordings.	내 목소리를 화면 녹화에 넣습니다.
+What the PC plays goes into screen recordings too.	PC에서 나는 소리도 화면 녹화에 넣습니다.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	요일, 날짜, 시간을 큰 글자로 배경화면에, 모든 창 아래에 표시합니다. 끌어서 옮기고, 위에서 스크롤해 크기를 바꿉니다.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	클래식은 요일을 큰 대문자로 띄워 씁니다. 큰 날짜는 날짜 숫자를 크게, 나머지는 옆에. 쌓인 글자는 요일, 날짜, 시간을 한 줄씩. 외곽선은 요일을 속이 빈 글자로. 고정폭 시간은 크고 고른 숫자로 시간을 표시합니다. 바탕 화면의 시계를 오른쪽 클릭하면 여기로 돌아옵니다.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	휠 어디서든 고르세요: 가운데는 흰색. 아래 막대는 검정에서 최대 밝기까지.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	내 동영상이 주 화면의 바탕 화면 아이콘 뒤에서 재생됩니다. 창이 바탕 화면을 덮거나 게임이 앞에 있으면 멈추고, 1분 동안 아무도 볼 수 없으면 메모리를 돌려줍니다.
+Off.	꺼짐.
+Choose a video to start.	시작하려면 동영상을 고르세요.
+Turns every colour around the colour wheel: 180 makes blue orange.	모든 색을 색상환에서 돌립니다: 180이면 파랑이 주황이 됩니다.
+Less colour to the left, more to the right. 100 is the video as made.	왼쪽은 색이 적게, 오른쪽은 많게. 100은 원본 그대로.
+Darker below 0, lighter above it.	0 아래는 어둡게, 위는 밝게.
+100 is the video as made.	100은 원본 그대로.
+All four back to the video's own colours.	네 가지 모두 동영상 원래 색으로.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	고정한 타일과 날짜 시계는 제자리에 있고, 끌어도 아무 일도 없습니다. 고정한 타일을 오른쪽 클릭하면 바탕 화면에서 뺄 수 있습니다.
+The tiles leave the desktop; they stay on the Widgets tab.	타일이 바탕 화면을 떠나고, 위젯 탭에는 남습니다.
+What the Countdown widget counts down to: a trip, an exam, a launch.	카운트다운 위젯이 세는 대상: 여행, 시험, 출시.
+The day it counts to, written year-month-day, like 2026-12-25.	세는 날짜, 연-월-일로, 예: 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	최대 세 개, 쉼표로 구분. 사이트 확인 위젯이 매분 각 사이트가 살아 있는지 묻습니다. 보내는 건 주소뿐이며 일반 방문과 같습니다.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	그 캘린더의 일정과 겹치는 통화 중에는 회의가 얼마나 남았는지 알약에 표시합니다.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	다음 일정 위젯용: 캘린더가 제공하는 비공개 .ics 주소(Google: 설정 → 내 캘린더 → iCal 형식의 비밀 주소). 이 PC에 보관되며 15분마다 읽습니다.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Ping 위젯이 재는 대상: 이름이나 주소, 게임 서버라면 :포트를 붙여서. 비우면 Cloudflare(one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	시세 위젯용 최대 세 개 종목: 주식(AAPL), 코인(BTC), 통화쌍(EURUSD), 지수(^GSPC). 가격을 붙이면 넘을 때 알려 줍니다: BTC>70000 또는 AAPL<180. 위젯이 보일 때 2분마다, 알림이 있으면 항상 Yahoo Finance에서 읽습니다.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	사진 위젯이 그림을 찾는 곳, 하위 폴더 포함. 비우면 사진 폴더를 씁니다. 이 PC 밖으로 나가는 것은 없습니다.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	시스템은 Windows 지역 설정을 따릅니다. Brim의 모든 시계가 이를 따릅니다: 아일랜드, 위젯, 날짜 시계, 미리 알림.
+A city the Clock widget shows under your own time.	시계 위젯이 내 시간 아래에 보여 주는 도시.
+With two or three cities the Clock widget lists them beside your time.	도시가 두세 개면 시계 위젯이 내 시간 옆에 나열합니다.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	PC가 알려 줄 때 시스템 정보에 표시: CPU는 Windows 열 영역에서, GPU는 NVIDIA 드라이버에서.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	다운로드처럼 초당 메가바이트, 또는 속도 테스트와 인터넷 요금제처럼 메가비트.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	시간이 되면 아일랜드에 다시 알림과 완료와 함께 표시합니다. 응답할 때까지 최대 1분간 15초마다 울립니다.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	미니멀은 다른 타일처럼 놓이고, 컬러풀은 하늘 색으로 타일을 칠합니다.
+Show temperatures in °F instead of °C.	온도를 °C 대신 °F로 표시합니다.
+Minutes of work per round.	한 라운드 작업 시간(분).
+Minutes of rest after each round.	라운드마다 쉬는 시간(분).
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab이 아래 스타일로 창을 보여 주고 고른 창을 앞에 둡니다. Tab이나 화살표로 넘기고, Alt를 놓으면 전환, Esc는 그대로, 또는 창을 클릭. 끄면 Windows 기본 전환기.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	링은 창을 원으로 돌리고, 부채는 손에 든 카드처럼 펼치며, 3D 넘기기는 기울여 쌓고 넘겨 봅니다.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Ctrl이나 Alt와 함께 새 키를 누르세요. Esc는 취소, Backspace는 지우기.
+Not set. Click to give it a shortcut.	설정 안 됨. 클릭해 단축키를 지정하세요.
+Another app already uses this shortcut. Click it to pick another.	다른 앱이 이미 이 단축키를 씁니다. 클릭해 다른 것을 고르세요.
+Click the keys to change them.	키를 클릭하면 바꿀 수 있습니다.
+Put every shortcut back to how Brim came.	모든 단축키를 Brim 처음 상태로 되돌립니다.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Windows 화면 가장자리에 떠 있는 아일랜드: 음악, 웹, 알림, 파일, 클립보드, 위젯, 빠른 제어, 런처, 통화 점검. Rust로 작성.
+Close the island until you start Brim again.	Brim을 다시 시작할 때까지 아일랜드를 닫습니다.
+Preview. Changes apply to the island right away.	미리 보기. 변경 사항은 아일랜드에 바로 적용됩니다.
+Today	오늘
+The date, the week number and this week.	날짜, 주 번호, 이번 주.
+A Pomodoro timer you start on the island.	아일랜드에서 시작하는 뽀모도로 타이머.
+Now, and today's high and low.	지금, 그리고 오늘의 최고·최저 기온.
+System stats	시스템 정보
+CPU, GPU and memory as they move.	CPU, GPU, 메모리의 변화.
+The time in big digits, with the day.	큰 숫자로 시간, 요일과 함께.
+Analog clock	아날로그 시계
+A plain clock face with two hands.	바늘 두 개의 단순한 시계판.
+To do	할 일
+A short list you tick off.	체크해 나가는 짧은 목록.
+Note	메모
+A sticky note. Click it to write.	포스트잇. 클릭해서 적으세요.
+Days left until a date you set.	정한 날짜까지 남은 날.
+Progress	진행
+How much of today, the week, the month and the year has gone.	오늘, 이번 주, 이번 달, 올해가 얼마나 지났는지.
+Battery	배터리
+This PC's charge and whether it's plugged in.	이 PC의 충전량과 전원 연결 여부.
+Sun and moon	해와 달
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	날씨 장소의 일출, 일몰, 낮 길이, 오늘 밤의 달.
+Music cover	음악 커버
+The song playing as its cover, with play and skip.	재생 중인 곡을 커버로, 재생과 넘기기 포함.
+Photos	사진
+Your pictures, a new one every half minute.	내 사진을 30초마다 한 장씩.
+Plain weather	글로 보는 날씨
+The temperature, the sky and today's high and low, in words.	기온, 하늘, 오늘의 최고·최저를 문장으로.
+The weekday in spaced capitals, with the date and time.	자간을 띄운 대문자 요일과 날짜, 시간.
+Up to three stocks, coins or currency pairs, and how they've moved today.	최대 세 개의 주식, 코인, 통화쌍과 오늘의 변동.
+Batteries	여러 배터리
+This PC, headphones, mouse and more: whatever reports its charge.	이 PC, 헤드폰, 마우스 등 충전량을 알리는 모든 것.
+Play time	플레이 시간
+How long you've played full-screen games today, counted on your PC only.	오늘 전체 화면 게임을 한 시간, 이 PC에서만 셉니다.
+Up next	다음 일정
+What's left on today's calendar, from a calendar address you add.	추가한 캘린더 주소에서 오늘 남은 일정.
+Screen time	화면 사용 시간
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	오늘 이 PC를 쓴 시간과 가장 많이 쓴 앱. 여기서 세고 여기에 보관.
+Currency rates	환율
+Up to three exchange rates you pick, updated daily.	고른 환율 최대 세 개, 매일 갱신.
+Spinning record	도는 레코드
+The song playing as a record that turns while it plays.	재생 중인 곡을 재생 동안 도는 레코드로.
+Calculator	계산기
+Type a sum; Enter keeps the answer to go on from.	식을 입력하세요. Enter로 답을 남겨 이어서 계산합니다.
+How quickly the internet answers, and the last two minutes.	인터넷이 얼마나 빨리 응답하는지, 최근 2분.
+Website check	사이트 확인
+Whether a site you set is up, and how fast it answers.	정한 사이트가 살아 있는지, 얼마나 빨리 응답하는지.
+Air quality	대기질
+The European air quality index and fine dust, for your weather place.	날씨 장소의 유럽 대기질 지수와 미세먼지.
+Offline	오프라인
+Nothing here reports a charge	충전량을 알리는 장치가 없습니다
+No games yet	아직 게임 없음
+Counting from now	지금부터 셉니다
+All day	종일
+same time	같은 시간
+New moon	삭
+Waxing crescent	초승달
+First quarter	상현달
+Waxing gibbous	차오르는 달
+Full moon	보름달
+Waning gibbous	기우는 달
+Last quarter	하현달
+Waning crescent	그믐달
+Set sites in Settings → Widgets	설정 → 위젯에서 사이트를 정하세요
+Checking…	확인 중…
+Down	다운
+Pick a weather place first	먼저 날씨 장소를 고르세요
+Reading…	읽는 중…
+Something to do, then Enter	할 일을 적고 Enter
+Nothing yet. Press + to add.	아직 없습니다. +로 추가하세요.
+A note. Click to write.	메모. 클릭해서 적기.
+Set what and when in Settings → Widgets.	설정 → 위젯에서 무엇을, 언제를 정하세요.
+day to go	일 남음
+days to go	일 남음
+days since	일 지남
+Set a weather place for sunrise and sunset.	일출과 일몰을 보려면 날씨 장소를 정하세요.
+The sun doesn't set or rise today	오늘은 해가 지거나 뜨지 않습니다
+Pick a weather place in Settings → Widgets	설정 → 위젯에서 날씨 장소를 고르세요
+Getting the weather…	날씨를 가져오는 중…
+Add a calendar address in Settings → Widgets	설정 → 위젯에서 캘린더 주소를 추가하세요
+Reading your calendar…	캘린더를 읽는 중…
+Nothing else today	오늘은 더 없습니다
+Add symbols in Settings → Widgets	설정 → 위젯에서 종목을 추가하세요
+Fetching…	가져오는 중…
+Rates	환율
+Pick currencies in Settings → Widgets	설정 → 위젯에서 통화를 고르세요
+No pictures found yet	아직 사진이 없습니다
+Day	일
+Week	주
+Month	월
+Year	년
+This PC	이 PC
+No battery: this PC runs on mains power.	배터리 없음: 이 PC는 전원으로 동작합니다.
+Charging	충전 중
+MONDAY	월요일
+TUESDAY	화요일
+WEDNESDAY	수요일
+THURSDAY	목요일
+FRIDAY	금요일
+SATURDAY	토요일
+SUNDAY	일요일
+Monday	월요일
+Tuesday	화요일
+Wednesday	수요일
+Thursday	목요일
+Friday	금요일
+Saturday	토요일
+Sunday	일요일
+January	1월
+February	2월
+March	3월
+April	4월
+May	5월
+June	6월
+July	7월
+August	8월
+September	9월
+October	10월
+November	11월
+December	12월
+MON	월
+TUE	화
+WED	수
+THU	목
+FRI	금
+SAT	토
+SUN	일
+JANUARY	1월
+FEBRUARY	2월
+MARCH	3월
+APRIL	4월
+MAY	5월
+JUNE	6월
+JULY	7월
+AUGUST	8월
+SEPTEMBER	9월
+OCTOBER	10월
+NOVEMBER	11월
+DECEMBER	12월
+JAN	1월
+FEB	2월
+MAR	3월
+APR	4월
+JUN	6월
+JUL	7월
+AUG	8월
+SEP	9월
+OCT	10월
+NOV	11월
+DEC	12월
+Clear sky	맑음
+Partly cloudy	구름 조금
+Cloudy	흐림
+Fog	안개
+Drizzle	이슬비
+Rain	비
+Snow	눈
+Showers	소나기
+Thunderstorm	뇌우
+Nothing set. Type what and when, then Enter.	설정된 것 없음. 무엇을, 언제를 적고 Enter.
+In 10 min	10분 후
+In an hour	1시간 후
+Tomorrow 9:00	내일 9:00
+Double-click to reset	두 번 클릭해 초기화
+Break	휴식
+Pick a place	장소 선택
+Needs you	확인 필요
+On a call	통화 중
+Snooze	다시 알림
+Remind me again in 10 minutes	10분 후 다시 알림
+Battery low	배터리 부족
+Couldn't read the screen	화면을 읽을 수 없습니다
+Screenshot saved	스크린샷 저장됨
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	켬
+OFF	끔
+Focus session done	집중 세션 완료
+Break's over	휴식 끝
+Ready for another round	다음 라운드 준비
+Reminder	리마인더
+Recording saved	녹화 저장됨
+Sent to your phone	휴대폰으로 보냄
+{} chars	{}자
+{} and {} more	{} 외 {}개
+Picture {}×{}	그림 {}×{}
+{} asks to join	{} 님이 참여를 요청
+and {} more	외 {}개
+Downloaded {}×	{}회 다운로드됨
+Stop  {}	중지  {}
+peak {} ms	최고 {} ms
+Down · {}	다운 · {}
+Answers {}	응답 {}
+{}h {}m of daylight	낮 {}시간 {}분
+Today {}° to {}°	오늘 {}°~{}°
+{}h {}m left	{}시간 {}분 남음
+{} min left	{}분 남음
+{}: drop outside to pin	{}: 밖에 놓으면 고정
+{} h {} min	{}시간 {}분
+{} min	{}분
+Next: {}, in {}	다음: {}, {} 후
+in {} h {} min	{}시간 {}분 후
+in {} min	{}분 후
+{} min, then back to it	{}분, 그다음 다시 집중
+{} + {} min	{} + {}분
+Week {}	{}주차
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	카메라를 쓸 수 없습니다: {}. Windows 설정 > 개인 정보 및 보안 > 카메라를 확인하세요.
+Can't reach Twitch: {}	Twitch에 연결할 수 없습니다: {}
+Port {} is busy: {}	포트 {} 사용 중: {}
+Windows wouldn't start counting (error {}).	Windows가 측정을 시작하지 않았습니다(오류 {}).
+{} copied	{} 복사됨
+Power mode: {}	전원 모드: {}
+{} needs you	{}에서 확인 필요
+{} is done	{} 완료
+Night light is on: colours in {} look warmer than they are	야간 모드 켜짐: {}의 색이 실제보다 따뜻하게 보입니다
+{} connected · {}%	{} 연결됨 · {}%
+{} disconnected	{} 연결 끊김
+Downloaded {}	{} 다운로드됨
+Finished {}	{} 완료됨
+{} minute break	{}분 휴식
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows가 이 앱의 알림 접근을 거부했습니다({}). Windows는 패키지(MSIX) 앱과만 알림을 공유합니다.
+OBS didn't answer: {}	OBS 응답 없음: {}
+OBS closed the connection: {}	OBS가 연결을 닫았습니다: {}
+No rate for {}	{} 환율 없음
+The feed answered {}	피드 응답 {}
+No price for {}	{} 가격 없음
+Windows ({})	Windows({})
+Names separated by commas. Playing now: {}.	이름은 쉼표로 구분. 지금 재생 중: {}.
+{}. Restart Brim once it's free.	{}. 비면 Brim을 다시 시작하세요.
+Connected{}.	연결됨{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	4개 중 {}개 선택됨. 번호를 클릭하면 제거, +로 추가. 추가한 순서대로 표시됩니다. 데스크는 타일을 바탕 화면의 창 아래에 고정합니다. 끌어서 이동하세요.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. 예보는 Open-Meteo에서 받으며, 이 PC 밖으로 나가는 것은 장소뿐입니다.
+Version {}	버전 {}
+Can't play this video: {}	이 동영상을 재생할 수 없습니다: {}
+Location unavailable: {}	위치를 쓸 수 없습니다: {}
+Performance	성능
+Every screen	모든 화면
+Screen {} · {} × {}	화면 {} · {} × {}
+Taskbar	작업 표시줄
+System tray	시스템 트레이
+Choose which icons show	표시할 아이콘 선택
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	시계 옆 아이콘은 Windows가 정합니다. 작업 표시줄 설정의 기타 시스템 트레이 아이콘에서 켜거나 끄세요.
+Open Windows settings	Windows 설정 열기
+Windows' taskbar	Windows 작업 표시줄
+Hide the taskbar	작업 표시줄 숨기기
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Windows 작업 표시줄을 모든 화면에서 치워 창이 높이를 다 쓰게 합니다. Windows 키로 시작은 여전히 열리고, 열린 아일랜드의 톱니바퀴로 이 설정을 엽니다. 이 항목을 끄거나 Brim을 종료하면 원래대로 돌아옵니다.
+Auto-hide it while the island is on a side	아일랜드가 옆에 있을 때 자동 숨기기
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	아일랜드가 왼쪽이나 오른쪽에 있으면 포인터를 화면 아래 가장자리로 밀 때까지 작업 표시줄이 숨습니다.
+Brim's taskbar	Brim 작업 표시줄
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Windows 작업 표시줄 대신 메인 화면 아래 가장자리를 따라 놓이는 노치로, 아일랜드와 같은 모습입니다. 시작, 고정한 앱과 열린 앱, 시계가 있습니다. 앱을 오른쪽 클릭하면 고정됩니다. 이 항목을 끄거나 Brim을 종료하면 Windows 작업 표시줄이 원래대로 돌아옵니다.
+Bar style	바 스타일
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	노치는 아일랜드가 위에서 내려오듯 아래 가장자리에 붙습니다. 알약은 가장자리 바로 위에 떠 있고 쉬고 있는 아일랜드처럼 둥급니다.
+Pill	알약
+Start	시작
+Play	재생
+Pause	일시 정지
+Quick settings	빠른 설정
+Brim's Start	Brim 시작
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	시작 단추와 Windows 키로 Brim 자체 시작을 엽니다. 아일랜드와 같은 모습으로 고정한 앱, 모든 앱, 검색, 전원이 있습니다. 앱을 오른쪽 클릭하면 고정됩니다. 끄면 Windows 시작이 평소대로 열립니다.
+Search apps	앱 검색
+All apps	모든 앱
+Right-click an app to pin it.	앱을 오른쪽 클릭하면 고정됩니다.
+No apps found	앱을 찾을 수 없음
+Loading…	불러오는 중…
+Lock	잠금
+Sleep	절전
+Restart	다시 시작
+Shut down	시스템 종료
+Dock effect	독 효과
+Icons grow as the pointer passes over them and push their neighbours aside.	포인터가 지나가면 아이콘이 커지고 옆 아이콘을 밀어냅니다.
+Dock size	독 크기
+How big the icon right under the pointer gets.	포인터 바로 아래 아이콘이 커지는 정도.
+Windows key + number	Windows 키 + 숫자
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1부터 Win+9, 그리고 Win+0은 Windows 작업 표시줄처럼 Brim 작업 표시줄의 그 자리에 있는 앱을 앞으로 가져옵니다. 다른 프로그램이 이 키를 쓴다면 끄세요. 그러면 키는 Windows나 그 프로그램으로 갑니다.
+Hide over maximized windows	최대화된 창 위에서 숨기기
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	최대화 창과 전체 화면 창이 화면 전체를 쓰고, 그런 창이 앞에 있는 동안 Brim 작업 표시줄은 비켜 줍니다. 포인터를 아래 가장자리로 밀면 다시 나타납니다. 끄면 창이 작업 표시줄 위에서 멈춥니다.
+Pin to taskbar	작업 표시줄에 고정
+Unpin from taskbar	작업 표시줄에서 고정 해제
+Close window	창 닫기
+Close all windows	모든 창 닫기
+Window previews	창 미리 보기
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	앱 위에 포인터를 올리면 각 창을 제목과 함께 실시간으로 볼 수 있습니다. 하나를 클릭하면 앞으로 가져오고, X를 누르면 닫습니다. 창이 여러 개인 앱을 클릭하면 골라 볼 수 있게 보여 줍니다. 끄면 앱 이름 레이블이 나오고 클릭하면 다음 창으로 갑니다.
+On every screen	모든 화면에
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	각 화면 아래쪽에 작업 표시줄을 두고 시작, 앱, 노래, 타이머, 빠른 설정, 시계를 보여 줍니다.
+Each screen's own apps	화면별 앱
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	각 작업 표시줄은 그 화면에 열린 앱만 보여 주고, 고정한 앱은 모두에 나옵니다. 작업 표시줄에서 실행한 앱은 그 화면에 열립니다. 끄면 모든 작업 표시줄에 모든 앱이 나옵니다.
+Bottom	아래
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	화면 아래쪽, 또는 왼쪽이나 오른쪽 가장자리를 따라 둡니다. 아일랜드와 같은 쪽이면 아일랜드가 위로 옮겨 서로 겹치지 않습니다.
+Show every tray icon	모든 트레이 아이콘 표시
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	모든 트레이 아이콘을 Brim의 작업 표시줄에 두고, 화살표 뒤에 숨기지 않습니다.
+Show hidden icons	숨겨진 아이콘 표시

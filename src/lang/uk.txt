@@ -1,0 +1,769 @@
+Music	Музика
+Web	Веб
+Notifications	Сповіщення
+Files	Файли
+Clipboard	Буфер обміну
+Widgets	Віджети
+Controls	Керування
+Launcher	Запуск
+Phone	Телефон
+Call	Дзвінок
+A touchpad, media keys and a slide clicker.	Тачпад, медіаклавіші та перемикач слайдів.
+Add a site	Додати сайт
+Add a site: any page, signed in, one click away.	Додати сайт: будь-яка сторінка, з входом, за один клік.
+Add files to the shelf	Покласти файли на полицю
+Add files	Додати файли
+Add	Додати
+All	Усі
+Allow	Дозволити
+Both need the same Wi-Fi.	Обидва мають бути в одній мережі Wi-Fi.
+Can't send right now	Зараз не вдається надіслати
+Check camera	Перевірити камеру
+Check your mic and speaker before you join.	Перевірте мікрофон і динамік перед входом.
+Choose an app, file or folder	Виберіть застосунок, файл або папку
+Choose in Windows sound settings	Вибрати в налаштуваннях звуку Windows
+Clear all but pinned	Очистити все, крім закріпленого
+Clear	Очистити
+Click to mute	Натисніть, щоб вимкнути звук
+Click to open. Right-click to remove.	Натисніть, щоб відкрити. Правий клік — прибрати.
+Click to unmute	Натисніть, щоб увімкнути звук
+Copied	Скопійовано
+Copy text, links, files or pictures and they line up here.	Копіюйте текст, посилання, файли чи зображення — вони вишикуються тут.
+Copy the colour under the pointer	Копіювати колір під вказівником
+Cycle the Windows power mode	Перемкнути режим живлення Windows
+Deny	Відхилити
+Done	Готово
+Drop files here	Перетягніть файли сюди
+File	Файл
+Focus	Фокус
+Go live or end the stream in OBS	Почати або завершити трансляцію в OBS
+Hide or show the island	Сховати або показати острів
+Hide the island	Сховати острів
+Image	Зображення
+Images	Зображення
+Link	Посилання
+Links	Посилання
+Looking for lyrics…	Шукаю текст пісні…
+Lyrics, fullscreen	Текст пісні, на весь екран
+Mic muted	Мікрофон вимкнено
+Mic on	Мікрофон увімкнено
+Mute or unmute the microphone	Вимкнути або ввімкнути мікрофон
+Mute	Без звуку
+Muted	Звук вимкнено
+New reminder	Нове нагадування
+New snippet	Новий фрагмент
+Night light	Нічне світло
+No lyrics found for this song.	Текст цієї пісні не знайдено.
+No microphone	Немає мікрофона
+No phones yet. Ones that open the page ask here.	Телефонів ще немає. Ті, що відкриють сторінку, попросять доступ тут.
+No speaker	Немає динаміка
+Not found	Не знайдено
+Nothing copied yet	Ще нічого не скопійовано
+Nothing of this kind	Нічого такого немає
+Nothing playing	Нічого не грає
+Nothing to install: your phone's browser opens it.	Нічого не треба встановлювати: відкриється в браузері телефона.
+Nothing yet	Поки порожньо
+Notifications and things Brim saves show up here.	Тут з'являються сповіщення й те, що зберігає Brim.
+Now	Зараз
+Off until you turn it on. You allow each phone here.	Вимкнено, доки ви не ввімкнете. Кожен телефон дозволяється тут.
+Off	Вимк.
+On battery	Від батареї
+On	Увімк.
+Open Brim	Відкрити Brim
+Open or close the card	Відкрити або закрити картку
+PHONE REMOTE	ТЕЛЕФОН ЯК ПУЛЬТ
+Parked here until you need them	Лежать тут, доки не знадобляться
+Pick another filter to see the rest.	Виберіть інший фільтр, щоб побачити решту.
+Pinned	Закріплено
+Play or pause	Грати або пауза
+Play something in any app and it shows up here.	Увімкніть щось у будь-якому застосунку — воно з'явиться тут.
+Plug one in to talk	Під'єднайте щось, щоб говорити
+Plugged in	Від мережі
+Point your phone's camera at the code to download it.	Наведіть камеру телефона на код, щоб завантажити.
+Power	Живлення
+Put a file on the shelf first, then send it.	Спершу покладіть файл на полицю, потім надішліть.
+Quit Brim	Вийти з Brim
+Ready for calls	Готово до дзвінків
+Recent	Нещодавні
+Record	Запис
+Remove	Прибрати
+SEND TO PHONE	НАДІСЛАТИ НА ТЕЛЕФОН
+Scan with your phone's camera	Скануйте камерою телефона
+Screenshot of every screen, to Pictures and the shelf	Знімок усіх екранів — у Зображення й на полицю
+Screenshot	Знімок екрана
+Send to phone	Надіслати на телефон
+Settings…	Налаштування…
+Shelf	Полиця
+Show as a list	Показати списком
+Show as cards	Показати картками
+Snip	Фрагмент екрана
+Snippets	Фрагменти
+Sound on	Звук увімкнено
+Start or stop recording in OBS	Почати або зупинити запис в OBS
+Start or stop recording the screen	Почати або зупинити запис екрана
+Start, pause or resume the focus timer	Запустити, призупинити або продовжити таймер фокуса
+Starting the camera…	Запускаю камеру…
+Stop sharing	Зупинити показ
+Stop	Стоп
+Switch to the next sound output	Перемкнути на наступний вихід звуку
+Test	Перевірити
+Text	Текст
+Turn off	Вимкнути
+Turn on	Увімкнути
+Type an address, like music.youtube.com	Введіть адресу, наприклад music.youtube.com
+Type the text to keep, then Enter	Введіть текст і натисніть Enter
+Your phone, as a remote for this PC	Ваш телефон як пульт для цього ПК
+General	Загальні
+Appearance	Вигляд
+Island	Острів
+Panels	Панелі
+Keys	Клавіші
+About	Про програму
+Search settings	Пошук у налаштуваннях
+SETTINGS	НАЛАШТУВАННЯ
+Results	Результати
+Language	Мова
+Same as Windows	Як у Windows
+Startup	Запуск
+Start with Windows	Запускати з Windows
+Opening	Відкриття
+Open on	Відкривати на
+Last tab	Останній вкладці
+Hover delay	Затримка при наведенні
+Slim strip under full windows	Тонка смуга під вікнами на весь екран
+Hidden until hover	Схований до наведення
+Reverse scrolling	Зворотне прокручування
+Hide for full-screen apps	Ховати для повноекранних застосунків
+Draw with the processor	Малювати процесором
+Per-app rules	Правила для застосунків
+New rule	Нове правило
+Show	Показувати
+Slim	Тонко
+Hide	Ховати
+Add rule	Додати правило
+Gamer overlay	Ігровий оверлей
+Over every full-screen app	Поверх будь-якого повноекранного застосунку
+Show it everywhere	Показувати всюди
+FPS counter	Лічильник FPS
+Allow…	Дозволити…
+Download	Завантаження
+Upload	Вивантаження
+Clock	Годинник
+Usage bars	Смужки навантаження
+Strip background	Тло смуги
+Black	Чорне
+Glass	Скло
+None	Немає
+When nothing's on	Коли нічого немає
+Nothing	Нічого
+Cat	Кіт
+Dog	Пес
+Bunny	Кролик
+Data	Дані
+Clipboard history	Історія буфера обміну
+Data folder	Тека даних
+Open	Відкрити
+Surface	Поверхня
+Glass blur	Розмиття скла
+Accent	Акцент
+Font	Шрифт
+System	Системний
+Music from	Музика з
+Every app	Будь-якого застосунку
+Only these	Лише цих
+All but these	Усіх, крім цих
+Apps	Застосунки
+Visualizer	Візуалізація
+Pixels	Пікселі
+Bars	Стовпчики
+Progress bar	Індикатор поступу
+Music background	Тло музики
+Cover	Обкладинка
+Plain	Однотонне
+Lyrics in the pill	Текст пісні в пігулці
+Song title in the pill	Назва пісні в пігулці
+Motion	Рух
+Fluid	Плавно
+Balanced	Збалансовано
+Battery saver	Економія батареї
+Animation speed	Швидкість анімації
+Relaxed	Неспішно
+Normal	Звичайно
+Quick	Швидко
+Corners	Кути
+Size	Розмір
+Open size	Розмір у відкритому вигляді
+Accessibility	Спеціальні можливості
+Reduce motion	Менше руху
+Higher contrast text	Текст підвищеної контрастності
+Keep notices longer	Довше показувати сповіщення
+Place	Місце
+Position	Положення
+Top	Угорі
+Left	Ліворуч
+Right	Праворуч
+Along the top	Уздовж верхнього краю
+Centre	По центру
+Height on the side	Висота збоку
+Notch	Виріз
+Distance from the edge	Відступ від краю
+Screen	Екран
+Main	Основний
+Pop-ups	Спливні вікна
+Notification pop-up	Спливне сповіщення
+Pop-up time	Час показу
+Volume	Гучність
+Hide the Windows volume pop-up	Сховати вікно гучності Windows
+Caps Lock, Num Lock and Scroll Lock	Caps Lock, Num Lock і Scroll Lock
+Brightness, battery and sound output	Яскравість, батарея та вихід звуку
+Bluetooth devices	Пристрої Bluetooth
+Live activities	Живі активності
+Calls	Дзвінки
+Downloads	Завантаження
+Camera and microphone dots	Точки камери й мікрофона
+Ignore these apps	Ігнорувати ці застосунки
+Tabs	Вкладки
+Web extensions	Веб-розширення
+Add an extension	Додати розширення
+Load an unpacked folder	Завантажити розпаковану теку
+Choose folder…	Вибрати теку…
+Choose an unpacked extension	Виберіть розпаковане розширення
+Keep	Зберігати
+Forget after	Забувати через
+Layout	Вигляд
+Cards	Картки
+List	Список
+Clock times	Точний час
+Mirror Windows notifications	Дублювати сповіщення Windows
+Notices from scripts	Сповіщення від скриптів
+Port	Порт
+AI agents	ШІ-агенти
+Show AI agents	Показувати ШІ-агентів
+Tell me when one finishes	Повідомляти, коли агент закінчив
+Disconnect	Від'єднати
+Connect	Під'єднати
+Looking for OBS…	Шукаю OBS…
+Connect to OBS	Під'єднатися до OBS
+Use OBS's own settings	Брати налаштування з OBS
+Password	Пароль
+Stream chat	Чат трансляції
+Twitch channel	Канал Twitch
+Show new messages on the island	Показувати нові повідомлення на острові
+Recording and screenshots	Запис і знімки екрана
+Export folders	Теки експорту
+Night light warning	Попередження про нічне світло
+Media info on drop	Відомості про файл при перетягуванні
+Record the microphone	Записувати мікрофон
+Record PC sound	Записувати звук ПК
+Recordings	Записи
+Screenshots	Знімки екрана
+Day clock	Годинник дня
+Day clock on the desktop	Годинник дня на робочому столі
+Style	Стиль
+Classic	Класика
+Big date	Велика дата
+Stacked words	Слова стовпчиком
+Outline	Контур
+Mono time	Моно-час
+Colour	Колір
+Live wallpaper	Живі шпалери
+Play a live wallpaper	Увімкнути живі шпалери
+No video chosen	Відео не вибрано
+Video	Відео
+Choose a video…	Вибрати відео…
+Choose a video	Виберіть відео
+Hue	Відтінок
+Saturation	Насиченість
+Brightness	Яскравість
+Contrast	Контраст
+As made	Як в оригіналі
+Reset	Скинути
+Widgets tab	Вкладка «Віджети»
+Four tiles	Чотири плитки
+Remove one first: the tab holds four	Спершу приберіть одну: у вкладці їх чотири
+On the Widgets tab	На вкладці «Віджети»
+Desk	Стіл
+On the desktop	На робочому столі
+Lock desktop widgets	Закріпити віджети на робочому столі
+Take all widgets off the desktop	Прибрати всі віджети з робочого столу
+Take all off	Прибрати всі
+Countdown	Зворотний відлік
+Summer trip	Літня подорож
+Countdown date	Дата відліку
+Sites to watch	Сайти для перевірки
+Meeting clock	Годинник зустрічі
+Calendar address	Адреса календаря
+Ping	Ping
+Prices	Котирування
+Currencies	Валюти
+Photos folder	Тека з фото
+Pictures	Зображення
+Time	Час
+Time format	Формат часу
+World clock	Світовий час
+Second city	Друге місто
+Third city	Третє місто
+CPU and GPU temperature	Температура CPU і GPU
+Network speed	Швидкість мережі
+Reminders	Нагадування
+Remind me	Нагадати
+Reminder sound	Звук нагадування
+Until answered	Доки не відповім
+Once	Один раз
+Weather	Погода
+Weather look	Вигляд погоди
+Minimal	Мінімальний
+Colourful	Барвистий
+No place yet	Місце не задано
+Use my location	Моє місцезнаходження
+Fahrenheit	Фаренгейт
+Focus timer	Таймер фокуса
+Focus length	Тривалість фокуса
+Break length	Тривалість перерви
+Brim's Alt+Tab	Alt+Tab від Brim
+Ring	Кільце
+Fan	Віяло
+Flip 3D	3D-гортання
+Shortcuts	Сполучення клавіш
+Not set	Не задано
+Reset shortcuts	Скинути сполучення
+Quit	Вийти
+Search for a city	Знайти місто
+Searching…	Пошук…
+Wave	Хвиля
+Comet	Комета
+Song shape	Форма пісні
+Simple	Простий
+Hearts	Сердечка
+Pure black	Глибокий чорний
+Pure white	Чистий білий
+Rosé	Розе
+Lavender	Лаванда
+Peach	Персик
+Graphite	Графіт
+Acrylic	Акрил
+Sakura	Сакура
+Candy glass	Льодяникове скло
+The island, its pop-ups and this window. Changes straight away. Some text is still English while translations are added.	Острів, його спливні вікна і це вікно. Змінюється одразу. Частина тексту поки англійською, доки додаються переклади.
+Brim starts when you sign in, sitting quietly at the edge of the screen.	Brim запускається під час входу і тихо сидить біля краю екрана.
+Last tab reopens the card where you left it. Music always opens on the music card, or on the widgets while nothing plays.	Остання вкладка знову відкриває картку, де ви зупинилися. Музика завжди відкриває картку музики або віджети, коли нічого не грає.
+How long the pointer rests on the island before it opens.	Скільки вказівник має пробути на острові, перш ніж той відкриється.
+When a maximized window covers the screen, the island shrinks to a thin line so it never hides tabs or toolbars.	Коли розгорнуте вікно закриває екран, острів стискається в тонку лінію і не затуляє вкладки чи панелі.
+Nothing on screen until the pointer rests where the island would be; then the card opens as usual. Pop-ups, calls, recording and downloads still show.	Нічого на екрані, доки вказівник не зупиниться там, де був би острів; тоді картка відкривається як завжди. Спливні вікна, дзвінки, запис і завантаження все одно видно.
+Turns the wheel the other way over the island: its lists, tabs and the volume (scroll on the closed island). For when your mouse's own app already reverses it.	Перевертає коліщатко над островом: списки, вкладки й гучність (прокручування на закритому острові). Для випадку, коли застосунок миші вже його перевертає.
+Games, videos and slideshows running full screen get the whole screen; the island comes back when they end.	Ігри, відео й презентації на весь екран отримують увесь екран; острів повертається, коли вони закінчуються.
+For a black box around the island or flicker, which usually come from the graphics card's driver. Costs a bit more processor. Applies when Brim next starts: quit it from the tray and open it again.	Від чорної рамки навколо острова чи мерехтіння, які зазвичай ідуть від драйвера відеокарти. Трохи більше навантажує процесор. Діє з наступного запуску Brim: закрийте його з трею і відкрийте знову.
+The program's name as Windows shows it in Task Manager, without .exe.	Назва програми, як її показує Диспетчер завдань, без .exe.
+What the island does while an app is in front: show as usual, rest as a slim line, or hide.	Що робить острів, коли застосунок на передньому плані: показується як завжди, чекає тонкою лінією або ховається.
+In full-screen games, a slim strip of FPS, CPU, GPU, RAM, download and the time instead of hiding. Set the game to borderless or windowed full screen: nothing can draw over exclusive full screen.	У повноекранних іграх замість ховання — тонка смуга з FPS, CPU, GPU, RAM, завантаженням і часом. Переведіть гру у віконний чи безрамковий повноекранний режим: поверх ексклюзивного повноекранного режиму нічого намалювати не можна.
+Browsers and videos too, not only games.	Також браузери й відео, не лише ігри.
+Keep the strip up all the time, on the desktop too. Point at it and the card opens as usual.	Показувати смугу завжди, і на робочому столі. Наведіть на неї — картка відкриється як завжди.
+Counting a game's frames needs a one-time permission: Allow adds you to Windows' Performance Log Users group, after Windows asks for an admin's OK.	Для підрахунку кадрів гри потрібен одноразовий дозвіл: «Дозволити» додасть вас до групи Windows Performance Log Users, після того як Windows попросить згоди адміністратора.
+If you allowed it, sign out of Windows and back in, then quit and reopen Brim. Until then FPS shows a dash.	Якщо ви дозволили, вийдіть із Windows і увійдіть знову, потім закрийте й відкрийте Brim. Доти FPS показує риску.
+Counting. Games drawn with Direct3D show their frames per second; others show a dash.	Триває підрахунок. Ігри на Direct3D показують кадри за секунду, решта — риску.
+Frames per second of the game in front. Turn FPS on below.	Кадри за секунду гри на передньому плані. Увімкніть FPS нижче.
+A thin bar under CPU, GPU and RAM.	Тонка смужка під CPU, GPU і RAM.
+Black reads over any game. Glass keeps the island's own surface. None leaves only the text.	Чорне читається поверх будь-якої гри. Скло зберігає поверхню острова. «Немає» лишає тільки текст.
+With no music, timer or recording, the island can rest as a slim line or keep a pet that walks about, sits, blinks and naps.	Без музики, таймера й запису острів може чекати тонкою лінією або тримати улюбленця, що гуляє, сидить, кліпає й дрімає.
+Remove every clip that isn't pinned.	Прибрати все, що не закріплено.
+Settings, clipboard pictures and the island's log live here.	Тут лежать налаштування, зображення з буфера обміну і журнал острова.
+The colour of the island and this window. Glass, Acrylic and Candy glass blur what's behind the island; they keep it out of screenshots and recordings so it never blurs itself.	Колір острова і цього вікна. Скло, Акрил і Льодяникове скло розмивають те, що за островом; вони не потрапляють у знімки екрана й записи, тож ніколи не розмивають самі себе.
+How softly the see-through surfaces blur what's behind the island. Lower is clearer.	Наскільки м'яко напівпрозорі поверхні розмивають те, що за островом. Нижче — чіткіше.
+The dot under the open tab, the visualizer, progress and highlights.	Крапка під відкритою вкладкою, візуалізація, поступ і виділення.
+Which players the music card follows, so a video in the browser or a game doesn't take it over.	За якими програвачами стежить картка музики, щоб відео в браузері чи гра її не перехопили.
+Names separated by commas, as Windows reports them.	Назви через кому, як їх повідомляє Windows.
+What moves on the resting pill while music plays.	Що рухається на сплячій пігулці, поки грає музика.
+How the music card shows the song's progress. Wave ripples while playing and goes flat on pause; Pixels glimmer up to a bright head; Comet trails a fading tail and a beating head; Song shape draws the song as a row of bars; Simple is a plain line; Hearts fill in one at a time.	Як картка музики показує поступ пісні. Хвиля колишеться під час відтворення й вирівнюється на паузі; Пікселі мерехтять до яскравої голови; Комета тягне згасаючий хвіст і пульсуючу голову; Форма пісні малює пісню рядом стовпчиків; Простий — звичайна лінія; Сердечка заповнюються по одному.
+Soft streaks of the cover's colours behind the music card, or the plain surface.	М'які смуги кольорів обкладинки за карткою музики або однотонна поверхня.
+While a song plays, the line being sung shows in the pill. Lyrics come from LRCLIB; only the song's name and artist leave this PC.	Поки грає пісня, у пігулці видно рядок, який співають. Тексти беруться з LRCLIB; цей ПК залишають лише назва пісні й виконавець.
+Show the song's name between the cover and the visualizer.	Показувати назву пісні між обкладинкою і візуалізацією.
+Fluid springs open with a little bounce at the screen's full frame rate. Balanced bounces less and draws at 60 frames a second. Battery saver doesn't bounce, draws at 30 and slows the ambient effects.	Плавно розкривається з невеликим пружиненням на повній частоті екрана. Збалансовано пружинить менше і малює 60 кадрів за секунду. Економія батареї не пружинить, малює 30 і сповільнює фонові ефекти.
+How quickly the island grows open and shrinks back.	Як швидко острів розкривається і стискається назад.
+From square to fully round. The pill and the open card both follow it.	Від квадратних до повністю круглих. Пігулка й відкрита картка йдуть за цим.
+The pill, the card, this window and all their text scale together.	Пігулка, картка, це вікно і весь їхній текст масштабуються разом.
+How big the card is when the island opens. The resting pill keeps its size.	Наскільки великою стає картка, коли острів відкривається. Спляча пігулка зберігає розмір.
+No bounce when the island opens or closes, and nothing pulses, drifts or shimmers. Also on whenever Windows' Animation effects are off.	Жодного пружинення під час відкриття й закриття острова, ніщо не пульсує, не пливе і не мерехтить. Вмикається й тоді, коли в Windows вимкнено ефекти анімації.
+Secondary text is drawn brighter on the island and here. Also on whenever a Windows contrast theme is.	Другорядний текст малюється яскравіше на острові й тут. Вмикається й за контрастної теми Windows.
+Pop-ups, notifications and other notices stay on the island twice as long, so there's time to read them.	Спливні вікна, сповіщення й інші повідомлення лишаються на острові вдвічі довше, щоб був час прочитати.
+Top centre, or upright against the left or right side of the screen, where it opens sideways into the same card.	Угорі по центру або вертикально біля лівого чи правого краю екрана, звідки він розкривається вбік у ту саму картку.
+Where on the top edge the island sits.	Де на верхньому краю розташований острів.
+From the top of the screen to the bottom. The middle stays clear of Start, close buttons and window snapping in the corners.	Від верху екрана до низу. Середина не заважає кнопці «Пуск», кнопкам закриття і приліпленню вікон у кутах.
+At the top, sit flush against the screen's edge like a notch, square on top with curved shoulders, instead of a floating pill.	Угорі прилягає до краю екрана, як виріз: прямий згори, із заокругленими плечима, замість ширяючої пігулки.
+Space between the screen's edge and the island.	Відстань між краєм екрана й островом.
+Which screen the island sits on. Every screen puts an island on each one; a full-screen app puts away only the one on its screen. An unplugged screen hands it to the main one.	Екран, на якому стоїть острів. «Кожен екран» ставить острів на кожен; повноекранний застосунок прибирає лише той, що на його екрані. Від’єднаний екран передає його головному.
+New notifications and things Brim saves show on the closed island for a moment. Rest on it to open them.	Нові сповіщення й те, що зберігає Brim, ненадовго з'являються на закритому острові. Затримайте на ньому вказівник, щоб відкрити.
+How long a pop-up stays.	Скільки тримається спливне вікно.
+Show the volume on the island when it changes.	Показувати гучність на острові, коли вона змінюється.
+Brim takes the volume keys itself, so only the island shows the change.	Brim сам приймає клавіші гучності, тож зміну показує лише острів.
+Show when they turn on or off.	Показувати, коли вони вмикаються чи вимикаються.
+Show the brightness when it changes, when the PC is plugged in or out or its battery runs low, and which speakers or headphones now play the sound.	Показувати яскравість у разі зміни, під'єднання й від'єднання живлення або низький заряд, а також які колонки чи навушники зараз грають звук.
+Connecting and disconnecting, with the charge, for devices that report one to Windows.	Під'єднання й від'єднання із зарядом — для пристроїв, що повідомляють його Windows.
+While another app uses the microphone, the island shows it with a call timer.	Поки інший застосунок використовує мікрофон, острів показує це з таймером дзвінка.
+While a browser downloads into your Downloads folder, the island shows the file and its size so far, then tells you when it's done.	Поки браузер завантажує в теку «Завантаження», острів показує файл і завантажений обсяг, а потім повідомляє про завершення.
+A green dot while another app uses the camera, an orange one for the microphone.	Зелена крапка, поки інший застосунок використовує камеру, помаранчева — для мікрофона.
+Apps that keep the microphone or camera open in the background, by name and separated by commas, so only real use lights the dot.	Застосунки, що тримають мікрофон чи камеру відкритими у фоні, за назвою через кому, щоб крапку запалювало лише справжнє використання.
+What's playing in any app, with controls.	Що грає в будь-якому застосунку, з керуванням.
+Your sites in a small browser under the island, signed in.	Ваші сайти в маленькому браузері під островом, з виконаним входом.
+What the island has announced, newest first.	Що оголошував острів, спершу нове.
+A shelf for files, and Send to phone.	Полиця для файлів і «Надіслати на телефон».
+What you copied, ready to copy again.	Те, що ви скопіювали, готове до повторного копіювання.
+Today, a focus timer, weather and system stats.	Сьогодні, таймер фокуса, погода і стан системи.
+Brightness, volume, radios and power mode.	Яскравість, гучність, бездротовий зв'язок і режим живлення.
+Screenshot, snip, record, and six favourites.	Знімок екрана, фрагмент, запис і шість улюблених.
+Your phone as a touchpad and remote.	Ваш телефон як тачпад і пульт.
+Mic mute, devices and a camera mirror.	Вимкнення мікрофона, пристрої і дзеркало камери.
+Paste its Chrome Web Store or Edge Add-ons link, then press Add on the page that opens. Ad blockers and Dark Reader suit best: site windows have no toolbar.	Вставте його посилання з Інтернет-магазину Chrome або доповнень Edge, потім натисніть «Додати» на сторінці, що відкриється. Найкраще підходять блокувальники реклами й Dark Reader: у вікон сайтів немає панелі інструментів.
+That isn't a Chrome Web Store or Edge Add-ons link to an extension's page.	Це не посилання Інтернет-магазину Chrome чи доповнень Edge на сторінку розширення.
+A folder with a manifest.json, for an extension that isn't in a store or one you're making. Loads the next time the site window opens.	Тека з manifest.json — для розширення, якого немає в магазині, або того, яке ви робите самі. Завантажується під час наступного відкриття вікна сайту.
+How many clips to keep. Pinned clips don't count and never expire.	Скільки записів зберігати. Закріплені не рахуються й ніколи не спливають.
+Clips older than this are dropped.	Записи, старші за це, видаляються.
+Cards in a row, or a compact list.	Картки в ряд або компактний список.
+Copy Windows notifications into the island and its Notifications tab.	Копіювати сповіщення Windows на острів і в його вкладку «Сповіщення».
+Notifications show the time they came in, like 14:05, instead of how long ago.	Сповіщення показують час надходження, наприклад 14:05, а не скільки минуло.
+Takes effect when Brim next starts.	Діє з наступного запуску Brim.
+Coding agents on the island: the pill shows one at work, and a notice says when one needs you. Claude Code connects below; your own harness can post its hook input to /agent on the notices port, naming itself in an X-Agent header.	Агенти-програмісти на острові: пігулка показує того, хто працює, а сповіщення каже, коли комусь потрібні ви. Claude Code під'єднується нижче; ваша власна обв'язка може надсилати вхід хука на /agent на порту сповіщень, називаючи себе в заголовку X-Agent.
+A notice when an agent ends its turn, not only when it needs you.	Сповіщення, коли агент завершує хід, а не лише коли потрібні ви.
+Connected: Brim's hooks are in Claude Code's settings. Disconnect takes only those out.	Під'єднано: хуки Brim є в налаштуваннях Claude Code. «Від'єднати» прибирає тільки їх.
+Adds hooks to Claude Code's settings that tell Brim what it's doing. A copy of the file is kept first.	Додає до налаштувань Claude Code хуки, які кажуть Brim, чим він зайнятий. Спершу зберігається копія файлу.
+REC or LIVE with the time and scene in the pill, and shortcuts (under Keys) to start and stop them. In OBS, tick Tools → WebSocket Server Settings → Enable WebSocket server.	REC або LIVE з часом і сценою в пігулці та сполучення клавіш (у розділі «Клавіші») для запуску й зупинки. В OBS позначте Інструменти → Налаштування сервера WebSocket → Увімкнути сервер WebSocket.
+On: the port and password are read from OBS on this PC. Off: type them below.	Увімк.: порт і пароль читаються з OBS на цьому ПК. Вимк.: введіть їх нижче.
+OBS's WebSocket port, 4455 unless changed.	Порт WebSocket в OBS, 4455, якщо не змінювали.
+Leave empty if authentication is off in OBS. Kept on this PC in Brim's settings.	Залиште порожнім, якщо в OBS вимкнено автентифікацію. Зберігається на цьому ПК у налаштуваннях Brim.
+The channel name or its twitch.tv link. Read only, no sign-in: nothing can be posted.	Назва каналу або його посилання twitch.tv. Лише читання, без входу: нічого не можна надіслати.
+Each new message shows for a few seconds while the island is closed.	Кожне нове повідомлення показується кілька секунд, поки острів закритий.
+Where your editor writes its renders, separated by semicolons. A file growing there shows on the island like a download, and a pop-up says when it's done.	Куди ваш редактор пише рендери, через крапку з комою. Файл, що росте там, видно на острові як завантаження, а спливне вікно повідомить про готовність.
+When Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita or Blender is in front with Night light on, the island says so, with a button that turns it off.	Коли на передньому плані Photoshop, Lightroom, Premiere, Resolve, Capture One, Affinity, GIMP, Krita або Blender і ввімкнено нічне світло, острів про це скаже й покаже кнопку, яка його вимкне.
+Drop one photo or video on the shelf and the island says its size, length and file size.	Перетягніть на полицю одне фото чи відео — острів назве розміри, тривалість і обсяг файлу.
+Your voice goes into screen recordings.	Ваш голос потрапляє в записи екрана.
+What the PC plays goes into screen recordings too.	Те, що грає ПК, теж потрапляє в записи екрана.
+The day, date and time in big letters on your wallpaper, under every window. Drag it to move it; scroll on it to resize it.	День, дата й час великими літерами на шпалерах, під усіма вікнами. Перетягуйте, щоб перемістити; прокручуйте над ними, щоб змінити розмір.
+Classic spaces the weekday out in big capitals. Big date puts the day's number large with the rest beside it. Stacked words gives the weekday, date and time a line each. Outline draws the weekday as hollow letters. Mono time shows the time in large even digits. Right-click the clock on the desktop to come back here.	Класика розганяє день тижня великими прописними. Велика дата робить число дня великим, а решту ставить поруч. Слова стовпчиком дають дню, даті й часу по рядку. Контур малює день тижня порожнистими літерами. Моно-час показує час великими рівними цифрами. Клацніть правою кнопкою на годиннику на робочому столі, щоб повернутися сюди.
+Pick anywhere on the wheel: the middle is white. The bar under it goes from black to full brightness.	Виберіть будь-яке місце на колі: центр білий. Смуга нижче йде від чорного до повної яскравості.
+A video of your own plays behind the desktop icons, on the main screen. It pauses while a window covers the desktop or a game is in front, and gives its memory back after a minute nobody could see it.	Ваше власне відео грає за значками робочого столу на основному екрані. Воно стає на паузу, коли вікно закриває робочий стіл або гра на передньому плані, і віддає пам'ять після хвилини, коли його ніхто не бачив.
+Off.	Вимк.
+Choose a video to start.	Виберіть відео, щоб почати.
+Turns every colour around the colour wheel: 180 makes blue orange.	Повертає кожен колір по колірному колу: 180 робить синій помаранчевим.
+Less colour to the left, more to the right. 100 is the video as made.	Менше кольору ліворуч, більше праворуч. 100 — відео як в оригіналі.
+Darker below 0, lighter above it.	Темніше нижче 0, світліше вище.
+100 is the video as made.	100 — відео як в оригіналі.
+All four back to the video's own colours.	Усі чотири повернути до власних кольорів відео.
+Pinned tiles and the day clock stay where they are; dragging them does nothing. Right-click a pinned tile to take it off the desktop.	Закріплені плитки й годинник дня лишаються на місці; перетягування нічого не робить. Клацніть правою кнопкою на закріпленій плитці, щоб прибрати її з робочого столу.
+The tiles leave the desktop; they stay on the Widgets tab.	Плитки йдуть з робочого столу; на вкладці «Віджети» вони лишаються.
+What the Countdown widget counts down to: a trip, an exam, a launch.	До чого відлічує віджет «Зворотний відлік»: поїздка, іспит, запуск.
+The day it counts to, written year-month-day, like 2026-12-25.	День, до якого йде відлік, у вигляді рік-місяць-день, наприклад 2026-12-25.
+Up to three, separated by commas. The Website check widget asks each every minute whether it's up; only the address is sent, as any visit would.	До трьох, через кому. Віджет «Перевірка сайту» щохвилини питає кожен, чи він працює; надсилається лише адреса, як за будь-якого відвідування.
+In a call that overlaps an event on that calendar, the pill shows how long the meeting has left.	Під час дзвінка, що збігається з подією в цьому календарі, пігулка показує, скільки лишилося до кінця зустрічі.
+For the Up next widget: the private .ics address your calendar gives out (Google: Settings → your calendar → Secret address in iCal format). It stays on this PC and is read every 15 minutes.	Для віджета «Далі»: закрита адреса .ics, яку видає ваш календар (Google: Налаштування → ваш календар → Секретна адреса у форматі iCal). Вона лишається на цьому ПК і читається кожні 15 хвилин.
+What the Ping widget times: a name or address, with :port for a game server. Empty uses Cloudflare (one.one.one.one).	Що вимірює віджет Ping: назву чи адресу, з :портом для ігрового сервера. Порожньо — використовується Cloudflare (one.one.one.one).
+Up to three symbols for the Prices widget: stocks (AAPL), coins (BTC), currency pairs (EURUSD) or indices (^GSPC). Add a price to be told when it is crossed: BTC>70000 or AAPL<180. Read from Yahoo Finance every two minutes while the widget shows, or always when there is an alert.	До трьох тикерів для віджета «Котирування»: акції (AAPL), монети (BTC), валютні пари (EURUSD) або індекси (^GSPC). Додайте ціну, щоб дізнатися, коли її перетнуть: BTC>70000 або AAPL<180. Читається з Yahoo Finance раз на дві хвилини, поки віджет на екрані, або постійно, якщо є сповіщення.
+Where the Photos widget finds pictures, subfolders included. Empty uses your Pictures folder; nothing leaves this PC.	Де віджет «Фото» шукає зображення, включно з вкладеними теками. Порожньо — використовується ваша тека «Зображення»; ніщо не залишає цей ПК.
+System follows Windows' region settings. Every clock Brim shows follows this: the island, widgets, the day clock and reminders.	Системний іде за регіональними налаштуваннями Windows. За ним ідуть усі годинники Brim: острів, віджети, годинник дня й нагадування.
+A city the Clock widget shows under your own time.	Місто, яке віджет «Годинник» показує під вашим часом.
+With two or three cities the Clock widget lists them beside your time.	З двома чи трьома містами віджет «Годинник» перелічує їх поруч із вашим часом.
+Shown on System stats when the PC reports them: the CPU from Windows' thermal zones, the GPU from NVIDIA's driver.	Показується в стані системи, якщо ПК її повідомляє: CPU — з теплових зон Windows, GPU — з драйвера NVIDIA.
+Megabytes a second, as downloads show it, or megabits, as speed tests and internet plans do.	Мегабайти за секунду, як показують завантаження, або мегабіти, як у тестах швидкості й тарифах.
+When one goes off the island shows it with Snooze and Done. Until answered, it chimes every 15 seconds for up to a minute.	Коли настає час, острів показує нагадування з кнопками «Відкласти» і «Готово». Доки ви не відповісте, воно дзвенить кожні 15 секунд не довше хвилини.
+Minimal sits on the tile like the others; Colourful paints the tile in the sky's colours.	Мінімальний стоїть на плитці, як решта; Барвистий фарбує плитку в кольори неба.
+Show temperatures in °F instead of °C.	Показувати температуру в °F замість °C.
+Minutes of work per round.	Хвилин роботи за раунд.
+Minutes of rest after each round.	Хвилин відпочинку після кожного раунду.
+Alt+Tab shows your windows in the style below, the chosen one in front. Tab or the arrows move on, let go of Alt to switch, Esc stays where you are, or click a window. Off, Windows' own switcher.	Alt+Tab показує ваші вікна у стилі нижче, вибране — попереду. Tab або стрілки — далі, відпустіть Alt — перемкнутися, Esc — лишитися, або клацніть вікно. Вимкнено — стандартний перемикач Windows.
+Ring turns your windows round a circle. Fan spreads them like a hand of cards. Flip 3D stacks them, tilted, and flips through.	Кільце обертає вікна по колу. Віяло розгортає їх, як карти в руці. 3D-гортання складає їх нахиленим стосом і гортає.
+Press the new keys, with Ctrl or Alt. Esc cancels, Backspace clears it.	Натисніть нові клавіші з Ctrl або Alt. Esc — скасувати, Backspace — очистити.
+Not set. Click to give it a shortcut.	Не задано. Клацніть, щоб призначити сполучення.
+Another app already uses this shortcut. Click it to pick another.	Це сполучення вже використовує інший застосунок. Клацніть, щоб вибрати інше.
+Click the keys to change them.	Клацніть на клавішах, щоб змінити їх.
+Put every shortcut back to how Brim came.	Повернути всі сполучення до початкових налаштувань Brim.
+A hover island for the edge of a Windows screen: music, the web, notifications, files, clipboard, widgets, quick controls, a launcher and call checks. Written in Rust.	Острів під час наведення біля краю екрана Windows: музика, веб, сповіщення, файли, буфер обміну, віджети, швидкі налаштування, панель запуску й перевірка перед дзвінком. Написаний на Rust.
+Close the island until you start Brim again.	Закрити острів до наступного запуску Brim.
+Preview. Changes apply to the island right away.	Попередній перегляд. Зміни одразу застосовуються до острова.
+Today	Сьогодні
+The date, the week number and this week.	Дата, номер тижня і цей тиждень.
+A Pomodoro timer you start on the island.	Таймер «помідор», який ви запускаєте на острові.
+Now, and today's high and low.	Зараз, і сьогоднішній максимум і мінімум.
+System stats	Стан системи
+CPU, GPU and memory as they move.	ЦП, ГП і пам'ять у русі.
+The time in big digits, with the day.	Час великими цифрами, з днем.
+Analog clock	Стрілковий годинник
+A plain clock face with two hands.	Простий циферблат із двома стрілками.
+To do	Справи
+A short list you tick off.	Короткий список, щоб відмічати.
+Note	Нотатка
+A sticky note. Click it to write.	Стікер. Клацніть, щоб писати.
+Days left until a date you set.	Скільки днів лишилося до вибраної дати.
+Progress	Прогрес
+How much of today, the week, the month and the year has gone.	Скільки минуло від сьогодні, тижня, місяця і року.
+Battery	Батарея
+This PC's charge and whether it's plugged in.	Заряд цього ПК і чи підключений він до мережі.
+Sun and moon	Сонце і місяць
+Sunrise, sunset, daylight and tonight's moon, for your weather place.	Схід, захід, світловий день і сьогоднішній місяць, для вашого місця погоди.
+Music cover	Обкладинка музики
+The song playing as its cover, with play and skip.	Пісня, що грає, як обкладинка, з відтворенням і пропуском.
+Photos	Фото
+Your pictures, a new one every half minute.	Ваші зображення, нове кожні пів хвилини.
+Plain weather	Погода словами
+The temperature, the sky and today's high and low, in words.	Температура, небо і сьогоднішній максимум і мінімум, словами.
+The weekday in spaced capitals, with the date and time.	День тижня розрідженими великими літерами, з датою і часом.
+Up to three stocks, coins or currency pairs, and how they've moved today.	До трьох акцій, монет чи валютних пар і їхня зміна за сьогодні.
+Batteries	Батареї
+This PC, headphones, mouse and more: whatever reports its charge.	Цей ПК, навушники, миша та інше: усе, що повідомляє свій заряд.
+Play time	Час у іграх
+How long you've played full-screen games today, counted on your PC only.	Скільки ви сьогодні грали в повноекранні ігри, рахується лише на вашому ПК.
+Up next	Далі
+What's left on today's calendar, from a calendar address you add.	Що лишилося в календарі на сьогодні, з доданої адреси календаря.
+Screen time	Екранний час
+How long you've used this PC today, and the apps you used most. Counted here, kept here.	Скільки ви сьогодні користувалися цим ПК, і найуживаніші застосунки. Рахується тут, зберігається тут.
+Currency rates	Курси валют
+Up to three exchange rates you pick, updated daily.	До трьох вибраних курсів валют, оновлюються щодня.
+Spinning record	Платівка, що крутиться
+The song playing as a record that turns while it plays.	Пісня, що грає, як платівка, яка крутиться під час гри.
+Calculator	Калькулятор
+Type a sum; Enter keeps the answer to go on from.	Введіть вираз; Enter зберігає відповідь, щоб продовжити.
+How quickly the internet answers, and the last two minutes.	Як швидко відповідає інтернет, і останні дві хвилини.
+Website check	Перевірка сайту
+Whether a site you set is up, and how fast it answers.	Чи працює вибраний сайт і як швидко відповідає.
+Air quality	Якість повітря
+The European air quality index and fine dust, for your weather place.	Європейський індекс якості повітря і дрібний пил, для вашого місця погоди.
+Offline	Не в мережі
+Nothing here reports a charge	Тут ніщо не повідомляє заряд
+No games yet	Ігор поки немає
+Counting from now	Відлік від цієї миті
+All day	Увесь день
+same time	той самий час
+New moon	Молодик
+Waxing crescent	Зростаючий серп
+First quarter	Перша чверть
+Waxing gibbous	Зростаючий місяць
+Full moon	Повня
+Waning gibbous	Спадаючий місяць
+Last quarter	Остання чверть
+Waning crescent	Спадаючий серп
+Set sites in Settings → Widgets	Задайте сайти в Параметри → Віджети
+Checking…	Перевірка…
+Down	Не працює
+Pick a weather place first	Спершу виберіть місце погоди
+Reading…	Читання…
+Something to do, then Enter	Щось зробити, потім Enter
+Nothing yet. Press + to add.	Поки нічого. Натисніть +, щоб додати.
+A note. Click to write.	Нотатка. Клацніть, щоб писати.
+Set what and when in Settings → Widgets.	Задайте що і коли в Параметри → Віджети.
+day to go	день лишився
+days to go	дн. лишилося
+days since	дн. минуло
+Set a weather place for sunrise and sunset.	Задайте місце погоди для сходу і заходу сонця.
+The sun doesn't set or rise today	Сьогодні сонце не заходить або не сходить
+Pick a weather place in Settings → Widgets	Виберіть місце погоди в Параметри → Віджети
+Getting the weather…	Отримання погоди…
+Add a calendar address in Settings → Widgets	Додайте адресу календаря в Параметри → Віджети
+Reading your calendar…	Читання календаря…
+Nothing else today	На сьогодні все
+Add symbols in Settings → Widgets	Додайте символи в Параметри → Віджети
+Fetching…	Завантаження…
+Rates	Курси
+Pick currencies in Settings → Widgets	Виберіть валюти в Параметри → Віджети
+No pictures found yet	Зображень поки не знайдено
+Day	День
+Week	Тиждень
+Month	Місяць
+Year	Рік
+This PC	Цей ПК
+No battery: this PC runs on mains power.	Немає батареї: цей ПК працює від мережі.
+Charging	Заряджається
+MONDAY	ПОНЕДІЛОК
+TUESDAY	ВІВТОРОК
+WEDNESDAY	СЕРЕДА
+THURSDAY	ЧЕТВЕР
+FRIDAY	П'ЯТНИЦЯ
+SATURDAY	СУБОТА
+SUNDAY	НЕДІЛЯ
+Monday	Понеділок
+Tuesday	Вівторок
+Wednesday	Середа
+Thursday	Четвер
+Friday	П'ятниця
+Saturday	Субота
+Sunday	Неділя
+January	Січень
+February	Лютий
+March	Березень
+April	Квітень
+May	Травень
+June	Червень
+July	Липень
+August	Серпень
+September	Вересень
+October	Жовтень
+November	Листопад
+December	Грудень
+MON	ПН
+TUE	ВТ
+WED	СР
+THU	ЧТ
+FRI	ПТ
+SAT	СБ
+SUN	НД
+JANUARY	СІЧЕНЬ
+FEBRUARY	ЛЮТИЙ
+MARCH	БЕРЕЗЕНЬ
+APRIL	КВІТЕНЬ
+MAY	ТРАВЕНЬ
+JUNE	ЧЕРВЕНЬ
+JULY	ЛИПЕНЬ
+AUGUST	СЕРПЕНЬ
+SEPTEMBER	ВЕРЕСЕНЬ
+OCTOBER	ЖОВТЕНЬ
+NOVEMBER	ЛИСТОПАД
+DECEMBER	ГРУДЕНЬ
+JAN	СІЧ
+FEB	ЛЮТ
+MAR	БЕР
+APR	КВІ
+JUN	ЧЕР
+JUL	ЛИП
+AUG	СЕР
+SEP	ВЕР
+OCT	ЖОВ
+NOV	ЛИС
+DEC	ГРУ
+Clear sky	Ясно
+Partly cloudy	Мінлива хмарність
+Cloudy	Хмарно
+Fog	Туман
+Drizzle	Мряка
+Rain	Дощ
+Snow	Сніг
+Showers	Зливи
+Thunderstorm	Гроза
+Nothing set. Type what and when, then Enter.	Нічого не задано. Введіть що і коли, потім Enter.
+In 10 min	Через 10 хв
+In an hour	Через годину
+Tomorrow 9:00	Завтра 9:00
+Double-click to reset	Двічі клацніть, щоб скинути
+Break	Перерва
+Pick a place	Виберіть місце
+Needs you	Чекає на вас
+On a call	Триває дзвінок
+Snooze	Відкласти
+Remind me again in 10 minutes	Нагадати через 10 хвилин
+Battery low	Низький заряд
+Couldn't read the screen	Не вдалося прочитати екран
+Screenshot saved	Знімок екрана збережено
+Caps Lock	Caps Lock
+Num Lock	Num Lock
+Scroll Lock	Scroll Lock
+ON	УВІМК
+OFF	ВИМК
+Focus session done	Сеанс фокусу завершено
+Break's over	Перерва скінчилася
+Ready for another round	Готові до нового раунду
+Reminder	Нагадування
+Recording saved	Запис збережено
+Sent to your phone	Надіслано на телефон
+{} chars	{} симв.
+{} and {} more	{} і ще {}
+Picture {}×{}	Зображення {}×{}
+{} asks to join	{} просить приєднатися
+and {} more	і ще {}
+Downloaded {}×	Завантажено {}×
+Stop  {}	Стоп  {}
+peak {} ms	пік {} мс
+Down · {}	Не працює · {}
+Answers {}	Відповідає {}
+{}h {}m of daylight	{} год {} хв світлового дня
+Today {}° to {}°	Сьогодні від {}° до {}°
+{}h {}m left	Лишилося {} год {} хв
+{} min left	Лишилося {} хв
+{}: drop outside to pin	{}: відпустіть назовні, щоб закріпити
+{} h {} min	{} год {} хв
+{} min	{} хв
+Next: {}, in {}	Далі: {}, через {}
+in {} h {} min	через {} год {} хв
+in {} min	через {} хв
+{} min, then back to it	{} хв, потім знову до справи
+{} + {} min	{} + {} хв
+Week {}	Тиждень {}
+Camera unavailable: {}. Check Windows Settings > Privacy & security > Camera.	Камера недоступна: {}. Перевірте Параметри Windows > Конфіденційність і захист > Камера.
+Can't reach Twitch: {}	Не вдається зв'язатися з Twitch: {}
+Port {} is busy: {}	Порт {} зайнятий: {}
+Windows wouldn't start counting (error {}).	Windows не почав підрахунок (помилка {}).
+{} copied	{} скопійовано
+Power mode: {}	Режим живлення: {}
+{} needs you	{} чекає на вас
+{} is done	{} готово
+Night light is on: colours in {} look warmer than they are	Нічне світло ввімкнено: кольори в {} здаються теплішими, ніж є
+{} connected · {}%	{} під'єднано · {}%
+{} disconnected	{} від'єднано
+Downloaded {}	Завантажено: {}
+Finished {}	Готово: {}
+{} minute break	Перерва {} хв
+Windows refused notification access to this app ({}). Windows only shares notifications with packaged (MSIX) apps.	Windows відмовив цьому застосунку в доступі до сповіщень ({}). Windows ділиться сповіщеннями лише з пакетованими (MSIX) застосунками.
+OBS didn't answer: {}	OBS не відповідає: {}
+OBS closed the connection: {}	OBS закрив з'єднання: {}
+No rate for {}	Немає курсу для {}
+The feed answered {}	Джерело відповіло {}
+No price for {}	Немає ціни для {}
+Windows ({})	Windows ({})
+Names separated by commas. Playing now: {}.	Імена через кому. Зараз грає: {}.
+{}. Restart Brim once it's free.	{}. Перезапустіть Brim, коли він звільниться.
+Connected{}.	Під'єднано{}.
+{} of 4 chosen. Click a number to remove it, + to add; they show in the order you add them. Desk pins a tile to the desktop, under your windows; drag it there to move it.	Вибрано {} з 4. Клацніть номер, щоб прибрати, + щоб додати; вони йдуть у порядку додавання. «Стіл» закріплює плитку на робочому столі під вікнами; перетягніть її туди, щоб зсунути.
+{}. Forecasts come from Open-Meteo; only the place leaves this PC.	{}. Прогнози беруться з Open-Meteo; цей ПК залишає лише місце.
+Version {}	Версія {}
+Can't play this video: {}	Не вдається відтворити відео: {}
+Location unavailable: {}	Розташування недоступне: {}
+Performance	Продуктивність
+Every screen	Кожен екран
+Screen {} · {} × {}	Екран {} · {} × {}
+Taskbar	Панель завдань
+System tray	Область сповіщень
+Choose which icons show	Вибрати видимі значки
+Windows picks the icons beside the clock: turn them on or off under Other system tray icons in its taskbar settings.	Значки біля годинника вибирає Windows: увімкніть або вимкніть їх у розділі «Інші значки в області сповіщень» у параметрах панелі завдань.
+Open Windows settings	Відкрити параметри Windows
+Windows' taskbar	Панель завдань Windows
+Hide the taskbar	Сховати панель завдань
+Takes Windows' taskbar off every screen, so windows get the full height. The Windows key still opens Start, and the gear on the open island opens these settings. It comes back as it was when you turn this off or quit Brim.	Прибирає панель завдань Windows з усіх екранів, щоб вікна мали всю висоту. Клавіша Windows і далі відкриває «Пуск», а шестерня на відкритому острові відкриває ці налаштування. Панель повернеться як була, коли ви вимкнете це або закриєте Brim.
+Auto-hide it while the island is on a side	Автоприховування, коли острів збоку
+With the island on the left or right, the taskbar tucks away until you push the pointer to the bottom edge.	Коли острів ліворуч чи праворуч, панель завдань ховається, доки ви не підведете вказівник до нижнього краю.
+Brim's taskbar	Панель завдань Brim
+A notch along the bottom of the main screen in place of Windows' taskbar, in the island's look: Start, your pinned and open apps, and the clock. Right-click an app to pin it. Windows' taskbar comes back as it was when you turn this off or quit Brim.	Виріз уздовж нижнього краю основного екрана замість панелі завдань Windows, у стилі острова: «Пуск», закріплені й відкриті застосунки та годинник. Клацніть застосунок правою кнопкою, щоб закріпити. Панель завдань Windows повернеться як була, коли ви вимкнете це або закриєте Brim.
+Bar style	Стиль панелі
+Notch hangs from the bottom edge, the way the island hangs from the top. Pill floats just above the edge, rounded like the resting island.	Виріз звисає з нижнього краю, як острів звисає з верхнього. Капсула ширяє трохи вище краю й заокруглена, як острів у спокої.
+Pill	Капсула
+Start	Пуск
+Play	Відтворити
+Pause	Пауза
+Quick settings	Швидкі налаштування
+Brim's Start	«Пуск» Brim
+The Start button and the Windows key open Brim's own Start, in the island's look: pinned apps, every app, search and power. Right-click an app to pin it. Off, Windows' Start opens as usual.	Кнопка «Пуск» і клавіша Windows відкривають власний «Пуск» Brim у стилі острова: закріплені застосунки, усі застосунки, пошук і живлення. Клацніть застосунок правою кнопкою, щоб закріпити. Вимкнено — «Пуск» Windows відкривається як зазвичай.
+Search apps	Пошук застосунків
+All apps	Усі застосунки
+Right-click an app to pin it.	Клацніть застосунок правою кнопкою, щоб закріпити.
+No apps found	Застосунки не знайдено
+Loading…	Завантаження…
+Lock	Заблокувати
+Sleep	Сплячий режим
+Restart	Перезавантажити
+Shut down	Завершити роботу
+Dock effect	Ефект дока
+Icons grow as the pointer passes over them and push their neighbours aside.	Значки збільшуються, коли над ними проходить вказівник, і розсувають сусідні.
+Dock size	Розмір дока
+How big the icon right under the pointer gets.	Наскільки збільшується значок просто під вказівником.
+Windows key + number	Клавіша Windows + цифра
+Win+1 to Win+9, and Win+0, bring forward the app at that place on Brim's taskbar, as on Windows' own. Turn it off if another program uses those keys; they then go to Windows or to that program.	Win+1–Win+9 і Win+0 виводять на передній план застосунок на цьому місці панелі завдань Brim, як на панелі Windows. Вимкніть, якщо ці клавіші використовує інша програма; тоді вони підуть у Windows або в цю програму.
+Hide over maximized windows	Ховати над розгорнутими вікнами
+Maximized and full-screen windows get the whole screen, and Brim's taskbar steps aside while one is in front. Push the pointer to the bottom edge to bring it back. Off, windows stop above the taskbar.	Розгорнуті й повноекранні вікна займають увесь екран, а панель завдань Brim відходить, поки таке вікно попереду. Підведіть вказівник до нижнього краю, щоб повернути її. Вимкнено — вікна закінчуються над панеллю.
+Pin to taskbar	Закріпити на панелі завдань
+Unpin from taskbar	Відкріпити від панелі завдань
+Close window	Закрити вікно
+Close all windows	Закрити всі вікна
+Window previews	Ескізи вікон
+Rest the pointer on an app to see each of its windows, live, with its title. Click one to bring it forward, or its X to close it. Clicking an app with several windows shows them to choose from. Off, a label names the app and a click goes to its next window.	Затримайте вказівник на застосунку, щоб бачити кожне його вікно наживо, із заголовком. Клацніть вікно, щоб вивести його вперед, або його X, щоб закрити. Клацання по застосунку з кількома вікнами показує їх для вибору. Вимкнено — підпис називає застосунок, а клацання переходить до наступного вікна.
+On every screen	На кожному екрані
+A taskbar along the bottom of each screen, with Start, your apps, the song, the timer, quick settings and the clock.	Панель завдань уздовж нижнього краю кожного екрана: «Пуск», застосунки, пісня, таймер, швидкі налаштування й годинник.
+Each screen's own apps	Свої застосунки на кожному екрані
+Each taskbar shows the apps open on its own screen, with your pins on all of them, and an app started from one opens on its screen. Off, every taskbar shows every app.	Кожна панель показує застосунки, відкриті на її екрані, закріплені — на всіх, а застосунок, запущений із панелі, відкривається на її екрані. Вимкнено — кожна панель показує всі застосунки.
+Bottom	Знизу
+Along the bottom of the screen, or down its left or right side. On the island's side, the island moves to the top so the two never meet.	Уздовж нижнього краю екрана або вздовж його лівого чи правого боку. На боці острова острів переходить нагору, щоб вони не зустрічалися.
+Show every tray icon	Показувати всі значки в треї
+Every tray icon sits on Brim's taskbar, with none kept behind the arrow.	Усі значки трею стоять на панелі Brim, жоден не ховається за стрілкою.
+Show hidden icons	Показати приховані значки
